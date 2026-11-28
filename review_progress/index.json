@@ -35,5 +35,15 @@
     "context_sentences": 5
   },
   "status": "active",
-  "next_action": "Day 1 completed; on next actual study session prioritize due retests including Genitiv possessive articles and Akkusativ indefinite articles, then day 2 immutable order. Retests start 2026-11-29."
+  "next_action": "Day 1 completed; on next actual study session prioritize due retests including Genitiv possessive articles and Akkusativ indefinite articles, then day 2 immutable order. Retests start 2026-11-29.",
+  "deferred_new_items": [
+    {
+      "type": "verb",
+      "item_id": 380,
+      "lemma": "bevorzugen",
+      "added_date": "2026-11-28",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    }
+  ]
 }

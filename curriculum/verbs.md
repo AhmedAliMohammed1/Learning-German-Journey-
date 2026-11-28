@@ -387,6 +387,7 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 377 | atmen | يتنفس | ich atme; du atmest; er/sie/es atmet | hat geatmet | Nach dem Sport atme ich schnell. | introduced | Regular weak verb, Präteritum atmete, Perfekt hat geatmet. Note: ich atme (not ateme), du atmest. Related einatmen = يشهق, ausatmen = يزفر; nouns der Atem = النَّفَس. Example Arabic: بعد الرياضة بتنفس بسرعة. |
 | 378 | betrachten | يتأمل / ينظر إلى شيء باهتمام / يعتبر | ich betrachte; du betrachtest; er/sie/es betrachtet | hat betrachtet | Ich betrachte das als Chance. | introduced | Regular inseparable verb; Präteritum betrachtete; Akk object; etwas als etwas betrachten. Example Arabic: أنا بعتبر ده فرصة. |
 | 379 | übergeben | يسلّم / يناول / ينقل المسؤولية؛ sich übergeben = يتقيأ | ich übergebe; du übergibst; er/sie/es übergibt | hat übergeben | Ich übergebe dir die Schlüssel. | introduced | Inseparable strong verb; Präteritum übergab; Dat recipient + Akk thing; reflexive sich übergeben = vomit, hat sich übergeben. Example Arabic: أنا بسلّمك المفاتيح. |
+| 380 | bevorzugen | يفضّل حاجة عن حاجة تانية | ich bevorzuge; du bevorzugst; er/sie/es bevorzugt | hat bevorzugt | Ich bevorzuge den Zug. | introduced | Regular inseparable verb; Präteritum bevorzugte; + Akkusativ; etwas gegenüber etwas (Dativ) bevorzugen; es bevorzugen, etwas zu tun. Example Arabic: أنا بفضّل القطر. Deferred from current comprehensive review snapshot at learner request. |
 
 ## How to read the table
 
