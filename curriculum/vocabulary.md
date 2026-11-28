@@ -610,6 +610,7 @@
 | V602 | die Entschuldigung | die Entschuldigungen; related verb sich entschuldigen (#156) | اعتذار / عذر أو تبرير | Ich habe keine Entschuldigung dafür. | معنديش عذر لده. | noun | introduced |
 | V603 | die Herausforderung | die Herausforderungen; related verb herausfordern | تحدي / صعوبة محتاجة مجهود للتغلب عليها | Deutsch zu lernen ist eine große Herausforderung. | تعلم الألماني تحدي كبير. | noun | introduced |
 | V604 | die Armut | meist ohne Plural; in Armut leben; Gegensatz: der Reichtum; related arm = فقير | الفقر | Viele Menschen leben in Armut. | ناس كتير عايشين في فقر. | noun | introduced |
+| V605 | regelmäßig | — | بانتظام / بشكل منتظم | Ich treibe regelmäßig Sport. | أنا بمارس الرياضة بانتظام. | adjective / adverb | introduced |
 
 ## Learning notes
 
