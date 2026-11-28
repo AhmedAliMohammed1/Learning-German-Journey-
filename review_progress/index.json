@@ -52,6 +52,14 @@
       "added_date": "2026-11-28",
       "status": "introduced_unassessed",
       "reason": "learner standing request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 382,
+      "lemma": "ermutigen",
+      "added_date": "2026-11-28",
+      "status": "introduced_unassessed",
+      "reason": "learner standing request; outside immutable comprehensive review snapshot"
     }
   ]
 }
