@@ -44,6 +44,14 @@
       "added_date": "2026-11-28",
       "status": "introduced_unassessed",
       "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 381,
+      "lemma": "vorziehen",
+      "added_date": "2026-11-28",
+      "status": "introduced_unassessed",
+      "reason": "learner standing request; outside immutable comprehensive review snapshot"
     }
   ]
 }
