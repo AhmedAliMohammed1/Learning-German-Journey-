@@ -3,7 +3,7 @@
   "session_id": "2026-11-28-S01",
   "date": "2026-11-28",
   "mode": "extra_context",
-  "status": "issued",
+  "status": "partially_graded",
   "topic": "dass, zu, um ... zu, long sentences with more than four verbs",
   "instructions": "Translate Arabic to German; accept natural alternatives; assess word order, infinitive construction, purpose, vocabulary, case, conjugation separately. Extra practice, not daily coverage.",
   "prompts": [
@@ -24,7 +24,34 @@
         "V319",
         "V605"
       ],
-      "status": "pending"
+      "status": "graded",
+      "assessment": {
+        "raw": "Ich glaube, dass es wichtig ist,  regelmäßig zu lerne,und ich wiederhole die Wörte,dass ich vergessen habe, damit meine Deutschsprache verbessern kann",
+        "correction": "Ich glaube, dass es wichtig ist, anzufangen, regelmäßig zu lernen und die Wörter, die ich vergessen habe, zu wiederholen, um mein Deutsch verbessern zu können.",
+        "dimensions": {
+          "dass": "correct",
+          "zu": "partial",
+          "purpose": "incorrect",
+          "word_order": "partial",
+          "relative_clause": "partial",
+          "vocabulary": "partial",
+          "case": "not_assessed",
+          "conjugation": "partial"
+        },
+        "errors": [
+          "zu lerne → zu lernen",
+          "parallel infinitive zu wiederholen",
+          "Wörte → Wörter",
+          "relative die not dass",
+          "damit needs subject ich",
+          "modal infinitive verbessern zu können",
+          "anfangen omitted"
+        ],
+        "overall": "partial",
+        "hint_used": false,
+        "assessed_date": "2026-11-28",
+        "retest_due": "2026-11-29"
+      }
     },
     {
       "exercise_id": "GR02-extra-02",
@@ -41,7 +68,32 @@
       "vocabulary_ids": [
         "V045"
       ],
-      "status": "pending"
+      "status": "graded",
+      "assessment": {
+        "raw": "Der Lehrer sagt, dass  wir das Prüfung vorbereiten müssen, und die Sätze lesen, und versuchen zu verstehen, bevor die Fragen antworten",
+        "correction": "Der Lehrer hat gesagt, dass wir uns auf die Prüfung vorbereiten, die Texte lesen und versuchen müssen, sie zu verstehen, bevor wir die Fragen beantworten.",
+        "dimensions": {
+          "dass": "partial",
+          "zu": "partial",
+          "purpose": "not_assessed",
+          "word_order": "partial",
+          "vocabulary": "partial",
+          "case": "incorrect",
+          "conjugation": "partial"
+        },
+        "errors": [
+          "sagt → hat gesagt for source past",
+          "sich auf die Prüfung vorbereiten",
+          "Sätze vs Texte",
+          "object sie missing",
+          "shared modal at end of coordinated infinitives",
+          "bevor wir die Fragen beantworten / auf die Fragen antworten"
+        ],
+        "overall": "partial",
+        "hint_used": false,
+        "assessed_date": "2026-11-28",
+        "retest_due": "2026-11-29"
+      }
     },
     {
       "exercise_id": "GR02-extra-03",
@@ -58,7 +110,34 @@
       "vocabulary_ids": [
         "V275"
       ],
-      "status": "pending"
+      "status": "graded",
+      "assessment": {
+        "raw": "Mein Bruder verspricht mir, mir zu anrufen, damit er mir das Fourmular aufräumen und untersctreiben und abgeben zu helfen",
+        "correction": "Mein Bruder hat mir versprochen, mich anzurufen, um mir zu helfen, das Formular auszufüllen, zu unterschreiben und pünktlich abzugeben.",
+        "dimensions": {
+          "dass": "not_assessed",
+          "zu": "incorrect",
+          "purpose": "partial",
+          "word_order": "incorrect",
+          "vocabulary": "partial",
+          "case": "partial",
+          "conjugation": "partial"
+        },
+        "errors": [
+          "verspricht → hat versprochen",
+          "mir anrufen → mich anzurufen",
+          "damit needs finite verb e.g. helfen kann",
+          "Formular spelling",
+          "aufräumen vs ausfüllen",
+          "unterschreiben spelling",
+          "parallel infinitives",
+          "pünktlich omitted"
+        ],
+        "overall": "partial",
+        "hint_used": false,
+        "assessed_date": "2026-11-28",
+        "retest_due": "2026-11-29"
+      }
     },
     {
       "exercise_id": "GR02-extra-04",
@@ -196,5 +275,19 @@
       "vocabulary_ids": [],
       "status": "pending"
     }
-  ]
+  ],
+  "summary": {
+    "graded": 3,
+    "partial": 3,
+    "fully_correct": 0,
+    "pending": 7,
+    "priority": [
+      "parallel zu infinitives",
+      "separable zu",
+      "finite verb and subject after damit/bevor",
+      "relative pronouns",
+      "case government",
+      "shared modals"
+    ]
+  }
 }

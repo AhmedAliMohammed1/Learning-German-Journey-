@@ -97,7 +97,9 @@
   "extra_context": {
     "batch_id": "GR02-extra",
     "path": "review_progress/days/2026-11-28/GR02-extra.json",
-    "status": "issued",
-    "does_not_change_daily_coverage": true
+    "status": "partially_graded",
+    "does_not_change_daily_coverage": true,
+    "graded": 3,
+    "pending": 7
   }
 }
