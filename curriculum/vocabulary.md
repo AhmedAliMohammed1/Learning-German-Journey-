@@ -611,6 +611,7 @@
 | V603 | die Herausforderung | die Herausforderungen; related verb herausfordern | تحدي / صعوبة محتاجة مجهود للتغلب عليها | Deutsch zu lernen ist eine große Herausforderung. | تعلم الألماني تحدي كبير. | noun | introduced |
 | V604 | die Armut | meist ohne Plural; in Armut leben; Gegensatz: der Reichtum; related arm = فقير | الفقر | Viele Menschen leben in Armut. | ناس كتير عايشين في فقر. | noun | introduced |
 | V605 | regelmäßig | — | بانتظام / بشكل منتظم | Ich treibe regelmäßig Sport. | أنا بمارس الرياضة بانتظام. | adjective / adverb | introduced |
+| V606 | notwendig | — | ضروري / لازم | Es ist notwendig, regelmäßig Deutsch zu lernen. | من الضروري إنك تذاكر ألماني بانتظام. | adjective | introduced |
 
 ## Learning notes
 
