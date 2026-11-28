@@ -76,6 +76,22 @@
       "added_date": "2026-11-28",
       "status": "introduced_unassessed",
       "reason": "learner standing request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V607",
+      "lemma": "nötig",
+      "added_date": "2026-11-28",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V608",
+      "lemma": "dringend",
+      "added_date": "2026-11-28",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
     }
   ]
 }

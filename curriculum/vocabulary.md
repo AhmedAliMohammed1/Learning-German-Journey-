@@ -612,6 +612,8 @@
 | V604 | die Armut | meist ohne Plural; in Armut leben; Gegensatz: der Reichtum; related arm = فقير | الفقر | Viele Menschen leben in Armut. | ناس كتير عايشين في فقر. | noun | introduced |
 | V605 | regelmäßig | — | بانتظام / بشكل منتظم | Ich treibe regelmäßig Sport. | أنا بمارس الرياضة بانتظام. | adjective / adverb | introduced |
 | V606 | notwendig | — | ضروري / لازم | Es ist notwendig, regelmäßig Deutsch zu lernen. | من الضروري إنك تذاكر ألماني بانتظام. | adjective | introduced |
+| V607 | nötig | — | لازم / ضروري / مطلوب | Ist das wirklich nötig? | هل ده لازم فعلًا؟ | adjective / adverb | introduced |
+| V608 | dringend | — | عاجل / بشكل ملح | Ich brauche dringend Hilfe. | أنا محتاج مساعدة بشكل عاجل. | adjective / adverb | introduced |
 
 ## Learning notes
 
