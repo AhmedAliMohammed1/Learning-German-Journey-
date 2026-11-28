@@ -24,7 +24,7 @@
   "current_day": 1,
   "current_date": "2026-11-28",
   "session_id": "2026-11-28-S01",
-  "active_batch": null,
+  "active_batch": "review_progress/days/2026-11-28/GR02-extra.json",
   "day_plan": "review_progress/days/2026-11-28/plan.json",
   "coverage": {
     "verbs": 30,
@@ -93,5 +93,11 @@
       "status": "introduced_unassessed",
       "reason": "explicit learner request; outside immutable comprehensive review snapshot"
     }
-  ]
+  ],
+  "extra_context": {
+    "batch_id": "GR02-extra",
+    "path": "review_progress/days/2026-11-28/GR02-extra.json",
+    "status": "issued",
+    "does_not_change_daily_coverage": true
+  }
 }

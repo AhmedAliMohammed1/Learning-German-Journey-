@@ -1,0 +1,200 @@
+{
+  "batch_id": "GR02-extra",
+  "session_id": "2026-11-28-S01",
+  "date": "2026-11-28",
+  "mode": "extra_context",
+  "status": "issued",
+  "topic": "dass, zu, um ... zu, long sentences with more than four verbs",
+  "instructions": "Translate Arabic to German; accept natural alternatives; assess word order, infinitive construction, purpose, vocabulary, case, conjugation separately. Extra practice, not daily coverage.",
+  "prompts": [
+    {
+      "exercise_id": "GR02-extra-01",
+      "prompt_ar": "أنا أعتقد إن من المهم إني أبدأ أذاكر بانتظام وأكرر الكلمات اللي نسيتها علشان أقدر أحسّن لغتي الألمانية.",
+      "reference_de": "Ich glaube, dass es wichtig ist, regelmäßig zu lernen und die Wörter, die ich vergessen habe, zu wiederholen, um mein Deutsch verbessern zu können.",
+      "verb_ids": [
+        25,
+        1,
+        10,
+        323,
+        103,
+        32,
+        125
+      ],
+      "vocabulary_ids": [
+        "V319",
+        "V605"
+      ],
+      "status": "pending"
+    },
+    {
+      "exercise_id": "GR02-extra-02",
+      "prompt_ar": "المدرس قال إننا لازم نحضّر للامتحان ونقرأ النصوص ونحاول نفهمها قبل ما نجاوب على الأسئلة.",
+      "reference_de": "Der Lehrer hat gesagt, dass wir uns auf die Prüfung vorbereiten, die Texte lesen und versuchen müssen, sie zu verstehen, bevor wir die Fragen beantworten.",
+      "verb_ids": [
+        61,
+        33,
+        106,
+        13,
+        21,
+        303
+      ],
+      "vocabulary_ids": [
+        "V045"
+      ],
+      "status": "pending"
+    },
+    {
+      "exercise_id": "GR02-extra-03",
+      "prompt_ar": "أخويا وعدني إنه هيتصل بيا علشان يساعدني أملأ الاستمارة وأوقّعها وأسلّمها في المعاد.",
+      "reference_de": "Mein Bruder hat mir versprochen, mich anzurufen, um mir zu helfen, das Formular auszufüllen, zu unterschreiben und pünktlich abzugeben.",
+      "verb_ids": [
+        126,
+        63,
+        17,
+        79,
+        80,
+        98
+      ],
+      "vocabulary_ids": [
+        "V275"
+      ],
+      "status": "pending"
+    },
+    {
+      "exercise_id": "GR02-extra-04",
+      "prompt_ar": "أنا قررت أصحى بدري وأستحمى وأفطر علشان أروح الشغل في المعاد وأتجنب إني أفوّت القطر.",
+      "reference_de": "Ich habe mich entschieden, früh aufzustehen, zu duschen und zu frühstücken, um pünktlich zur Arbeit zu gehen und zu vermeiden, den Zug zu verpassen.",
+      "verb_ids": [
+        107,
+        48,
+        72,
+        183,
+        4,
+        197,
+        117
+      ],
+      "vocabulary_ids": [
+        "V192",
+        "V275",
+        "V014"
+      ],
+      "status": "pending"
+    },
+    {
+      "exercise_id": "GR02-extra-05",
+      "prompt_ar": "أنا بحاول أوفّر فلوس وأتجنب إني أصرف كتير علشان أقدر أستأجر شقة وأنتقل لمدينة تانية وأعيش هناك.",
+      "reference_de": "Ich versuche, Geld zu sparen und zu vermeiden, zu viel auszugeben, um eine Wohnung mieten, in eine andere Stadt umziehen und dort leben zu können.",
+      "verb_ids": [
+        122,
+        197,
+        120,
+        76,
+        77,
+        299,
+        32
+      ],
+      "vocabulary_ids": [],
+      "status": "pending"
+    },
+    {
+      "exercise_id": "GR02-extra-06",
+      "prompt_ar": "لازم أطفي الموبايل وأقفل الباب وأركز علشان أقدر أخلص الواجب وأراجع الكلمات اللي اتعلمتها.",
+      "reference_de": "Ich muss das Handy ausschalten, die Tür schließen und mich konzentrieren, um die Hausaufgaben erledigen und die Wörter, die ich gelernt habe, wiederholen zu können.",
+      "verb_ids": [
+        33,
+        100,
+        56,
+        270,
+        115,
+        10,
+        323,
+        32
+      ],
+      "vocabulary_ids": [
+        "V328"
+      ],
+      "status": "pending"
+    },
+    {
+      "exercise_id": "GR02-extra-07",
+      "prompt_ar": "أنا خايف إن المعاد يتلغى، ولذلك قررت أتصل بالموظف وأسأله إذا كان ممكن يقدم المعاد علشان أقدر أسلّم المستندات وأقدّم الطلب.",
+      "reference_de": "Ich befürchte, dass der Termin abgesagt wird, deshalb habe ich mich entschieden, den Sachbearbeiter anzurufen und ihn zu fragen, ob er den Termin vorziehen kann, um die Unterlagen abzugeben und den Antrag zu stellen.",
+      "verb_ids": [
+        365,
+        90,
+        296,
+        107,
+        63,
+        15,
+        381,
+        32,
+        98,
+        53
+      ],
+      "vocabulary_ids": [
+        "V106",
+        "V364"
+      ],
+      "status": "pending"
+    },
+    {
+      "exercise_id": "GR02-extra-08",
+      "prompt_ar": "أنا شايف إن من الضروري إننا نقارن الاقتراحات ونختار أفضل حل ونناقش القرار علشان نتجنب المشاكل ونقدر نوصل لهدفنا.",
+      "reference_de": "Ich finde, dass es notwendig ist, die Vorschläge zu vergleichen, die beste Lösung auszuwählen und die Entscheidung zu besprechen, um Probleme zu vermeiden und unser Ziel erreichen zu können.",
+      "verb_ids": [
+        27,
+        1,
+        137,
+        142,
+        154,
+        197,
+        105,
+        32
+      ],
+      "vocabulary_ids": [
+        "V606",
+        "V173",
+        "V154",
+        "V385"
+      ],
+      "status": "pending"
+    },
+    {
+      "exercise_id": "GR02-extra-09",
+      "prompt_ar": "صاحبي شجعني إني مستسلمش وأحاول أتغلب على الصعوبات وأشارك في الدرس علشان أتعلم أتكلم ألماني وأفهم الناس بشكل أفضل.",
+      "reference_de": "Mein Freund hat mich ermutigt, nicht aufzugeben, zu versuchen, die Schwierigkeiten zu überwinden, und am Unterricht teilzunehmen, um Deutsch sprechen zu lernen und die Menschen besser zu verstehen.",
+      "verb_ids": [
+        382,
+        313,
+        369,
+        96,
+        300,
+        10,
+        21
+      ],
+      "vocabulary_ids": [
+        "V194"
+      ],
+      "status": "pending"
+    },
+    {
+      "exercise_id": "GR02-extra-10",
+      "prompt_ar": "أنا أتمنى إنك متنساش تجهز المستندات وتراجع البيانات وتحفظ الملف وتبعتهولي علشان أقدر أفتحه وأراجعه قبل ما أطبعه.",
+      "reference_de": "Ich hoffe, dass du nicht vergisst, die Unterlagen vorzubereiten, die Daten zu prüfen, die Datei zu speichern und sie mir zu schicken, damit ich sie öffnen und bearbeiten kann, bevor ich sie drucke.",
+      "verb_ids": [
+        109,
+        103,
+        106,
+        128,
+        129,
+        64,
+        55,
+        140,
+        32,
+        130
+      ],
+      "vocabulary_ids": [],
+      "status": "pending"
+    }
+  ]
+}
