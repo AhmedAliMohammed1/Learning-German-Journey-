@@ -1,0 +1,161 @@
+{
+  "batch_id": "CR11",
+  "session_id": "2026-11-29-S01",
+  "date": "2026-11-29",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German; for nouns include article and plural where applicable; other entries use canonical form. If unknown write مش فاكر.",
+  "prompts": [
+    {
+      "exercise_id": "2026-11-29-S01-CR11-E01",
+      "item_id": "V229",
+      "prompt_ar": "لأن / عشان (أداة ربط لا تغير ترتيب الجملة؛ وتستخدم أيضًا في الأسئلة بمعنى بقى)",
+      "reference": {
+        "german": "denn",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR11-E02",
+      "item_id": "V562",
+      "prompt_ar": "سعيد / فرحان / مرتاح بسبب حاجة",
+      "reference": {
+        "german": "froh",
+        "plural_or_reference": "Adjektiv; froher; am frohesten; frohe Weihnachten / frohe Ostern; froh über + Akkusativ"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR11-E03",
+      "item_id": "V538",
+      "prompt_ar": "رمادي",
+      "reference": {
+        "german": "grau",
+        "plural_or_reference": "Adjektiv; grauer; am grau(e)sten"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR11-E04",
+      "item_id": "V502",
+      "prompt_ar": "اختراق أو إنجاز كبير ونقلة نوعية (مثل إنجاز علمي)",
+      "reference": {
+        "german": "der Durchbruch",
+        "plural_or_reference": "die Durchbrüche"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR11-E05",
+      "item_id": "V425",
+      "prompt_ar": "الأرضية / التربة",
+      "reference": {
+        "german": "der Boden",
+        "plural_or_reference": "die Böden"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR11-E06",
+      "item_id": "V052",
+      "prompt_ar": "جيد / كويس",
+      "reference": {
+        "german": "gut",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR11-E07",
+      "item_id": "V178",
+      "prompt_ar": "إفادة أو معلومة من جهة أو موظف",
+      "reference": {
+        "german": "die Auskunft",
+        "plural_or_reference": "die Auskünfte"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR11-E08",
+      "item_id": "V064",
+      "prompt_ar": "الزجاجة",
+      "reference": {
+        "german": "die Flasche",
+        "plural_or_reference": "die Flaschen"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR11-E09",
+      "item_id": "V036",
+      "prompt_ar": "الكوباية بفنجان أو بمقبض (مثل كوباية شاي)",
+      "reference": {
+        "german": "die Tasse",
+        "plural_or_reference": "die Tassen"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR11-E10",
+      "item_id": "V506",
+      "prompt_ar": "المحيط الهادئ",
+      "reference": {
+        "german": "der Pazifik",
+        "plural_or_reference": "Eigenname: der Pazifische Ozean; normalerweise kein Plural"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    }
+  ]
+}
