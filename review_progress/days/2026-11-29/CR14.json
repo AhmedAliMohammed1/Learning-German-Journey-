@@ -3,7 +3,7 @@
   "session_id": "2026-11-29-S01",
   "date": "2026-11-29",
   "mode": "isolated_recall",
-  "status": "issued",
+  "status": "graded",
   "instructions": "Arabic to German; for nouns include article and plural where applicable. If unknown write مش فاكر.",
   "prompts": [
     {
@@ -19,11 +19,33 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "first_pass",
       "learner_answer_raw": "",
-      "note": "Blank answer; remains pending. Correction displayed in feedback, next answer must be recorded as supported, not independent.",
-      "feedback_reference_revealed": true
+      "note": "Learner reports omitted known answer; reference already shown; no independent recall evidence. Retest, do not count as wrong or correct.",
+      "feedback_reference_revealed": true,
+      "learner_followup_raw": "نسيت اكتبو بس انا عارفو",
+      "assessment_date": "2026-11-29",
+      "hint_used": true,
+      "results": {
+        "lexical_recall": "not_answered",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Erfolg — die Erfolge",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "untested",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR14-E02",
