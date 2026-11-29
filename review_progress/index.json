@@ -21,11 +21,15 @@
     "new_material_frozen": true
   },
   "order_path": "review_progress/order.json",
-  "current_day": 1,
-  "current_date": "2026-11-28",
-  "session_id": "2026-11-28-S01",
-  "active_batch": null,
-  "day_plan": "review_progress/days/2026-11-28/plan.json",
+  "current_day": 2,
+  "current_date": "2026-11-29",
+  "session_id": "2026-11-29-S01",
+  "active_batch": {
+    "batch_id": "CR08",
+    "path": "review_progress/days/2026-11-29/CR08.json",
+    "status": "issued"
+  },
+  "day_plan": "review_progress/days/2026-11-29/plan.json",
   "coverage": {
     "verbs": 30,
     "vocabulary": 39,
@@ -35,7 +39,7 @@
     "context_sentences": 5
   },
   "status": "active",
-  "next_action": "On next actual study session issue and grade 10 targeted extra grammar sentences first per next_session_warmup; then due retests and day 2 immutable order. Existing dates and daily coverage unchanged.",
+  "next_action": "Grade CR08; preserve previous due retests and reconcile unsaved warmup evidence. Learner explicitly requested first-pass batch now.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -500,6 +504,62 @@
       "added_date": "2026-11-29",
       "status": "introduced_unassessed",
       "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 399,
+      "lemma": "trainieren",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 400,
+      "lemma": "vernachlässigen",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 401,
+      "lemma": "bestehen",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V644",
+      "lemma": "langfristig",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V645",
+      "lemma": "etwas aus den Augen verlieren",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V646",
+      "lemma": "sich entscheiden, etwas zu tun",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V647",
+      "lemma": "stolz darauf sein, etwas getan zu haben",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
@@ -517,7 +577,7 @@
     "completed_on": "2026-11-29"
   },
   "next_session_warmup": {
-    "status": "planned_not_issued",
+    "status": "completed_in_chat_pending_evidence_sync",
     "count": 10,
     "requested_on": "2026-11-29",
     "target_date": "2026-11-30",
