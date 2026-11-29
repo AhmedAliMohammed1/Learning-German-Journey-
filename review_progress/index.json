@@ -388,6 +388,118 @@
       "added_date": "2026-11-29",
       "status": "introduced_unassessed",
       "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V630",
+      "lemma": "sowohl ... als auch",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V631",
+      "lemma": "nicht nur ... sondern auch",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V632",
+      "lemma": "entweder ... oder",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V633",
+      "lemma": "weder ... noch",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V634",
+      "lemma": "zwar ... aber",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V635",
+      "lemma": "die Fähigkeit",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V636",
+      "lemma": "um ... zu",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V637",
+      "lemma": "ohne ... zu",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V638",
+      "lemma": "damit",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V639",
+      "lemma": "bevor",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V640",
+      "lemma": "ob",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V641",
+      "lemma": "jemandem etwas versprechen",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V642",
+      "lemma": "jemandem etwas beweisen",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V643",
+      "lemma": "jemanden ermutigen, etwas zu tun",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
