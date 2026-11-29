@@ -1,0 +1,159 @@
+{
+  "batch_id": "CR12",
+  "session_id": "2026-11-29-S01",
+  "date": "2026-11-29",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German; for nouns include article and plural where applicable; other entries use canonical form. If unknown write مش فاكر.",
+  "prompts": [
+    {
+      "exercise_id": "2026-11-29-S01-CR12-E01",
+      "item_id": "V358",
+      "prompt_ar": "الميرمية (عشبة عطرية للشاي)",
+      "reference": {
+        "german": "der Salbei",
+        "plural_or_reference": "normalerweise kein Plural; botanisch: die Salbeien"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR12-E02",
+      "item_id": "V084",
+      "prompt_ar": "الكنيسة",
+      "reference": {
+        "german": "die Kirche",
+        "plural_or_reference": "die Kirchen"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR12-E03",
+      "item_id": "V336",
+      "prompt_ar": "الذراع / الدراع",
+      "reference": {
+        "german": "der Arm",
+        "plural_or_reference": "die Arme; Dativ Plural: den Armen"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR12-E04",
+      "item_id": "V306",
+      "prompt_ar": "أستراليا",
+      "reference": {
+        "german": "Australien",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR12-E05",
+      "item_id": "V022",
+      "prompt_ar": "التفاحة",
+      "reference": {
+        "german": "der Apfel",
+        "plural_or_reference": "die Äpfel"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR12-E06",
+      "item_id": "V090",
+      "prompt_ar": "عام / متاح للجمهور (مثل موقف سيارات عام)",
+      "reference": {
+        "german": "öffentlich",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR12-E07",
+      "item_id": "V016",
+      "prompt_ar": "اللغة الألمانية",
+      "reference": {
+        "german": "Deutsch",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR12-E08",
+      "item_id": "V196",
+      "prompt_ar": "ضعيف",
+      "reference": {
+        "german": "schwach",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR12-E09",
+      "item_id": "V032",
+      "prompt_ar": "كل يوم",
+      "reference": {
+        "german": "jeden Tag",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR12-E10",
+      "item_id": "V303",
+      "prompt_ar": "مطربة / مغنية",
+      "reference": {
+        "german": "die Sängerin",
+        "plural_or_reference": "die Sängerinnen"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    }
+  ]
+}
