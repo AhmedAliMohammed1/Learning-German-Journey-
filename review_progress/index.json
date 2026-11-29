@@ -92,6 +92,14 @@
       "added_date": "2026-11-28",
       "status": "introduced_unassessed",
       "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 383,
+      "lemma": "sich fürchten",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
