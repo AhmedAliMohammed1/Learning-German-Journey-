@@ -25,8 +25,8 @@
   "current_date": "2026-11-29",
   "session_id": "2026-11-29-S01",
   "active_batch": {
-    "batch_id": "CR14",
-    "path": "review_progress/days/2026-11-29/CR14.json",
+    "batch_id": "CR15",
+    "path": "review_progress/days/2026-11-29/CR15.json",
     "status": "issued"
   },
   "day_plan": "review_progress/days/2026-11-29/plan.json",
@@ -39,7 +39,7 @@
     "context_sentences": 5
   },
   "status": "active",
-  "next_action": "CR14 item 31 remains pending: blank response, correction already displayed; ask whether skipped or attempted unknown, or accept supported recall. Nine other items graded. Then proceed to retests; Perfekt, articles/plurals and grammar remain pending.",
+  "next_action": "Grade CR15 same-day retest; CR14 Erfolg omitted, learner reports knowing it, no independent answer; preserve scheduled spaced retests and coverage unchanged.",
   "deferred_new_items": [
     {
       "type": "verb",
