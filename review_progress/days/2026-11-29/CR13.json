@@ -1,0 +1,161 @@
+{
+  "batch_id": "CR13",
+  "session_id": "2026-11-29-S01",
+  "date": "2026-11-29",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German; for nouns include article and plural where applicable; other entries use canonical form. If unknown write مش فاكر.",
+  "prompts": [
+    {
+      "exercise_id": "2026-11-29-S01-CR13-E01",
+      "item_id": "V062",
+      "prompt_ar": "المساعدة",
+      "reference": {
+        "german": "die Hilfe",
+        "plural_or_reference": "die Hilfen"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR13-E02",
+      "item_id": "V035",
+      "prompt_ar": "محطة القطار",
+      "reference": {
+        "german": "der Bahnhof",
+        "plural_or_reference": "die Bahnhöfe"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR13-E03",
+      "item_id": "V379",
+      "prompt_ar": "الحيوان",
+      "reference": {
+        "german": "das Tier",
+        "plural_or_reference": "die Tiere"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR13-E04",
+      "item_id": "V070",
+      "prompt_ar": "لاحقًا / بعدين",
+      "reference": {
+        "german": "später",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR13-E05",
+      "item_id": "V220",
+      "prompt_ar": "خصوصًا / بشكل خاص",
+      "reference": {
+        "german": "besonders",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR13-E06",
+      "item_id": "V470",
+      "prompt_ar": "التالي / الآتي (مثل الأسئلة التالية)",
+      "reference": {
+        "german": "folgend",
+        "plural_or_reference": "adjective inflection: folgende / folgender / folgendes / folgenden; e.g. die folgenden Fragen"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR13-E07",
+      "item_id": "V015",
+      "prompt_ar": "الشركة",
+      "reference": {
+        "german": "die Firma",
+        "plural_or_reference": "die Firmen"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR13-E08",
+      "item_id": "V487",
+      "prompt_ar": "الحزام / سير التثبيت (مثل حزام الأمان)",
+      "reference": {
+        "german": "der Gurt",
+        "plural_or_reference": "die Gurte"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR13-E09",
+      "item_id": "V319",
+      "prompt_ar": "مهم",
+      "reference": {
+        "german": "wichtig",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR13-E10",
+      "item_id": "V080",
+      "prompt_ar": "الوالدان / الأب والأم",
+      "reference": {
+        "german": "die Eltern",
+        "plural_or_reference": "plural only in this meaning"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    }
+  ]
+}
