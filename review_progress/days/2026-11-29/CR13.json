@@ -3,7 +3,7 @@
   "session_id": "2026-11-29-S01",
   "date": "2026-11-29",
   "mode": "isolated_recall",
-  "status": "issued",
+  "status": "graded",
   "instructions": "Arabic to German; for nouns include article and plural where applicable; other entries use canonical form. If unknown write مش فاكر.",
   "prompts": [
     {
@@ -19,8 +19,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "hilfe",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Hilfe — die Hilfen",
+      "note": "Correct lemma, article/plural omitted.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR13-E02",
@@ -35,8 +58,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "Hauptbahnhof",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "valid_alternative",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Bahnhof — die Bahnhöfe",
+      "note": "Valid narrower alternative; Hauptbahnhof is main station.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR13-E03",
@@ -51,8 +97,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "Tier",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "das Tier — die Tiere",
+      "note": "Correct lemma, article/plural omitted.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR13-E04",
@@ -65,8 +134,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "spater with umlaut",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "später — —",
+      "note": "Explicit umlaut instruction accepted as später.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR13-E05",
@@ -79,8 +167,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "eigen",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "incorrect"
+      },
+      "correction": "besonders — —",
+      "note": "Eigen means own; target besonders.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR13-E06",
@@ -93,8 +200,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "nachste with umlaut",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "valid_alternative"
+      },
+      "correction": "folgend — adjective inflection: folgende / folgender / folgendes / folgenden; e.g. die folgenden Fragen",
+      "note": "Explicit umlaut accepted; nächste valid alternative, target folgend not recalled.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR13-E07",
@@ -109,8 +235,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "firma",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Firma — die Firmen",
+      "note": "Correct lemma, article/plural omitted.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR13-E08",
@@ -125,8 +274,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "gartel with umlaut",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "partial",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Gurt — die Gurte",
+      "note": "Gürtel recognizable but usually clothing belt; target Gurt is restraint belt; spelling also differs.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR13-E09",
@@ -139,8 +311,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "wichtig notwindig notig with umlaut",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "wichtig — —",
+      "note": "Wichtig correct; necessary alternatives not exact synonyms; notwendig, nötig spelling.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR13-E10",
@@ -154,8 +345,29 @@
         "lexical_recall",
         "article_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "eltern",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered"
+      },
+      "correction": "die Eltern — plural only in this meaning",
+      "note": "Correct lemma, article omitted.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested"
+      }
     }
   ]
 }
