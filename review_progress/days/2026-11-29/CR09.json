@@ -1,0 +1,160 @@
+{
+  "batch_id": "CR09",
+  "session_id": "2026-11-29-S01",
+  "date": "2026-11-29",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German; infinitive and complete Perfekt; if unknown write مش فاكر.",
+  "prompts": [
+    {
+      "exercise_id": "2026-11-29-S01-CR09-E01",
+      "item_id": 355,
+      "prompt_ar": "يعيش تجربة أو يمر بموقف بنفسه",
+      "reference": {
+        "infinitive": "erleben",
+        "perfekt": "hat erlebt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR09-E02",
+      "item_id": 226,
+      "prompt_ar": "يتفق مع حد على مقابلة في وقت معين",
+      "reference": {
+        "infinitive": "sich verabreden",
+        "perfekt": "hat sich verabredet"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR09-E03",
+      "item_id": 276,
+      "prompt_ar": "يفعل / يعمل حاجة (زي: ماذا يمكنني أن أفعل؟)",
+      "reference": {
+        "infinitive": "tun",
+        "perfekt": "hat getan"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR09-E04",
+      "item_id": 147,
+      "prompt_ar": "يزيل حاجة من مكانها (زي إزالة خطأ من ملف)",
+      "reference": {
+        "infinitive": "entfernen",
+        "perfekt": "hat entfernt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR09-E05",
+      "item_id": 299,
+      "prompt_ar": "يعيش (حياته أو بمفرده)",
+      "reference": {
+        "infinitive": "leben",
+        "perfekt": "hat gelebt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR09-E06",
+      "item_id": 110,
+      "prompt_ar": "يتذكر حاجة (فعل انعكاسي)",
+      "reference": {
+        "infinitive": "sich erinnern",
+        "perfekt": "hat sich erinnert"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR09-E07",
+      "item_id": 58,
+      "prompt_ar": "يتوقف عن فعل حاجة",
+      "reference": {
+        "infinitive": "aufhören",
+        "perfekt": "hat aufgehört"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR09-E08",
+      "item_id": 259,
+      "prompt_ar": "يفتح الحنفية باللف أو يعلي الصوت",
+      "reference": {
+        "infinitive": "aufdrehen",
+        "perfekt": "hat aufgedreht"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR09-E09",
+      "item_id": 282,
+      "prompt_ar": "يمسح بإيده بحنان على حيوان",
+      "reference": {
+        "infinitive": "streicheln",
+        "perfekt": "hat gestreichelt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR09-E10",
+      "item_id": 167,
+      "prompt_ar": "يهتم بحاجة ويتولى أمرها (فعل انعكاسي مع حرف جر)",
+      "reference": {
+        "infinitive": "sich kümmern um",
+        "perfekt": "hat sich gekümmert"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    }
+  ]
+}
