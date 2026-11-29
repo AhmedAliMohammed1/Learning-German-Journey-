@@ -86,7 +86,8 @@
     "CR12",
     "CR13",
     "CR14",
-    "CR15"
+    "CR15",
+    "GR03"
   ],
   "completed_batches": [
     "CR08",
@@ -99,6 +100,7 @@
     "CR15"
   ],
   "status": "open",
-  "grammar_status": "pending",
-  "sentences_completed": 0
+  "grammar_status": "in_progress",
+  "sentences_completed": 0,
+  "perfekt_status": "deferred_by_learner"
 }
