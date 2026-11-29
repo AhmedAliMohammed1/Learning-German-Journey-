@@ -25,21 +25,21 @@
   "current_date": "2026-11-29",
   "session_id": "2026-11-29-S01",
   "active_batch": {
-    "batch_id": "CR12",
-    "path": "review_progress/days/2026-11-29/CR12.json",
+    "batch_id": "CR13",
+    "path": "review_progress/days/2026-11-29/CR13.json",
     "status": "issued"
   },
   "day_plan": "review_progress/days/2026-11-29/plan.json",
   "coverage": {
     "verbs": 60,
-    "vocabulary": 48,
+    "vocabulary": 57,
     "perfekt": 29,
-    "vocabulary_skipped": 2,
+    "vocabulary_skipped": 3,
     "grammar_topics_reviewed": 1,
     "context_sentences": 5
   },
   "status": "active",
-  "next_action": "Grade CR12; CR11 seven correct lexical, two wrong, one low-priority skip. Articles/plurals unattempted. Preserve due retests.",
+  "next_action": "Grade CR13; CR12 five correct lexical, three partial, one wrong, one low-priority skip. Articles/plurals unattempted. Preserve due retests.",
   "deferred_new_items": [
     {
       "type": "verb",
