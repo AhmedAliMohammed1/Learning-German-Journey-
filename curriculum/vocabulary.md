@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**604 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**618 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -614,6 +614,16 @@
 | V606 | notwendig | — | ضروري / لازم | Es ist notwendig, regelmäßig Deutsch zu lernen. | من الضروري إنك تذاكر ألماني بانتظام. | adjective | introduced |
 | V607 | nötig | — | لازم / ضروري / مطلوب | Ist das wirklich nötig? | هل ده لازم فعلًا؟ | adjective / adverb | introduced |
 | V608 | dringend | — | عاجل / بشكل ملح | Ich brauche dringend Hilfe. | أنا محتاج مساعدة بشكل عاجل. | adjective / adverb | introduced |
+| V609 | der Antrag | die Anträge | الطلب الرسمي | Ich stelle einen Antrag. | أنا بقدم طلب رسمي. | noun | introduced |
+| V610 | rechtzeitig | — | في الوقت المناسب قبل فوات الأوان | Ich komme rechtzeitig an. | أنا بوصل في الوقت المناسب. | adverb | introduced |
+| V611 | die Schwierigkeit | die Schwierigkeiten | الصعوبة | Wir überwinden die Schwierigkeiten. | إحنا بنتغلب على الصعوبات. | noun | introduced |
+| V612 | die Verantwortung | عادة بدون جمع | المسؤولية | Ich übernehme Verantwortung. | أنا بتحمل المسؤولية. | noun | introduced |
+| V613 | die Familie | die Familien | الأسرة | Ich besuche meine Familie. | أنا بزور أهلي. | noun | introduced |
+| V614 | das Meeting | die Meetings | الاجتماع | Das Meeting beginnt um neun Uhr. | الاجتماع بيبدأ الساعة تسعة. | noun | introduced |
+| V615 | das Wort | die Wörter / die Worte | الكلمة | Ich lerne neue Wörter. | أنا بتعلم كلمات جديدة. | noun | introduced |
+| V616 | die Zeit | die Zeiten | الوقت | Ich habe heute keine Zeit. | معنديش وقت النهارده. | noun | introduced |
+| V617 | erfolgreich | — | ناجح / بنجاح | Ich möchte erfolgreich sein. | أنا عايز أكون ناجح. | adjective_adverb | introduced |
+| V618 | die Sprache | die Sprachen | اللغة | Ich lerne eine neue Sprache. | أنا بتعلم لغة جديدة. | noun | introduced |
 
 ## Learning notes
 
