@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**619 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**629 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -625,6 +625,16 @@
 | V617 | erfolgreich | — | ناجح / بنجاح | Ich möchte erfolgreich sein. | أنا عايز أكون ناجح. | adjective_adverb | introduced |
 | V618 | die Sprache | die Sprachen | اللغة | Ich lerne eine neue Sprache. | أنا بتعلم لغة جديدة. | noun | introduced |
 | V619 | jemanden davon überzeugen | jemanden (Akk) davon überzeugen, etwas zu tun / dass ... | يقنع شخصًا بحاجة / إنه يعمل حاجة | Ich möchte meinen Bruder davon überzeugen, die Preise zu vergleichen. | أنا عايز أقنع أخويا إنه يقارن الأسعار. | expression | introduced |
+| V620 | jemanden um etwas bitten | jemanden (Akk) um etwas (Akk) bitten | يطلب حاجة من شخص | Ich bitte dich um Hilfe. | أنا بطلب منك المساعدة. | expression | introduced |
+| V621 | eine Entscheidung treffen | — | يتخذ قرارًا | Wir müssen eine Entscheidung treffen. | لازم ناخد قرار. | expression | introduced |
+| V622 | einen Antrag stellen | — | يقدم طلبًا رسميًا | Ich möchte einen Antrag stellen. | أنا عايز أقدم طلب رسمي. | expression | introduced |
+| V623 | Verantwortung übernehmen | — | يتحمل المسؤولية | Ich möchte Verantwortung übernehmen. | أنا عايز أتحمل المسؤولية. | expression | introduced |
+| V624 | die Information | die Informationen | المعلومة | Ich überprüfe die Informationen. | أنا براجع المعلومات. | noun | introduced |
+| V625 | die Lösung | die Lösungen | الحل | Wir suchen eine passende Lösung. | إحنا بندور على حل مناسب. | noun | introduced |
+| V626 | der Preis | die Preise | السعر | Wir vergleichen die Preise. | إحنا بنقارن الأسعار. | noun | introduced |
+| V627 | das Visum | die Visa / die Visen | التأشيرة / الفيزا | Ich möchte ein Visum beantragen. | أنا عايز أقدم طلب للحصول على فيزا. | noun | introduced |
+| V628 | das Wochenende | die Wochenenden | عطلة نهاية الأسبوع | Am Wochenende arbeite ich nicht. | أنا مش بشتغل في الويك إند. | noun | introduced |
+| V629 | mehr als nötig | — | أكتر من اللازم | Ich möchte nicht mehr als nötig bezahlen. | أنا مش عايز أدفع أكتر من اللازم. | expression | introduced |
 
 ## Learning notes
 
