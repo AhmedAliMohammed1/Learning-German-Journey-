@@ -25,21 +25,21 @@
   "current_date": "2026-11-29",
   "session_id": "2026-11-29-S01",
   "active_batch": {
-    "batch_id": "CR11",
-    "path": "review_progress/days/2026-11-29/CR11.json",
+    "batch_id": "CR12",
+    "path": "review_progress/days/2026-11-29/CR12.json",
     "status": "issued"
   },
   "day_plan": "review_progress/days/2026-11-29/plan.json",
   "coverage": {
     "verbs": 60,
-    "vocabulary": 39,
+    "vocabulary": 48,
     "perfekt": 29,
-    "vocabulary_skipped": 1,
+    "vocabulary_skipped": 2,
     "grammar_topics_reviewed": 1,
     "context_sentences": 5
   },
   "status": "active",
-  "next_action": "Grade CR11; day 2 verb first-pass complete, 23 exact correct, 2 alternatives, 2 partial, 3 nonexact including CR08 misread and two unknown. All day 2 Perfekt unattempted; preserve due retests.",
+  "next_action": "Grade CR12; CR11 seven correct lexical, two wrong, one low-priority skip. Articles/plurals unattempted. Preserve due retests.",
   "deferred_new_items": [
     {
       "type": "verb",
