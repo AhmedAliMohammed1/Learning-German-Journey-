@@ -24,14 +24,10 @@
   "current_day": 2,
   "current_date": "2026-11-29",
   "session_id": "2026-11-29-S01",
-  "active_batch": {
-    "batch_id": "CR08",
-    "path": "review_progress/days/2026-11-29/CR08.json",
-    "status": "issued"
-  },
+  "active_batch": null,
   "day_plan": "review_progress/days/2026-11-29/plan.json",
   "coverage": {
-    "verbs": 30,
+    "verbs": 40,
     "vocabulary": 39,
     "perfekt": 29,
     "vocabulary_skipped": 1,
@@ -39,7 +35,7 @@
     "context_sentences": 5
   },
   "status": "active",
-  "next_action": "Grade CR08; preserve previous due retests and reconcile unsaved warmup evidence. Learner explicitly requested first-pass batch now.",
+  "next_action": "CR08 graded: 9/10 infinitives, no Perfekt attempts. Retest missing Perfekt and wrong lemma; next first-pass CR09 if learner continues. Prior due retests preserved.",
   "deferred_new_items": [
     {
       "type": "verb",
