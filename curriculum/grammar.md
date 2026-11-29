@@ -943,3 +943,7 @@ Introduced simple conditional/hypothetical and polite wish expression using conj
 - First four translations graded. E01 fully correct; retest wirst, kein Auto and finite verb placement in wenn with Futur I in the main clause.
 
 - E05–E07 retained final infinitives and appropriate main-clause placement. Auxiliary agreement (wirst, werden, wird), negation and subordinate ankommt require fresh practice.
+
+## GR02 — sentence links, modal verbs and infinitive review (2026-11-29)
+
+See [rule sheet and targeted retest plan](../review_progress/GR02_RULES_AND_RETEST.md) for the structured lesson, documented errors and next-session warm-up. Ten partial answers assessed; no mastery inferred.
