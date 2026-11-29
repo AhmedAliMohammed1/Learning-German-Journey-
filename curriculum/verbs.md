@@ -1,4 +1,4 @@
-# Verb curriculum — 396 introduced verbs
+# Verb curriculum — 398 introduced verbs
 
 There is **no fixed final verb target**. This is one open-ended verb inventory. Every future new verb gets the next sequential ID.
 
@@ -404,6 +404,8 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 394 | beginnen | يبدأ | ich beginne | hat begonnen | Ich beginne mit der Arbeit. | introduced | Example Arabic: أنا ببدأ الشغل. Deferred from current comprehensive review snapshot. |
 | 395 | verschwenden | يهدر / يضيع | ich verschwende | hat verschwendet | Ich verschwende keine Zeit. | introduced | Example Arabic: أنا مش بضيع وقت. Deferred from current comprehensive review snapshot. |
 | 396 | überzeugen | يقنع شخصًا | ich überzeuge; du überzeugst; er überzeugt | hat überzeugt | Ich versuche, ihn davon zu überzeugen, die Preise zu vergleichen. | introduced | jemanden (Akk) von etwas (Dat) überzeugen; jemanden davon überzeugen, etwas zu tun / dass ...; inseparable; Arabic example: أنا بحاول أقنعه إنه يقارن الأسعار. Deferred from current comprehensive review snapshot. |
+| 397 | organisieren | ينظم | ich organisiere; er organisiert | hat organisiert | Ich organisiere meine Zeit. | introduced | Regular inseparable -ieren; Akk. Arabic example: أنا بنظم وقتي. Deferred from current comprehensive review snapshot. |
+| 398 | einreichen | يقدم / يسلم مستندات رسميًا | ich reiche ein; er reicht ein | hat eingereicht | Ich muss die Unterlagen einreichen. | introduced | Separable; einzureichen; Akk. Arabic example: أنا لازم أقدم المستندات. Deferred from current comprehensive review snapshot. |
 
 ## How to read the table
 
