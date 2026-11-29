@@ -12,13 +12,33 @@
       "reference": {
         "sentence": "Ich möchte mit dem Kollegen sprechen, mit dem ich gestern gearbeitet habe."
       },
-      "status": "pending",
+      "status": "graded",
       "dimensions": [
         "relative_clause",
         "case",
         "verb_order",
         "infinitive_structure",
         "spelling"
+      ],
+      "learner_answer_raw": "Ich will mit dem Kollege sprechen, dass ihn ich gestern gearbeitet habe",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "relative_clause": "incorrect",
+        "case": "partial",
+        "verb_order": "partial",
+        "infinitive_structure": "correct",
+        "spelling": "partial"
+      },
+      "correction": "Ich will mit dem Kollegen sprechen, mit dem ich gestern gearbeitet habe.",
+      "note": "Relative clause mit dem; weak noun Kollegen; will is valid.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
       ]
     },
     {
@@ -27,13 +47,33 @@
       "reference": {
         "sentence": "Die Unterlagen, um die mich der Chef gebeten hat, sind sehr wichtig."
       },
-      "status": "pending",
+      "status": "graded",
       "dimensions": [
         "relative_clause",
         "case",
         "verb_order",
         "infinitive_structure",
         "spelling"
+      ],
+      "learner_answer_raw": "Die Unterlagen, dass die der Chef um mich gebeten hat, sehr notwindig",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "relative_clause": "incorrect",
+        "case": "incorrect",
+        "verb_order": "incorrect",
+        "infinitive_structure": "not_applicable",
+        "spelling": "partial"
+      },
+      "correction": "Die Unterlagen, um die mich der Chef gebeten hat, sind sehr wichtig.",
+      "note": "jemanden um etwas bitten; um die mich; missing sind; wichtig versus notwendig; spelling.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
       ]
     },
     {
@@ -42,13 +82,33 @@
       "reference": {
         "sentence": "Ich versuche, mich an die Besprechung zu erinnern, an der ich letzte Woche teilgenommen habe."
       },
-      "status": "pending",
+      "status": "graded",
       "dimensions": [
         "relative_clause",
         "case",
         "verb_order",
         "infinitive_structure",
         "spelling"
+      ],
+      "learner_answer_raw": "Ich versuche, an mich zu erinnern,den Termin, an dem letzt Woche teilgenommen zu haben",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "relative_clause": "partial",
+        "case": "partial",
+        "verb_order": "incorrect",
+        "infinitive_structure": "partial",
+        "spelling": "partial"
+      },
+      "correction": "Ich versuche, mich an den Termin zu erinnern, an dem ich letzte Woche teilgenommen habe.",
+      "note": "sich an + Akk erinnern, an + Dat teilnehmen; an dem correct for Termin; missing ich and finite habe; letzte Woche.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
       ]
     },
     {
@@ -57,13 +117,33 @@
       "reference": {
         "sentence": "Ich habe mich entschieden, den Bericht, über den wir gestern gesprochen haben, zu überprüfen und zu versuchen, die Fehler zu korrigieren, bevor ich ihn dem Chef schicke, um ihm beweisen zu können, dass ich Verantwortung übernehmen kann."
       },
-      "status": "pending",
+      "status": "graded",
       "dimensions": [
         "relative_clause",
         "case",
         "verb_order",
         "infinitive_structure",
         "spelling"
+      ],
+      "learner_answer_raw": "Ich habe mich entschieden, den Bericht zu überprüfen, dass den wir gestern gesprochen haben, und zu versuchen ,die Fehler zu korrigieren, bevor ich die den Chef schicke, um ihn beweisen und die Verantwortung übernehmen  zu können",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "relative_clause": "incorrect",
+        "case": "incorrect",
+        "verb_order": "partial",
+        "infinitive_structure": "partial",
+        "spelling": "correct"
+      },
+      "correction": "Ich habe mich entschieden, den Bericht, über den wir gestern gesprochen haben, zu überprüfen und zu versuchen, die Fehler zu korrigieren, bevor ich ihn dem Chef schicke, um ihm beweisen zu können, dass ich Verantwortung übernehmen kann.",
+      "note": "sprechen über + Akk; ihn dem Chef schicken; ihm beweisen; dass clause for proposition; decision and nested versuchen structure correct.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
       ]
     },
     {
