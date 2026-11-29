@@ -254,7 +254,39 @@
       "vocabulary_ids": [
         "V328"
       ],
-      "status": "pending"
+      "status": "graded",
+      "assessment": {
+        "raw": "Ich muss, das Handy auszuschalten, und das Tür zu schließen, und mich zu konzentieren, um Hausaufgabe zu schaffen und die Wörte zu wiederholen, dass ich gelernt habe.",
+        "correction": "Ich muss das Handy ausschalten, die Tür schließen und mich konzentrieren, um die Hausaufgaben erledigen und die Wörter, die ich gelernt habe, wiederholen zu können.",
+        "overall": "partial",
+        "dimensions": {
+          "dass": "not_assessed",
+          "zu": "partial",
+          "separable_zu": "correct_form_wrong_context",
+          "purpose": "partial",
+          "word_order": "partial",
+          "relative_clause": "incorrect",
+          "vocabulary": "partial",
+          "case": "partial",
+          "conjugation": "partial",
+          "punctuation": "partial"
+        },
+        "errors": [
+          "müssen governs bare infinitives, no zu or comma immediately after muss",
+          "die Tür, feminine",
+          "konzentrieren spelling",
+          "die Hausaufgaben or die Hausaufgabe",
+          "schaffen possible alternative for managing to complete homework; erledigen more direct",
+          "Wörter plural",
+          "relative pronoun die instead of dass",
+          "können omitted from purpose clause; shared modal zu können",
+          "remove commas before simple coordinating und"
+        ],
+        "hint_used": true,
+        "hint_note": "General grammar and specific focus areas supplied before attempt, no exact answer given.",
+        "assessed_date": "2026-11-29",
+        "retest_due": "2026-11-30"
+      }
     },
     {
       "exercise_id": "GR02-extra-07",
@@ -339,10 +371,10 @@
     }
   ],
   "summary": {
-    "graded": 5,
-    "partial": 5,
+    "graded": 6,
+    "partial": 6,
     "fully_correct": 0,
-    "pending": 5,
+    "pending": 4,
     "priority": [
       "parallel zu infinitives",
       "separable zu",
