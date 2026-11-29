@@ -3,7 +3,7 @@
   "session_id": "2026-11-29-S01",
   "date": "2026-11-29",
   "mode": "isolated_recall",
-  "status": "issued",
+  "status": "graded",
   "instructions": "Arabic to German; for nouns include article and plural where applicable; other entries use canonical form. If unknown write مش فاكر.",
   "prompts": [
     {
@@ -17,8 +17,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "denn",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "denn — —",
+      "note": "Independent lexical recall correct.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR11-E02",
@@ -31,8 +50,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "froh",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "froh — Adjektiv; froher; am frohesten; frohe Weihnachten / frohe Ostern; froh über + Akkusativ",
+      "note": "Independent lexical recall correct.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR11-E03",
@@ -45,8 +83,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "grau",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "grau — Adjektiv; grauer; am grau(e)sten",
+      "note": "Independent lexical recall correct.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR11-E04",
@@ -61,8 +118,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "مش فاكر",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "incorrect",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Durchbruch — die Durchbrüche",
+      "note": "Explicit unknown.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR11-E05",
@@ -77,8 +157,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "boden",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Boden — die Böden",
+      "note": "Lexical recall correct; article and plural not supplied; noun capitalization needs attention.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR11-E06",
@@ -91,8 +194,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "gut",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "gut — —",
+      "note": "Independent lexical recall correct.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR11-E07",
@@ -107,8 +229,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "bescheid",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "incorrect",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Auskunft — die Auskünfte",
+      "note": "Confused Bescheid (notice/decision) with Auskunft (information).",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR11-E08",
@@ -123,8 +268,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "flasche",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Flasche — die Flaschen",
+      "note": "Lexical recall correct; article and plural not supplied; noun capitalization needs attention.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR11-E09",
@@ -139,8 +307,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "tasse",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Tasse — die Tassen",
+      "note": "Lexical recall correct; article and plural not supplied; noun capitalization needs attention.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR11-E10",
@@ -154,8 +345,30 @@
         "lexical_recall",
         "article_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "skipped",
+      "kind": "first_pass",
+      "learner_answer_raw": "مش حاسو مهم !",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "not_answered",
+        "article_recall": "not_answered"
+      },
+      "correction": "der Pazifik — Eigenname: der Pazifische Ozean; normalerweise kein Plural",
+      "note": "Learner considers geographical name low priority; skip without deleting.",
+      "next_retest_date": null,
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "untested",
+        "article_recall": "untested"
+      },
+      "priority": "low"
     }
   ]
 }
