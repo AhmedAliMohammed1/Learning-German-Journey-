@@ -3,7 +3,7 @@
   "session_id": "2026-11-29-S01",
   "date": "2026-11-29",
   "mode": "isolated_recall",
-  "status": "issued",
+  "status": "graded",
   "instructions": "Arabic to German; infinitive and complete Perfekt; if unknown write مش فاكر.",
   "prompts": [
     {
@@ -18,8 +18,30 @@
         "infinitive_recall",
         "perfekt_form_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "aufmachen",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "valid_alternative",
+        "perfekt_form_recall": "not_answered",
+        "participle_recall": "not_answered"
+      },
+      "correction": "öffnen — hat geöffnet; valid alternative aufmachen — hat aufgemacht",
+      "note": "Valid semantic alternative, canonical öffnen not independently recalled.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "weak",
+        "perfekt_form_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR10-E02",
@@ -33,8 +55,30 @@
         "infinitive_recall",
         "perfekt_form_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "mieten",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct",
+        "perfekt_form_recall": "not_answered",
+        "participle_recall": "not_answered"
+      },
+      "correction": "mieten — hat gemietet",
+      "note": "Infinitive correct; Perfekt not supplied.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing",
+        "perfekt_form_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR10-E03",
@@ -48,8 +92,30 @@
         "infinitive_recall",
         "perfekt_form_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "parken",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct",
+        "perfekt_form_recall": "not_answered",
+        "participle_recall": "not_answered"
+      },
+      "correction": "parken — hat geparkt",
+      "note": "Infinitive correct; Perfekt not supplied.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing",
+        "perfekt_form_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR10-E04",
@@ -63,8 +129,30 @@
         "infinitive_recall",
         "perfekt_form_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "leihen",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct",
+        "perfekt_form_recall": "not_answered",
+        "participle_recall": "not_answered"
+      },
+      "correction": "leihen — hat geliehen",
+      "note": "Infinitive correct; Perfekt not supplied.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing",
+        "perfekt_form_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR10-E05",
@@ -78,8 +166,30 @@
         "infinitive_recall",
         "perfekt_form_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "verkaufen",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct",
+        "perfekt_form_recall": "not_answered",
+        "participle_recall": "not_answered"
+      },
+      "correction": "verkaufen — hat verkauft",
+      "note": "Infinitive correct; Perfekt not supplied.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing",
+        "perfekt_form_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR10-E06",
@@ -93,8 +203,30 @@
         "infinitive_recall",
         "perfekt_form_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "installienren",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "partial",
+        "perfekt_form_recall": "not_answered",
+        "participle_recall": "not_answered"
+      },
+      "correction": "installieren — hat installiert",
+      "note": "Spelling error, recognizable target.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "weak",
+        "perfekt_form_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR10-E07",
@@ -108,8 +240,30 @@
         "infinitive_recall",
         "perfekt_form_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "kopieren",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct",
+        "perfekt_form_recall": "not_answered",
+        "participle_recall": "not_answered"
+      },
+      "correction": "kopieren — hat kopiert",
+      "note": "Infinitive correct; Perfekt not supplied.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing",
+        "perfekt_form_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR10-E08",
@@ -123,8 +277,30 @@
         "infinitive_recall",
         "perfekt_form_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "zuhören",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct",
+        "perfekt_form_recall": "not_answered",
+        "participle_recall": "not_answered"
+      },
+      "correction": "zuhören — hat zugehört",
+      "note": "Infinitive correct; Perfekt not supplied.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing",
+        "perfekt_form_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR10-E09",
@@ -138,8 +314,30 @@
         "infinitive_recall",
         "perfekt_form_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "probieren",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct",
+        "perfekt_form_recall": "not_answered",
+        "participle_recall": "not_answered"
+      },
+      "correction": "probieren — hat probiert",
+      "note": "Infinitive correct; Perfekt not supplied.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing",
+        "perfekt_form_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR10-E10",
@@ -153,8 +351,30 @@
         "infinitive_recall",
         "perfekt_form_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "sich wünschen",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct",
+        "perfekt_form_recall": "not_answered",
+        "participle_recall": "not_answered"
+      },
+      "correction": "sich wünschen — hat sich gewünscht",
+      "note": "Infinitive correct; Perfekt not supplied.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing",
+        "perfekt_form_recall": "untested"
+      }
     }
   ]
 }
