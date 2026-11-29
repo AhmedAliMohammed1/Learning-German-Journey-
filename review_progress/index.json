@@ -24,11 +24,7 @@
   "current_day": 2,
   "current_date": "2026-11-29",
   "session_id": "2026-11-29-S01",
-  "active_batch": {
-    "batch_id": "CR15",
-    "path": "review_progress/days/2026-11-29/CR15.json",
-    "status": "issued"
-  },
+  "active_batch": null,
   "day_plan": "review_progress/days/2026-11-29/plan.json",
   "coverage": {
     "verbs": 60,
@@ -39,7 +35,7 @@
     "context_sentences": 5
   },
   "status": "active",
-  "next_action": "Grade CR15 same-day retest; CR14 Erfolg omitted, learner reports knowing it, no independent answer; preserve scheduled spaced retests and coverage unchanged.",
+  "next_action": "CR15 graded: 14 correct, 4 partial, 1 learner low-priority skip; no first-pass coverage increment. Next: Perfekt, grammar and scheduled spaced retests; prior grammar evidence sync remains pending.",
   "deferred_new_items": [
     {
       "type": "verb",
