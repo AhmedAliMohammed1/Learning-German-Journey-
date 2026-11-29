@@ -20,7 +20,10 @@
         "plural_recall"
       ],
       "status": "pending",
-      "kind": "first_pass"
+      "kind": "first_pass",
+      "learner_answer_raw": "",
+      "note": "Blank answer; remains pending. Correction displayed in feedback, next answer must be recorded as supported, not independent.",
+      "feedback_reference_revealed": true
     },
     {
       "exercise_id": "2026-11-29-S01-CR14-E02",
@@ -35,8 +38,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "schiff",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "das Schiff — die Schiffe",
+      "note": "Lexical recall correct; article/plural omitted; capitalization needs attention.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR14-E03",
@@ -51,8 +77,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "stuhl",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Stuhl — die Stühle",
+      "note": "Lexical recall correct; article/plural omitted; capitalization needs attention.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR14-E04",
@@ -65,8 +114,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "wasserdicht",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "wasserdicht — — (Adjektiv: auch wasserdichte, wasserdichter; Steigerung selten)",
+      "note": "Independent lexical recall correct.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR14-E05",
@@ -81,8 +149,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "geschäfte , läden",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "correct"
+      },
+      "correction": "der Laden — die Läden",
+      "note": "Correct target plural Läden and valid synonym Geschäfte; singular and article omitted.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR14-E06",
@@ -97,8 +188,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "gebäude",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "das Gebäude — die Gebäude",
+      "note": "Lexical recall correct; article/plural omitted; capitalization needs attention.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR14-E07",
@@ -111,8 +225,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "am wochenende",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "am Wochenende — —",
+      "note": "Independent lexical recall correct.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR14-E08",
@@ -127,8 +260,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "das licht",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "correct",
+        "plural_recall": "not_answered"
+      },
+      "correction": "das Licht — die Lichter",
+      "note": "Correct article and lemma; capitalization correction; plural omitted.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "practicing",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR14-E09",
@@ -141,8 +297,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "Ach komm!",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "partial"
+      },
+      "correction": "doch — —",
+      "note": "Phrase Ach komm! conveys some pragmatic meaning, but particle doch not recalled.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR14-E10",
@@ -157,8 +332,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "miete",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Miete — die Mieten",
+      "note": "Lexical recall correct; article/plural omitted; capitalization needs attention.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     }
   ]
 }
