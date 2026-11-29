@@ -1,0 +1,85 @@
+{
+  "batch_id": "GR03",
+  "session_id": "2026-11-29-S01",
+  "date": "2026-11-29",
+  "mode": "context_sentences",
+  "status": "issued",
+  "topic": "Relativsätze mit Präpositionen",
+  "prompts": [
+    {
+      "exercise_id": "2026-11-29-S01-GR03-E01",
+      "prompt_ar": "أنا عايز أتكلم مع الزميل اللي اشتغلت معاه امبارح.",
+      "reference": {
+        "sentence": "Ich möchte mit dem Kollegen sprechen, mit dem ich gestern gearbeitet habe."
+      },
+      "status": "pending",
+      "dimensions": [
+        "relative_clause",
+        "case",
+        "verb_order",
+        "infinitive_structure",
+        "spelling"
+      ]
+    },
+    {
+      "exercise_id": "2026-11-29-S01-GR03-E02",
+      "prompt_ar": "المستندات اللي المدير طلبها مني مهمة جدًا.",
+      "reference": {
+        "sentence": "Die Unterlagen, um die mich der Chef gebeten hat, sind sehr wichtig."
+      },
+      "status": "pending",
+      "dimensions": [
+        "relative_clause",
+        "case",
+        "verb_order",
+        "infinitive_structure",
+        "spelling"
+      ]
+    },
+    {
+      "exercise_id": "2026-11-29-S01-GR03-E03",
+      "prompt_ar": "أنا بحاول أفتكر الاجتماع اللي شاركت فيه الأسبوع اللي فات.",
+      "reference": {
+        "sentence": "Ich versuche, mich an die Besprechung zu erinnern, an der ich letzte Woche teilgenommen habe."
+      },
+      "status": "pending",
+      "dimensions": [
+        "relative_clause",
+        "case",
+        "verb_order",
+        "infinitive_structure",
+        "spelling"
+      ]
+    },
+    {
+      "exercise_id": "2026-11-29-S01-GR03-E04",
+      "prompt_ar": "أنا قررت أراجع التقرير اللي اتكلمنا عنه امبارح وأحاول أصحح الأخطاء قبل ما أبعته للمدير، علشان أقدر أثبت له إني قادر أتحمل المسؤولية.",
+      "reference": {
+        "sentence": "Ich habe mich entschieden, den Bericht, über den wir gestern gesprochen haben, zu überprüfen und zu versuchen, die Fehler zu korrigieren, bevor ich ihn dem Chef schicke, um ihm beweisen zu können, dass ich Verantwortung übernehmen kann."
+      },
+      "status": "pending",
+      "dimensions": [
+        "relative_clause",
+        "case",
+        "verb_order",
+        "infinitive_structure",
+        "spelling"
+      ]
+    },
+    {
+      "exercise_id": "2026-11-29-S01-GR03-E05",
+      "prompt_ar": "أنا اكتشفت إن صاحبي نسي يتصل بالموظفة اللي كان مستني رد منها، ولذلك قررت أساعده يجهز المستندات اللي محتاج يقدمها، علشان يقدر يحقق هدفه من غير ما يضطر يأجل الموعد.",
+      "reference": {
+        "sentence": "Ich habe festgestellt, dass mein Freund vergessen hat, die Sachbearbeiterin anzurufen, von der er eine Antwort erwartet hat. Deshalb habe ich mich entschieden, ihm zu helfen, die Unterlagen vorzubereiten, die er einreichen muss, damit er sein Ziel erreichen kann, ohne den Termin verschieben zu müssen."
+      },
+      "status": "pending",
+      "dimensions": [
+        "relative_clause",
+        "case",
+        "verb_order",
+        "infinitive_structure",
+        "spelling"
+      ]
+    }
+  ]
+}
