@@ -1,0 +1,164 @@
+{
+  "batch_id": "CR14",
+  "session_id": "2026-11-29-S01",
+  "date": "2026-11-29",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German; for nouns include article and plural where applicable. If unknown write مش فاكر.",
+  "prompts": [
+    {
+      "exercise_id": "2026-11-29-S01-CR14-E01",
+      "item_id": "V365",
+      "prompt_ar": "النجاح / الإنجاز",
+      "reference": {
+        "german": "der Erfolg",
+        "plural_or_reference": "die Erfolge"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR14-E02",
+      "item_id": "V207",
+      "prompt_ar": "السفينة",
+      "reference": {
+        "german": "das Schiff",
+        "plural_or_reference": "die Schiffe"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR14-E03",
+      "item_id": "V026",
+      "prompt_ar": "الكرسي",
+      "reference": {
+        "german": "der Stuhl",
+        "plural_or_reference": "die Stühle"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR14-E04",
+      "item_id": "V392",
+      "prompt_ar": "ضد الميه / محكم ضد دخول الماء",
+      "reference": {
+        "german": "wasserdicht",
+        "plural_or_reference": "— (Adjektiv: auch wasserdichte, wasserdichter; Steigerung selten)"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR14-E05",
+      "item_id": "V218",
+      "prompt_ar": "المحل / الدكان",
+      "reference": {
+        "german": "der Laden",
+        "plural_or_reference": "die Läden"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR14-E06",
+      "item_id": "V082",
+      "prompt_ar": "المبنى",
+      "reference": {
+        "german": "das Gebäude",
+        "plural_or_reference": "die Gebäude"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR14-E07",
+      "item_id": "V050",
+      "prompt_ar": "في عطلة نهاية الأسبوع",
+      "reference": {
+        "german": "am Wochenende",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR14-E08",
+      "item_id": "V133",
+      "prompt_ar": "النور / الضوء",
+      "reference": {
+        "german": "das Licht",
+        "plural_or_reference": "die Lichter"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR14-E09",
+      "item_id": "V182",
+      "prompt_ar": "أداة للتشجيع أو الإلحاح أو الاعتراض حسب السياق (زي: تعالى بقى!)",
+      "reference": {
+        "german": "doch",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR14-E10",
+      "item_id": "V118",
+      "prompt_ar": "الإيجار / قيمة الإيجار",
+      "reference": {
+        "german": "die Miete",
+        "plural_or_reference": "die Mieten"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    }
+  ]
+}
