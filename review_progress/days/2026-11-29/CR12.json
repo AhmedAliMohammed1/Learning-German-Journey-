@@ -3,7 +3,7 @@
   "session_id": "2026-11-29-S01",
   "date": "2026-11-29",
   "mode": "isolated_recall",
-  "status": "issued",
+  "status": "graded",
   "instructions": "Arabic to German; for nouns include article and plural where applicable; other entries use canonical form. If unknown write مش فاكر.",
   "prompts": [
     {
@@ -18,8 +18,30 @@
         "lexical_recall",
         "article_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "skipped",
+      "kind": "first_pass",
+      "learner_answer_raw": "مش مهم",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "not_answered",
+        "article_recall": "not_answered"
+      },
+      "correction": "der Salbei — normalerweise kein Plural; botanisch: die Salbeien",
+      "note": "Learner explicitly considers herb low priority; skip without deleting.",
+      "next_retest_date": null,
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "untested",
+        "article_recall": "untested"
+      },
+      "priority": "low"
     },
     {
       "exercise_id": "2026-11-29-S01-CR12-E02",
@@ -34,8 +56,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "kirche",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Kirche — die Kirchen",
+      "note": "Lexical recall correct; article/plural omitted; noun capitalization needs attention.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR12-E03",
@@ -50,8 +95,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "arm",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Arm — die Arme; Dativ Plural: den Armen",
+      "note": "Lexical recall correct; article/plural omitted; noun capitalization needs attention.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR12-E04",
@@ -64,8 +132,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "austuralia",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "partial"
+      },
+      "correction": "Australien — —",
+      "note": "Recognizable country name; incorrect German spelling.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR12-E05",
@@ -80,8 +167,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "apfel",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Apfel — die Äpfel",
+      "note": "Lexical recall correct; article/plural omitted; noun capitalization needs attention.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR12-E06",
@@ -94,8 +204,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "öffentlich",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "öffentlich — —",
+      "note": "Independent lexical recall correct.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR12-E07",
@@ -108,8 +237,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "deutschsprache",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "partial"
+      },
+      "correction": "Deutsch — —; die deutsche Sprache",
+      "note": "Meaning recognized; use Deutsch or die deutsche Sprache.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR12-E08",
@@ -122,8 +270,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "schwach",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "schwach — —",
+      "note": "Independent lexical recall correct.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR12-E09",
@@ -136,8 +303,27 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "jedentag",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "partial"
+      },
+      "correction": "jeden Tag — —",
+      "note": "Correct components; spacing and capitalization error.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak"
+      }
     },
     {
       "exercise_id": "2026-11-29-S01-CR12-E10",
@@ -152,8 +338,31 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
-      "kind": "first_pass"
+      "status": "graded",
+      "kind": "first_pass",
+      "learner_answer_raw": "مش فاكر",
+      "assessment_date": "2026-11-29",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "incorrect",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Sängerin — die Sängerinnen",
+      "note": "Explicit unknown.",
+      "next_retest_date": "2026-11-30",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     }
   ]
 }
