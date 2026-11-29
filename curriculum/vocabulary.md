@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**643 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**647 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -649,6 +649,10 @@
 | V641 | jemandem etwas versprechen | Dativ person; Akkusativ thing | يوعد شخص بحاجة | Ich verspreche dir, pünktlich zu kommen. | أنا بوعدك إني أجي في المعاد. | expression | introduced |
 | V642 | jemandem etwas beweisen | Dativ person; Akkusativ thing | يثبت حاجة لشخص | Ich möchte meiner Familie beweisen, dass ich Verantwortung übernehmen kann. | أنا عايز أثبت لأهلي إني أقدر أتحمل المسؤولية. | expression | introduced |
 | V643 | jemanden ermutigen, etwas zu tun | Akkusativ person + zu-infinitive | يشجع شخص إنه يعمل حاجة | Ich ermutige ihn, nicht aufzugeben. | أنا بشجعه إنه ميستسلمش. | expression | introduced |
+| V644 | langfristig | — | طويل المدى | Ich habe langfristige Ziele. | عندي أهداف طويلة المدى. | adjective | introduced |
+| V645 | etwas aus den Augen verlieren | Akk | يفقد التركيز على حاجة / يغفل عنها | Ich möchte mein Ziel nicht aus den Augen verlieren. | مش عايز أفقد التركيز على هدفي. | expression | introduced |
+| V646 | sich entscheiden, etwas zu tun | reflexive + zu-infinitive | يقرر يعمل حاجة | Ich habe mich entschieden, ihn anzurufen. | قررت أتصل بيه. | expression | introduced |
+| V647 | stolz darauf sein, etwas getan zu haben | Perfektinfinitiv | يكون فخور إنه عمل حاجة | Ich bin stolz darauf, nicht aufgegeben zu haben. | أنا فخور إني مستسلمتش. | expression | introduced |
 
 ## Learning notes
 
