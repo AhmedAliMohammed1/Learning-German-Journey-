@@ -81,7 +81,9 @@
   "issued_batches": [
     "CR08"
   ],
-  "completed_batches": [],
+  "completed_batches": [
+    "CR08"
+  ],
   "status": "open",
   "grammar_status": "pending",
   "sentences_completed": 0
