@@ -1,0 +1,160 @@
+{
+  "batch_id": "CR10",
+  "session_id": "2026-11-29-S01",
+  "date": "2026-11-29",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German; infinitive and complete Perfekt; if unknown write مش فاكر.",
+  "prompts": [
+    {
+      "exercise_id": "2026-11-29-S01-CR10-E01",
+      "item_id": 55,
+      "prompt_ar": "يفتح باب أو شباك",
+      "reference": {
+        "infinitive": "öffnen",
+        "perfekt": "hat geöffnet"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR10-E02",
+      "item_id": 76,
+      "prompt_ar": "يستأجر شقة أو عربية",
+      "reference": {
+        "infinitive": "mieten",
+        "perfekt": "hat gemietet"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR10-E03",
+      "item_id": 328,
+      "prompt_ar": "يركن العربية",
+      "reference": {
+        "infinitive": "parken",
+        "perfekt": "hat geparkt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR10-E04",
+      "item_id": 158,
+      "prompt_ar": "يسلّف حد حاجة أو يستعير حاجة حسب التركيب",
+      "reference": {
+        "infinitive": "leihen",
+        "perfekt": "hat geliehen"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR10-E05",
+      "item_id": 42,
+      "prompt_ar": "يبيع حاجة",
+      "reference": {
+        "infinitive": "verkaufen",
+        "perfekt": "hat verkauft"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR10-E06",
+      "item_id": 132,
+      "prompt_ar": "يثبت برنامج على الكمبيوتر",
+      "reference": {
+        "infinitive": "installieren",
+        "perfekt": "hat installiert"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR10-E07",
+      "item_id": 138,
+      "prompt_ar": "ينسخ ملف أو نص",
+      "reference": {
+        "infinitive": "kopieren",
+        "perfekt": "hat kopiert"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR10-E08",
+      "item_id": 242,
+      "prompt_ar": "ينصت لحد وهو بيتكلم",
+      "reference": {
+        "infinitive": "zuhören",
+        "perfekt": "hat zugehört"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR10-E09",
+      "item_id": 174,
+      "prompt_ar": "يجرب حاجة أو يدوق الأكل",
+      "reference": {
+        "infinitive": "probieren",
+        "perfekt": "hat probiert"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR10-E10",
+      "item_id": 228,
+      "prompt_ar": "يتمنى حاجة لنفسه (فعل انعكاسي)",
+      "reference": {
+        "infinitive": "sich wünschen",
+        "perfekt": "hat sich gewünscht"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    }
+  ]
+}
