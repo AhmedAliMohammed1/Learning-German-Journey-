@@ -32,14 +32,14 @@
   "day_plan": "review_progress/days/2026-11-29/plan.json",
   "coverage": {
     "verbs": 60,
-    "vocabulary": 67,
+    "vocabulary": 76,
     "perfekt": 29,
     "vocabulary_skipped": 3,
     "grammar_topics_reviewed": 1,
     "context_sentences": 5
   },
   "status": "active",
-  "next_action": "Grade CR14; CR13 six exact, two valid alternatives, one partial, one incorrect. Article/plural unattempted; preserve due retests.",
+  "next_action": "CR14 item 31 remains pending: blank response, correction already displayed; ask whether skipped or attempted unknown, or accept supported recall. Nine other items graded. Then proceed to retests; Perfekt, articles/plurals and grammar remain pending.",
   "deferred_new_items": [
     {
       "type": "verb",
