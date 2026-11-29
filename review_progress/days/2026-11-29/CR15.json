@@ -1,0 +1,314 @@
+{
+  "batch_id": "CR15",
+  "session_id": "2026-11-29-S01",
+  "date": "2026-11-29",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Same-day error and alternative retest; separate from scheduled spaced retests. Arabic to German.",
+  "prompts": [
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E01",
+      "item_id": 282,
+      "prompt_ar": "يمسح بإيده بحنان على حيوان",
+      "reference": {
+        "infinitive": "streicheln",
+        "perfekt": "hat gestreichelt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR09-E09"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E02",
+      "item_id": "V178",
+      "prompt_ar": "إفادة أو معلومة من جهة أو موظف",
+      "reference": {
+        "german": "die Auskunft",
+        "plural_or_reference": "die Auskünfte"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR11-E07"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E03",
+      "item_id": 136,
+      "prompt_ar": "يفصل حاجة عن حاجة تانية",
+      "reference": {
+        "infinitive": "trennen",
+        "perfekt": "hat getrennt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR08-E07"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E04",
+      "item_id": "V220",
+      "prompt_ar": "خصوصًا / بشكل خاص",
+      "reference": {
+        "german": "besonders",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR13-E05"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E05",
+      "item_id": 226,
+      "prompt_ar": "يتفق مع حد على مقابلة في وقت معين",
+      "reference": {
+        "infinitive": "sich verabreden",
+        "perfekt": "hat sich verabredet"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR09-E02"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E06",
+      "item_id": "V303",
+      "prompt_ar": "مطربة / مغنية",
+      "reference": {
+        "german": "die Sängerin",
+        "plural_or_reference": "die Sängerinnen"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR12-E10"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E07",
+      "item_id": 355,
+      "prompt_ar": "يعيش تجربة أو يمر بموقف بنفسه",
+      "reference": {
+        "infinitive": "erleben",
+        "perfekt": "hat erlebt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR09-E01"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E08",
+      "item_id": "V502",
+      "prompt_ar": "اختراق أو إنجاز كبير ونقلة نوعية (مثل إنجاز علمي)",
+      "reference": {
+        "german": "der Durchbruch",
+        "plural_or_reference": "die Durchbrüche"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR11-E04"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E09",
+      "item_id": 132,
+      "prompt_ar": "يثبت برنامج على الكمبيوتر",
+      "reference": {
+        "infinitive": "installieren",
+        "perfekt": "hat installiert"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR10-E06"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E10",
+      "item_id": "V487",
+      "prompt_ar": "الحزام / سير التثبيت (مثل حزام الأمان)",
+      "reference": {
+        "german": "der Gurt",
+        "plural_or_reference": "die Gurte"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR13-E08"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E11",
+      "item_id": 276,
+      "prompt_ar": "يفعل / يعمل حاجة (زي: ماذا يمكنني أن أفعل؟)",
+      "reference": {
+        "infinitive": "tun",
+        "perfekt": "hat getan"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR09-E03"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E12",
+      "item_id": "V182",
+      "prompt_ar": "أداة للتشجيع أو الإلحاح أو الاعتراض حسب السياق (زي: تعالى بقى!)",
+      "reference": {
+        "german": "doch",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR14-E09"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E13",
+      "item_id": 55,
+      "prompt_ar": "يفتح باب أو شباك",
+      "reference": {
+        "infinitive": "öffnen",
+        "perfekt": "hat geöffnet"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR10-E01"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E14",
+      "item_id": "V470",
+      "prompt_ar": "التالي / الآتي (مثل الأسئلة التالية)",
+      "reference": {
+        "german": "folgend",
+        "plural_or_reference": "adjective inflection: folgende / folgender / folgendes / folgenden; e.g. die folgenden Fragen"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR13-E06"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E15",
+      "item_id": "V306",
+      "prompt_ar": "أستراليا",
+      "reference": {
+        "german": "Australien",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR12-E04"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E16",
+      "item_id": "V016",
+      "prompt_ar": "اللغة الألمانية",
+      "reference": {
+        "german": "Deutsch",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR12-E07"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E17",
+      "item_id": "V032",
+      "prompt_ar": "كل يوم",
+      "reference": {
+        "german": "jeden Tag",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR12-E09"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E18",
+      "item_id": "V365",
+      "prompt_ar": "النجاح / الإنجاز",
+      "reference": {
+        "german": "der Erfolg",
+        "plural_or_reference": "die Erfolge"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR14-E01"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR15-E19",
+      "item_id": "V035",
+      "prompt_ar": "محطة القطار",
+      "reference": {
+        "german": "der Bahnhof",
+        "plural_or_reference": "die Bahnhöfe"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR13-E02"
+    }
+  ]
+}
