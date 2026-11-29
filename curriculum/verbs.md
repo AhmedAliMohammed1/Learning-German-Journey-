@@ -1,4 +1,4 @@
-# Verb curriculum — 377 introduced verbs
+# Verb curriculum — 395 introduced verbs
 
 There is **no fixed final verb target**. This is one open-ended verb inventory. Every future new verb gets the next sequential ID.
 
@@ -391,6 +391,18 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 381 | vorziehen | يفضّل حاجة على حاجة تانية / يقدّم موعد | ich ziehe ... vor; du ziehst ... vor; er/sie/es zieht ... vor | hat vorgezogen | Ich ziehe den Zug dem Bus vor. | introduced | Separable strong verb; Präteritum zog ... vor; preferred thing Akkusativ, comparison Dativ; es vorziehen, etwas zu tun; einen Termin vorziehen. Example Arabic: أنا بفضّل القطر على الأتوبيس. Deferred from current comprehensive review snapshot. |
 | 382 | ermutigen | يشجّع شخصًا / يديله ثقة وشجاعة | ich ermutige; du ermutigst; er/sie/es ermutigt | hat ermutigt | Mein Lehrer ermutigt mich, Deutsch zu sprechen. | introduced | Regular inseparable verb; Präteritum ermutigte; jemanden (Akkusativ) ermutigen, etwas zu tun; jemanden zu etwas (Dativ) ermutigen. Example Arabic: المدرس بتاعي بيشجعني إني أتكلم ألماني. Deferred from current comprehensive review snapshot. |
 | 383 | sich fürchten | يخاف من شيء | ich fürchte mich; du fürchtest dich; er/sie/es fürchtet sich | hat sich gefürchtet | Ich fürchte mich vor Hunden. | introduced | Regular reflexive verb; Präteritum fürchtete sich; vor + Dativ; compare Angst haben (V283) and befürchten (#365). Example Arabic: أنا بخاف من الكلاب. Deferred outside current review snapshot. |
+| 384 | versuchen | يحاول | ich versuche | hat versucht | Ich versuche, Deutsch zu lernen. | introduced | Example Arabic: أنا بحاول أتعلم ألماني. Deferred from current comprehensive review snapshot. |
+| 385 | bitten | يطلب من شخص | ich bitte; du bittest; er bittet | hat gebeten | Ich bitte dich, mir zu helfen. | introduced | Example Arabic: أنا بطلب منك تساعدني. Deferred from current comprehensive review snapshot. |
+| 386 | bieten | يقدم / يعرض | ich biete; er bietet | hat geboten | Die Firma bietet mir eine Stelle. | introduced | Example Arabic: الشركة بتعرض عليا وظيفة. Deferred from current comprehensive review snapshot. |
+| 387 | überprüfen | يراجع / يتحقق من | ich überprüfe | hat überprüft | Ich überprüfe den Bericht. | introduced | Example Arabic: أنا براجع التقرير. Deferred from current comprehensive review snapshot. |
+| 388 | korrigieren | يصحح | ich korrigiere | hat korrigiert | Ich korrigiere die Fehler. | introduced | Example Arabic: أنا بصحح الأخطاء. Deferred from current comprehensive review snapshot. |
+| 389 | beweisen | يثبت | ich beweise; er beweist | hat bewiesen | Ich möchte es dir beweisen. | introduced | Example Arabic: أنا عايز أثبتلك ده. Deferred from current comprehensive review snapshot. |
+| 390 | übernehmen | يتولى / يتحمل | ich übernehme; du übernimmst; er übernimmt | hat übernommen | Ich übernehme Verantwortung. | introduced | Example Arabic: أنا بتحمل المسؤولية. Deferred from current comprehensive review snapshot. |
+| 391 | entdecken | يكتشف | ich entdecke | hat entdeckt | Ich entdecke etwas Neues. | introduced | Example Arabic: أنا بكتشف حاجة جديدة. Deferred from current comprehensive review snapshot. |
+| 392 | feststellen | يكتشف / يتبين / يلاحظ | ich stelle fest | hat festgestellt | Ich stelle fest, dass ich mehr lernen muss. | introduced | Example Arabic: أنا اكتشفت إن لازم أذاكر أكتر. Deferred from current comprehensive review snapshot. |
+| 393 | ändern | يغير | ich ändere | hat geändert | Ich ändere meine Gewohnheiten. | introduced | Example Arabic: أنا بغير عاداتي. Deferred from current comprehensive review snapshot. |
+| 394 | beginnen | يبدأ | ich beginne | hat begonnen | Ich beginne mit der Arbeit. | introduced | Example Arabic: أنا ببدأ الشغل. Deferred from current comprehensive review snapshot. |
+| 395 | verschwenden | يهدر / يضيع | ich verschwende | hat verschwendet | Ich verschwende keine Zeit. | introduced | Example Arabic: أنا مش بضيع وقت. Deferred from current comprehensive review snapshot. |
 
 ## How to read the table
 
