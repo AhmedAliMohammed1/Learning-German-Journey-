@@ -80,10 +80,12 @@
   "sentence_count": 5,
   "issued_batches": [
     "CR08",
-    "CR09"
+    "CR09",
+    "CR10"
   ],
   "completed_batches": [
-    "CR08"
+    "CR08",
+    "CR09"
   ],
   "status": "open",
   "grammar_status": "pending",
