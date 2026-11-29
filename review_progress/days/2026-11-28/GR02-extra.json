@@ -308,7 +308,42 @@
         "V106",
         "V364"
       ],
-      "status": "pending"
+      "status": "graded",
+      "assessment": {
+        "raw": "Ich befürchte, den Termin zu absagen, deshalb entscheide ich mich,den Sachbearbeiter zu anrufen und zu fragen, ob den Termin verziehen kann, um die Unterlagen abzugeben und beanzutragen .",
+        "correction": "Ich befürchte, dass der Termin abgesagt wird. Deshalb habe ich mich entschieden, den Sachbearbeiter anzurufen und ihn zu fragen, ob er den Termin vorziehen kann, damit ich die Unterlagen abgeben und den Antrag stellen kann.",
+        "overall": "partial",
+        "dimensions": {
+          "dass": "not_answered",
+          "zu": "partial",
+          "separable_zu": "partial",
+          "purpose": "partial",
+          "word_order": "partial",
+          "indirect_question": "partial",
+          "passive": "incorrect",
+          "vocabulary": "partial",
+          "case": "partial",
+          "conjugation": "partial",
+          "punctuation": "partial"
+        },
+        "errors": [
+          "den Termin absagen changes agency; passive dass der Termin abgesagt wird",
+          "zu absagen → abzusagen if infinitive needed",
+          "present entscheide mich rather than source past habe mich entschieden",
+          "deshalb + finite verb correctly ordered",
+          "zu anrufen → anzurufen",
+          "ihn optional for clearer reference after fragen",
+          "ob clause needs subject er",
+          "verziehen → vorziehen; modal-final kann correctly placed",
+          "beantragen inseparable: zu beantragen, requires object specifying request; den Antrag stellen idiomatic",
+          "abzugeben correct form; purpose with different local subjects clearer with damit ich ... kann; um ... zu valid if attached to caller's decision",
+          "missing ability können in purpose"
+        ],
+        "hint_used": true,
+        "hint_note": "befürchten and focus structures explicitly supplied; exact full translation not supplied.",
+        "assessed_date": "2026-11-29",
+        "retest_due": "2026-11-30"
+      }
     },
     {
       "exercise_id": "GR02-extra-08",
@@ -371,10 +406,10 @@
     }
   ],
   "summary": {
-    "graded": 6,
-    "partial": 6,
+    "graded": 7,
+    "partial": 7,
     "fully_correct": 0,
-    "pending": 4,
+    "pending": 3,
     "priority": [
       "parallel zu infinitives",
       "separable zu",

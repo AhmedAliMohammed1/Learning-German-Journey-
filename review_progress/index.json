@@ -107,8 +107,8 @@
     "path": "review_progress/days/2026-11-28/GR02-extra.json",
     "status": "partially_graded",
     "does_not_change_daily_coverage": true,
-    "graded": 6,
-    "pending": 4,
+    "graded": 7,
+    "pending": 3,
     "carryover": {
       "original_date": "2026-11-28",
       "continued_on": "2026-11-29",
