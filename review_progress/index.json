@@ -25,13 +25,13 @@
   "current_date": "2026-11-29",
   "session_id": "2026-11-29-S01",
   "active_batch": {
-    "batch_id": "CR09",
-    "path": "review_progress/days/2026-11-29/CR09.json",
+    "batch_id": "CR10",
+    "path": "review_progress/days/2026-11-29/CR10.json",
     "status": "issued"
   },
   "day_plan": "review_progress/days/2026-11-29/plan.json",
   "coverage": {
-    "verbs": 40,
+    "verbs": 50,
     "vocabulary": 39,
     "perfekt": 29,
     "vocabulary_skipped": 1,
@@ -39,7 +39,7 @@
     "context_sentences": 5
   },
   "status": "active",
-  "next_action": "Grade CR09. CR08 item 7 misread prompt; retain raw grade and retest. Prior due retests preserved.",
+  "next_action": "Grade CR10; CR09 six exact correct, one valid alternative, one partial, two incorrect, no Perfekt attempts. Preserve due retests.",
   "deferred_new_items": [
     {
       "type": "verb",
