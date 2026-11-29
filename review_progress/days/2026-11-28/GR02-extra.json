@@ -3,7 +3,7 @@
   "session_id": "2026-11-28-S01",
   "date": "2026-11-28",
   "mode": "extra_context",
-  "status": "partially_graded",
+  "status": "graded",
   "topic": "dass, zu, um ... zu, long sentences with more than four verbs",
   "instructions": "Translate Arabic to German; accept natural alternatives; assess word order, infinitive construction, purpose, vocabulary, case, conjugation separately. Extra practice, not daily coverage.",
   "prompts": [
@@ -472,21 +472,62 @@
         130
       ],
       "vocabulary_ids": [],
-      "status": "pending"
+      "status": "graded",
+      "assessment": {
+        "raw": "Ich hoffe, dass du die Unterlagen nich vergessen, zuvorbereiten ,und die Datei zu überprüfen, und die Datei zu speichern,und die mir schicken um sie öffenen und prüfen zu können bevor ich sie drucken",
+        "correction": "Ich hoffe, dass du nicht vergisst, die Unterlagen vorzubereiten, die Daten zu überprüfen, die Datei zu speichern und sie mir zu schicken, damit ich sie öffnen und überprüfen kann, bevor ich sie drucke.",
+        "overall": "partial",
+        "dimensions": {
+          "dass": "partial",
+          "zu": "partial",
+          "separable_zu": "incorrect",
+          "purpose": "partial",
+          "word_order": "partial",
+          "pronouns": "partial",
+          "vocabulary": "partial",
+          "case": "partial",
+          "conjugation": "partial",
+          "punctuation": "partial"
+        },
+        "errors": [
+          "nich → nicht",
+          "du vergisst: finite verb required in dass clause; die Unterlagen belongs to infinitival complement",
+          "zuvorbereiten → vorzubereiten",
+          "die Daten vs die Datei; überprüfen and prüfen both acceptable for checking",
+          "sie mir zu schicken: personal object pronoun, infinitive marker",
+          "different actors in purpose clause: damit ich ... kann; um ... zu changes intended actor in this context",
+          "öffenen → öffnen",
+          "bevor ich sie drucke: finite verb required",
+          "commas separating subordinate clauses and no unnecessary commas before coordinated und"
+        ],
+        "strengths": [
+          "Ich hoffe, dass du",
+          "zu überprüfen and zu speichern correctly formed",
+          "öffnen und prüfen zu können structurally valid shared modal infinitive apart from spelling",
+          "bevor ich identifies subject correctly"
+        ],
+        "hint_used": true,
+        "hint_note": "General focus areas including damit and differing subjects supplied before attempt.",
+        "assessed_date": "2026-11-29",
+        "retest_due": "2026-11-30"
+      }
     }
   ],
   "summary": {
-    "graded": 9,
-    "partial": 9,
+    "graded": 10,
+    "partial": 10,
     "fully_correct": 0,
-    "pending": 1,
+    "pending": 0,
     "priority": [
-      "parallel zu infinitives",
-      "separable zu",
-      "finite verb and subject after damit/bevor",
-      "relative pronouns",
-      "case government",
-      "shared modals"
-    ]
+      "finite verbs and explicit subjects in dass/ob/damit/bevor",
+      "separable versus inseparable zu",
+      "bare infinitives after modal verbs and shared modal zu können",
+      "relative pronouns die/das/den versus dass",
+      "nested and coordinated infinitive clauses",
+      "purpose clause subject control",
+      "verb government and gender",
+      "past tense and passive"
+    ],
+    "completed_on": "2026-11-29"
   }
 }
