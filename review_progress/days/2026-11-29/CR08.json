@@ -1,0 +1,160 @@
+{
+  "batch_id": "CR08",
+  "session_id": "2026-11-29-S01",
+  "date": "2026-11-29",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German; infinitive and complete Perfekt; if unknown write مش فاكر.",
+  "prompts": [
+    {
+      "exercise_id": "2026-11-29-S01-CR08-E01",
+      "item_id": 195,
+      "prompt_ar": "يعوّض حاجة فاتته (درس أو محاضرة)",
+      "reference": {
+        "infinitive": "nachholen",
+        "perfekt": "hat nachgeholt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR08-E02",
+      "item_id": 223,
+      "prompt_ar": "يكفّي (الفلوس كفاية)",
+      "reference": {
+        "infinitive": "reichen",
+        "perfekt": "hat gereicht"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR08-E03",
+      "item_id": 141,
+      "prompt_ar": "ينشئ ملف أو مستند أو نسخة",
+      "reference": {
+        "infinitive": "erstellen",
+        "perfekt": "hat erstellt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR08-E04",
+      "item_id": 86,
+      "prompt_ar": "يروح يستلم طرد أو يجيب شخص من مكان",
+      "reference": {
+        "infinitive": "abholen",
+        "perfekt": "hat abgeholt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR08-E05",
+      "item_id": 71,
+      "prompt_ar": "يرتب الأوضة ويلم المكان",
+      "reference": {
+        "infinitive": "aufräumen",
+        "perfekt": "hat aufgeräumt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR08-E06",
+      "item_id": 154,
+      "prompt_ar": "يناقش موضوع أو اقتراح مع شخص",
+      "reference": {
+        "infinitive": "besprechen",
+        "perfekt": "hat besprochen"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR08-E07",
+      "item_id": 136,
+      "prompt_ar": "يفصل حاجة عن حاجة تانية",
+      "reference": {
+        "infinitive": "trennen",
+        "perfekt": "hat getrennt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR08-E08",
+      "item_id": 182,
+      "prompt_ar": "يستعجل (فعل انعكاسي)",
+      "reference": {
+        "infinitive": "sich beeilen",
+        "perfekt": "hat sich beeilt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR08-E09",
+      "item_id": 118,
+      "prompt_ar": "يصلّح جهاز أو عربية",
+      "reference": {
+        "infinitive": "reparieren",
+        "perfekt": "hat repariert"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-11-29-S01-CR08-E10",
+      "item_id": 232,
+      "prompt_ar": "يكنس بالمكنسة الكهربائية",
+      "reference": {
+        "infinitive": "staubsaugen",
+        "perfekt": "hat Staub gesaugt / hat gestaubsaugt"
+      },
+      "dimensions": [
+        "infinitive_recall",
+        "perfekt_form_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    }
+  ]
+}
