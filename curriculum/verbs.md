@@ -1,4 +1,4 @@
-# Verb curriculum — 395 introduced verbs
+# Verb curriculum — 396 introduced verbs
 
 There is **no fixed final verb target**. This is one open-ended verb inventory. Every future new verb gets the next sequential ID.
 
@@ -403,6 +403,7 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 393 | ändern | يغير | ich ändere | hat geändert | Ich ändere meine Gewohnheiten. | introduced | Example Arabic: أنا بغير عاداتي. Deferred from current comprehensive review snapshot. |
 | 394 | beginnen | يبدأ | ich beginne | hat begonnen | Ich beginne mit der Arbeit. | introduced | Example Arabic: أنا ببدأ الشغل. Deferred from current comprehensive review snapshot. |
 | 395 | verschwenden | يهدر / يضيع | ich verschwende | hat verschwendet | Ich verschwende keine Zeit. | introduced | Example Arabic: أنا مش بضيع وقت. Deferred from current comprehensive review snapshot. |
+| 396 | überzeugen | يقنع شخصًا | ich überzeuge; du überzeugst; er überzeugt | hat überzeugt | Ich versuche, ihn davon zu überzeugen, die Preise zu vergleichen. | introduced | jemanden (Akk) von etwas (Dat) überzeugen; jemanden davon überzeugen, etwas zu tun / dass ...; inseparable; Arabic example: أنا بحاول أقنعه إنه يقارن الأسعار. Deferred from current comprehensive review snapshot. |
 
 ## How to read the table
 
