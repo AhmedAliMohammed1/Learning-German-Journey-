@@ -81,11 +81,13 @@
   "issued_batches": [
     "CR08",
     "CR09",
-    "CR10"
+    "CR10",
+    "CR11"
   ],
   "completed_batches": [
     "CR08",
-    "CR09"
+    "CR09",
+    "CR10"
   ],
   "status": "open",
   "grammar_status": "pending",
