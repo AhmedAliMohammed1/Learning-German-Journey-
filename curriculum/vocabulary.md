@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**618 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**619 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -624,6 +624,7 @@
 | V616 | die Zeit | die Zeiten | الوقت | Ich habe heute keine Zeit. | معنديش وقت النهارده. | noun | introduced |
 | V617 | erfolgreich | — | ناجح / بنجاح | Ich möchte erfolgreich sein. | أنا عايز أكون ناجح. | adjective_adverb | introduced |
 | V618 | die Sprache | die Sprachen | اللغة | Ich lerne eine neue Sprache. | أنا بتعلم لغة جديدة. | noun | introduced |
+| V619 | jemanden davon überzeugen | jemanden (Akk) davon überzeugen, etwas zu tun / dass ... | يقنع شخصًا بحاجة / إنه يعمل حاجة | Ich möchte meinen Bruder davon überzeugen, die Preise zu vergleichen. | أنا عايز أقنع أخويا إنه يقارن الأسعار. | expression | introduced |
 
 ## Learning notes
 
