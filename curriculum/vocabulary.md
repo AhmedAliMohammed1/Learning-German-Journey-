@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**629 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**643 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -635,6 +635,20 @@
 | V627 | das Visum | die Visa / die Visen | التأشيرة / الفيزا | Ich möchte ein Visum beantragen. | أنا عايز أقدم طلب للحصول على فيزا. | noun | introduced |
 | V628 | das Wochenende | die Wochenenden | عطلة نهاية الأسبوع | Am Wochenende arbeite ich nicht. | أنا مش بشتغل في الويك إند. | noun | introduced |
 | V629 | mehr als nötig | — | أكتر من اللازم | Ich möchte nicht mehr als nötig bezahlen. | أنا مش عايز أدفع أكتر من اللازم. | expression | introduced |
+| V630 | sowohl ... als auch | paired conjunction | كلاهما / ... وكمان ... | Er versucht, sowohl Deutsch zu lernen als auch seine Fähigkeiten zu verbessern. | هو بيحاول يتعلم الألماني وكمان يطور مهاراته. | conjunction | introduced |
+| V631 | nicht nur ... sondern auch | paired conjunction | مش بس ... لكن كمان | Er muss nicht nur lernen, sondern auch arbeiten. | هو لازم مش بس يذاكر لكن كمان يشتغل. | conjunction | introduced |
+| V632 | entweder ... oder | paired conjunction | إما ... أو | Wir können entweder anrufen oder eine E-Mail schreiben. | نقدر إما نتصل أو نكتب إيميل. | conjunction | introduced |
+| V633 | weder ... noch | paired conjunction | لا ... ولا | Er hat weder Zeit noch Geld. | هو معندوش وقت ولا فلوس. | conjunction | introduced |
+| V634 | zwar ... aber | paired conjunction | صحيح إن ... لكن | Er ist zwar müde, aber er arbeitet weiter. | هو صحيح تعبان لكنه بيكمل شغل. | conjunction | introduced |
+| V635 | die Fähigkeit | die Fähigkeiten | المهارة / القدرة | Ich möchte meine Fähigkeiten verbessern. | أنا عايز أطور مهاراتي. | noun | introduced |
+| V636 | um ... zu | purpose infinitive | علشان / بهدف | Ich lerne, um die Prüfung zu bestehen. | أنا بذاكر علشان أنجح في الامتحان. | grammar expression | introduced |
+| V637 | ohne ... zu | negative accompanying circumstance | من غير ما | Er arbeitet, ohne sich zu beschweren. | هو بيشتغل من غير ما يشتكي. | grammar expression | introduced |
+| V638 | damit | subordinating conjunction | علشان / لكي | Ich helfe dir, damit du die Aufgabe erledigen kannst. | أنا بساعدك علشان تقدر تخلص المهمة. | conjunction | introduced |
+| V639 | bevor | subordinating conjunction | قبل ما | Prüfe den Bericht, bevor du ihn schickst. | راجع التقرير قبل ما تبعته. | conjunction | introduced |
+| V640 | ob | subordinating conjunction | إذا كان / هل (سؤال غير مباشر) | Ich weiß nicht, ob er kommen kann. | أنا مش عارف إذا كان يقدر ييجي. | conjunction | introduced |
+| V641 | jemandem etwas versprechen | Dativ person; Akkusativ thing | يوعد شخص بحاجة | Ich verspreche dir, pünktlich zu kommen. | أنا بوعدك إني أجي في المعاد. | expression | introduced |
+| V642 | jemandem etwas beweisen | Dativ person; Akkusativ thing | يثبت حاجة لشخص | Ich möchte meiner Familie beweisen, dass ich Verantwortung übernehmen kann. | أنا عايز أثبت لأهلي إني أقدر أتحمل المسؤولية. | expression | introduced |
+| V643 | jemanden ermutigen, etwas zu tun | Akkusativ person + zu-infinitive | يشجع شخص إنه يعمل حاجة | Ich ermutige ihn, nicht aufzugeben. | أنا بشجعه إنه ميستسلمش. | expression | introduced |
 
 ## Learning notes
 
