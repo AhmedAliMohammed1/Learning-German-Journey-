@@ -276,6 +276,22 @@
       "added_date": "2026-11-29",
       "status": "introduced_unassessed",
       "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 396,
+      "lemma": "überzeugen",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V619",
+      "lemma": "jemanden davon überzeugen",
+      "added_date": "2026-11-29",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
