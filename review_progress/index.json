@@ -24,7 +24,11 @@
   "current_day": 2,
   "current_date": "2026-11-29",
   "session_id": "2026-11-29-S01",
-  "active_batch": null,
+  "active_batch": {
+    "batch_id": "CR09",
+    "path": "review_progress/days/2026-11-29/CR09.json",
+    "status": "issued"
+  },
   "day_plan": "review_progress/days/2026-11-29/plan.json",
   "coverage": {
     "verbs": 40,
@@ -35,7 +39,7 @@
     "context_sentences": 5
   },
   "status": "active",
-  "next_action": "CR08 graded: 9/10 infinitives, no Perfekt attempts. Retest missing Perfekt and wrong lemma; next first-pass CR09 if learner continues. Prior due retests preserved.",
+  "next_action": "Grade CR09. CR08 item 7 misread prompt; retain raw grade and retest. Prior due retests preserved.",
   "deferred_new_items": [
     {
       "type": "verb",
