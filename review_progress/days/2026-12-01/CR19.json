@@ -3,7 +3,7 @@
   "session_id": "2026-12-01-S01",
   "date": "2026-12-01",
   "mode": "isolated_recall",
-  "status": "issued",
+  "status": "graded",
   "instructions": "Arabic to German; Perfekt deferred. Nouns: article and plural if remembered.",
   "prompts": [
     {
@@ -19,9 +19,30 @@
         "lexical_recall",
         "article_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR06-E08"
+      "source_exercise_id": "2026-11-28-S01-CR06-E08",
+      "learner_answer_raw": "Nähe",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered"
+      },
+      "correction": "die Nähe — —",
+      "note": "Correct delayed lexical recall; omitted dimensions untested.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR19-E02",
@@ -37,9 +58,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR06-E09"
+      "source_exercise_id": "2026-11-28-S01-CR06-E09",
+      "learner_answer_raw": "die Augen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "correct"
+      },
+      "correction": "das Auge — die Augen",
+      "note": "Correct plural die Augen; singular form and singular article not supplied.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR19-E03",
@@ -55,9 +99,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR07-E01"
+      "source_exercise_id": "2026-11-28-S01-CR07-E01",
+      "learner_answer_raw": "der Komponst",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "partial",
+        "article_recall": "correct",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Komponist / die Komponistin — die Komponisten / die Komponistinnen (Komponisten auch Akk./Dat./Gen. Singular maskulin)",
+      "note": "Missing i in Komponist; article correct.",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak",
+        "article_recall": "practicing",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR19-E04",
@@ -71,9 +138,28 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR07-E03"
+      "source_exercise_id": "2026-11-28-S01-CR07-E03",
+      "learner_answer_raw": "zu Hause",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "zu Hause — —",
+      "note": "Correct delayed lexical recall; omitted dimensions untested.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR19-E05",
@@ -87,9 +173,28 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR07-E05"
+      "source_exercise_id": "2026-11-28-S01-CR07-E05",
+      "learner_answer_raw": "zufällig",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "zufällig — Adjektiv/Adverb; zufälliger; am zufälligsten (selten); related noun der Zufall V565",
+      "note": "Correct delayed lexical recall; omitted dimensions untested.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR19-E06",
@@ -105,9 +210,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR07-E08"
+      "source_exercise_id": "2026-11-28-S01-CR07-E08",
+      "learner_answer_raw": "das Nahrungsmittel",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "correct",
+        "plural_recall": "not_answered"
+      },
+      "correction": "das Nahrungsmittel — die Nahrungsmittel",
+      "note": "Correct delayed lexical recall; omitted dimensions untested.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "practicing",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR19-E07",
@@ -123,9 +251,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR07-E09"
+      "source_exercise_id": "2026-11-28-S01-CR07-E09",
+      "learner_answer_raw": "das Handy",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "correct",
+        "plural_recall": "not_answered"
+      },
+      "correction": "das Handy — die Handys",
+      "note": "Correct delayed lexical recall; omitted dimensions untested.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "practicing",
+        "plural_recall": "untested"
+      }
     }
   ]
 }
