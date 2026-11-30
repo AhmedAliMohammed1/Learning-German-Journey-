@@ -24,11 +24,7 @@
   "current_day": 3,
   "current_date": "2026-12-01",
   "session_id": "2026-12-01-S01",
-  "active_batch": {
-    "batch_id": "CR19",
-    "path": "review_progress/days/2026-12-01/CR19.json",
-    "status": "issued"
-  },
+  "active_batch": null,
   "day_plan": "review_progress/days/2026-12-01/plan.json",
   "coverage": {
     "verbs": 60,
@@ -39,7 +35,7 @@
     "context_sentences": 10
   },
   "status": "active",
-  "next_action": "Grade CR19; CR18 eight canonical lexical recalls including one incorrect article, one partial spelling, one valid alternative. No first-pass coverage increment; Perfekt deferred.",
+  "next_action": "Weak-priority retest CR16–CR19 completed (37 items); other due dimensions/items retained. Next grammar consolidation per learner plan, then first-pass review. Perfekt deferred.",
   "deferred_new_items": [
     {
       "type": "verb",
