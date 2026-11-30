@@ -1,0 +1,167 @@
+{
+  "batch_id": "CR17",
+  "session_id": "2026-12-01-S01",
+  "date": "2026-12-01",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German; Perfekt deferred. Nouns: article and plural if remembered.",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-01-S01-CR17-E01",
+      "item_id": 336,
+      "prompt_ar": "يشارك في نشاط / ينضم ويشارك",
+      "reference": {
+        "infinitive": "mitmachen",
+        "perfekt": "hat mitgemacht"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR01-E07"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR17-E02",
+      "item_id": 343,
+      "prompt_ar": "ينتبه لحاجة / ياخد باله منها (زي المرور)",
+      "reference": {
+        "infinitive": "achten",
+        "perfekt": "hat geachtet"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR02-E01"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR17-E03",
+      "item_id": 171,
+      "prompt_ar": "يقلّب خليط أو الشوربة",
+      "reference": {
+        "infinitive": "rühren",
+        "perfekt": "hat gerührt"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR02-E05"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR17-E04",
+      "item_id": 361,
+      "prompt_ar": "يمارس الرياضة (الفعل المستخدم مع Sport)",
+      "reference": {
+        "infinitive": "treiben",
+        "perfekt": "hat getrieben"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR02-E06"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR17-E05",
+      "item_id": 363,
+      "prompt_ar": "يكون لابس حاجة بالفعل، مش فعل ارتداء اللبس نفسه",
+      "reference": {
+        "infinitive": "anhaben",
+        "perfekt": "hat angehabt"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR03-E05"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR17-E06",
+      "item_id": 180,
+      "prompt_ar": "يصحّي حد تاني من النوم",
+      "reference": {
+        "infinitive": "aufwecken",
+        "perfekt": "hat aufgeweckt"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR03-E08"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR17-E07",
+      "item_id": 54,
+      "prompt_ar": "يُجلس شخصًا / يخليه يقعد على كرسي",
+      "reference": {
+        "infinitive": "setzen",
+        "perfekt": "hat gesetzt"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR03-E09"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR17-E08",
+      "item_id": "V058",
+      "prompt_ar": "مع بعض / معًا",
+      "reference": {
+        "german": "zusammen",
+        "plural_or_reference": "—",
+        "type": "adverb_or_adjective"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR04-E09"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR17-E09",
+      "item_id": "V457",
+      "prompt_ar": "لعبة حركية فيها نشاط بدني",
+      "reference": {
+        "german": "das Bewegungsspiel",
+        "plural_or_reference": "die Bewegungsspiele",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR04-E10"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR17-E10",
+      "item_id": "V546",
+      "prompt_ar": "حاجة / شيء / موضوع (وفي الجمع حاجات أو أغراض)",
+      "reference": {
+        "german": "die Sache",
+        "plural_or_reference": "die Sachen (Plural); Sache = أمر / موضوع أيضًا",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR05-E01"
+    }
+  ]
+}
