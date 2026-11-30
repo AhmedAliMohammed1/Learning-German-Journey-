@@ -3,7 +3,7 @@
   "session_id": "2026-11-29-S01",
   "date": "2026-11-29",
   "mode": "context_sentences",
-  "status": "issued",
+  "status": "graded",
   "topic": "Relativsätze mit Präpositionen",
   "prompts": [
     {
@@ -152,14 +152,35 @@
       "reference": {
         "sentence": "Ich habe festgestellt, dass mein Freund vergessen hat, die Sachbearbeiterin anzurufen, von der er eine Antwort erwartet hat. Deshalb habe ich mich entschieden, ihm zu helfen, die Unterlagen vorzubereiten, die er einreichen muss, damit er sein Ziel erreichen kann, ohne den Termin verschieben zu müssen."
       },
-      "status": "pending",
+      "status": "graded",
       "dimensions": [
         "relative_clause",
         "case",
         "verb_order",
         "infinitive_structure",
         "spelling"
+      ],
+      "learner_answer_raw": "Ich habe festgestellt, dass mein Freund vergessen hat, die Sachbearbeiterin anzurufen, dass er ihn die Antwort warten hat, deshalb habe ich entschieden,ihn zu helfen, Die Unterlege vorzubereiten, die er braucht, einzureichen, um seine Zeil erreichen zu können, ohne sein Termin verschieben zu müssen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "relative_clause": "partial",
+        "case": "incorrect",
+        "verb_order": "partial",
+        "infinitive_structure": "partial",
+        "spelling": "partial"
+      },
+      "correction": "Ich habe festgestellt, dass mein Freund vergessen hat, die Sachbearbeiterin anzurufen, von der er eine Antwort erwartet hat. Deshalb habe ich mich entschieden, ihm zu helfen, die Unterlagen vorzubereiten, die er einreichen muss, um sein Ziel erreichen zu können, ohne seinen Termin verschieben zu müssen.",
+      "note": "First relative clause incorrectly uses dass; second relative pronoun die correct. warten auf + Akk, erwarten + Akk, von + Dat; helfen + Dat; possessive neuter sein Ziel and masculine Akk seinen Termin; um/ohne modal infinitive structure correct. Entscheiden without reflexive can be grammatical, reflexive natural here. Carryover from Nov 29.",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
       ]
     }
-  ]
+  ],
+  "completed_on": "2026-12-01"
 }
