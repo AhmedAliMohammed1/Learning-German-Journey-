@@ -3,7 +3,7 @@
   "session_id": "2026-12-01-S01",
   "date": "2026-12-01",
   "mode": "isolated_recall",
-  "status": "issued",
+  "status": "graded",
   "instructions": "Arabic to German; Perfekt deferred. Nouns: article and plural if remembered.",
   "prompts": [
     {
@@ -18,9 +18,28 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR05-E03"
+      "source_exercise_id": "2026-11-28-S01-CR05-E03",
+      "learner_answer_raw": "leider , schade",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "leider — — (Adverb; nicht steigerbar)",
+      "note": "leider correct; schade context-dependent",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR18-E02",
@@ -34,9 +53,28 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR05-E04"
+      "source_exercise_id": "2026-11-28-S01-CR05-E04",
+      "learner_answer_raw": "obwohl , trotzdem",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "trotzdem — Konjunktionaladverb; danach steht das finite Verb an Position 2",
+      "note": "trotzdem correct; obwohl differs in syntax and meaning",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR18-E03",
@@ -51,9 +89,30 @@
         "lexical_recall",
         "article_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR05-E05"
+      "source_exercise_id": "2026-11-28-S01-CR05-E05",
+      "learner_answer_raw": "die Abitur",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "incorrect"
+      },
+      "correction": "das Abitur — gewöhnlich kein Plural",
+      "note": "Lexeme correct, article incorrect: das Abitur",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "weak"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR18-E04",
@@ -69,9 +128,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR05-E07"
+      "source_exercise_id": "2026-11-28-S01-CR05-E07",
+      "learner_answer_raw": "Ratschlag , Empfehlung",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Empfehlung — die Empfehlungen",
+      "note": "Empfehlung correct; Ratschlag valid for advice",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR18-E05",
@@ -87,9 +169,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR05-E08"
+      "source_exercise_id": "2026-11-28-S01-CR05-E08",
+      "learner_answer_raw": "Landschaft",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Landschaft — die Landschaften",
+      "note": "Correct delayed lexical recall; omitted dimensions untested",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR18-E06",
@@ -105,9 +210,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR05-E09"
+      "source_exercise_id": "2026-11-28-S01-CR05-E09",
+      "learner_answer_raw": "Dusch",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "partial",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Dusche — die Duschen",
+      "note": "Missing final e",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR18-E07",
@@ -123,9 +251,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR06-E02"
+      "source_exercise_id": "2026-11-28-S01-CR06-E02",
+      "learner_answer_raw": "das Kostüm",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "correct",
+        "plural_recall": "not_answered"
+      },
+      "correction": "das Kostüm — die Kostüme",
+      "note": "Correct delayed lexical recall; omitted dimensions untested",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "practicing",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR18-E08",
@@ -139,9 +290,28 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR06-E03"
+      "source_exercise_id": "2026-11-28-S01-CR06-E03",
+      "learner_answer_raw": "tätig",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "tätig — Adjektiv; häufig: als + Beruf tätig sein, bei + Arbeitgeber tätig sein, in + Dativ tätig sein",
+      "note": "Correct delayed lexical recall; omitted dimensions untested",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR18-E09",
@@ -157,9 +327,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR06-E05"
+      "source_exercise_id": "2026-11-28-S01-CR06-E05",
+      "learner_answer_raw": "Fahrplan",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Fahrplan — die Fahrpläne",
+      "note": "Correct delayed lexical recall; omitted dimensions untested",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR18-E10",
@@ -175,9 +368,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR06-E07"
+      "source_exercise_id": "2026-11-28-S01-CR06-E07",
+      "learner_answer_raw": "die Arbeit",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "valid_alternative",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Job — die Jobs",
+      "note": "die Arbeit valid semantic alternative, der Job not recalled; article of alternative correct, target article not assessed",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     }
   ]
 }
