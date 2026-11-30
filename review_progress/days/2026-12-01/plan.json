@@ -79,9 +79,12 @@
   "grammar": "Relativsätze mit Präpositionen — Festigung",
   "sentence_count": 5,
   "issued_batches": [
+    "CR16",
+    "CR17"
+  ],
+  "completed_batches": [
     "CR16"
   ],
-  "completed_batches": [],
   "status": "open",
   "grammar_status": "pending",
   "sentences_completed": 0,
