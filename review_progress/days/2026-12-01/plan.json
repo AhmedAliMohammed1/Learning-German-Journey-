@@ -87,7 +87,8 @@
   "completed_batches": [
     "CR16",
     "CR17",
-    "CR18"
+    "CR18",
+    "CR19"
   ],
   "status": "open",
   "grammar_status": "pending",
@@ -269,5 +270,6 @@
     282,
     "V502",
     "V016"
-  ]
+  ],
+  "weak_priority_review_status": "completed"
 }
