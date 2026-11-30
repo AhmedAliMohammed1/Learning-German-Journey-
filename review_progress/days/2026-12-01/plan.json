@@ -82,7 +82,8 @@
     "CR16",
     "CR17",
     "CR18",
-    "CR19"
+    "CR19",
+    "GR04"
   ],
   "completed_batches": [
     "CR16",
@@ -91,7 +92,7 @@
     "CR19"
   ],
   "status": "open",
-  "grammar_status": "pending",
+  "grammar_status": "in_progress",
   "sentences_completed": 0,
   "perfekt_status": "deferred_by_learner",
   "due_retest_ids": [
