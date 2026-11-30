@@ -3,7 +3,7 @@
   "session_id": "2026-12-01-S01",
   "date": "2026-12-01",
   "mode": "isolated_recall",
-  "status": "issued",
+  "status": "graded",
   "instructions": "Arabic to German; Perfekt deferred. Nouns: article and plural if remembered.",
   "prompts": [
     {
@@ -17,9 +17,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR01-E07"
+      "source_exercise_id": "2026-11-28-S01-CR01-E07",
+      "learner_answer_raw": "teilnehemen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "partial"
+      },
+      "correction": "mitmachen — hat mitgemacht",
+      "note": "Recognizable valid alternative teilnehmen, spelling error; canonical mitmachen not recalled.",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "weak"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR17-E02",
@@ -32,9 +51,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR02-E01"
+      "source_exercise_id": "2026-11-28-S01-CR02-E01",
+      "learner_answer_raw": "aufpassen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "valid_alternative"
+      },
+      "correction": "achten — hat geachtet",
+      "note": "Valid alternative aufpassen; canonical achten not recalled.",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "weak"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR17-E03",
@@ -47,9 +85,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR02-E05"
+      "source_exercise_id": "2026-11-28-S01-CR02-E05",
+      "learner_answer_raw": "rühren",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "rühren — hat gerührt",
+      "note": "Correct delayed recall; other dimensions not attempted.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR17-E04",
@@ -62,9 +119,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR02-E06"
+      "source_exercise_id": "2026-11-28-S01-CR02-E06",
+      "learner_answer_raw": "treiben",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "treiben — hat getrieben",
+      "note": "Correct delayed recall; other dimensions not attempted.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR17-E05",
@@ -77,9 +153,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR03-E05"
+      "source_exercise_id": "2026-11-28-S01-CR03-E05",
+      "learner_answer_raw": "anhaben",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "anhaben — hat angehabt",
+      "note": "Correct delayed recall; other dimensions not attempted.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR17-E06",
@@ -92,9 +187,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR03-E08"
+      "source_exercise_id": "2026-11-28-S01-CR03-E08",
+      "learner_answer_raw": "aufwecken",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "aufwecken — hat aufgeweckt",
+      "note": "Correct delayed recall; other dimensions not attempted.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR17-E07",
@@ -107,9 +221,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR03-E09"
+      "source_exercise_id": "2026-11-28-S01-CR03-E09",
+      "learner_answer_raw": "setzen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "setzen — hat gesetzt",
+      "note": "Correct delayed recall; other dimensions not attempted.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR17-E08",
@@ -123,9 +256,28 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR04-E09"
+      "source_exercise_id": "2026-11-28-S01-CR04-E09",
+      "learner_answer_raw": "zusammen , gemeinsam",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "zusammen — —",
+      "note": "Correct delayed recall; other dimensions not attempted.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR17-E09",
@@ -141,9 +293,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR04-E10"
+      "source_exercise_id": "2026-11-28-S01-CR04-E10",
+      "learner_answer_raw": "Bewegugnsspiel",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "partial",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "das Bewegungsspiel — die Bewegungsspiele",
+      "note": "Transposed letters in Bewegungsspiel.",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR17-E10",
@@ -159,9 +334,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR05-E01"
+      "source_exercise_id": "2026-11-28-S01-CR05-E01",
+      "learner_answer_raw": "dinge , sache",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "die Sache — die Sachen (Plural); Sache = أمر / موضوع أيضًا",
+      "note": "Canonical Sache recalled, also Dinge valid plural of Ding; article and target plural not supplied.",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     }
   ]
 }
