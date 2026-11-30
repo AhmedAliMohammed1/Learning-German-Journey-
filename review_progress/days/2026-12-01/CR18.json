@@ -1,0 +1,183 @@
+{
+  "batch_id": "CR18",
+  "session_id": "2026-12-01-S01",
+  "date": "2026-12-01",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German; Perfekt deferred. Nouns: article and plural if remembered.",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-01-S01-CR18-E01",
+      "item_id": "V450",
+      "prompt_ar": "للأسف",
+      "reference": {
+        "german": "leider",
+        "plural_or_reference": "— (Adverb; nicht steigerbar)",
+        "type": "adverb"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR05-E03"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR18-E02",
+      "item_id": "V522",
+      "prompt_ar": "رغم كده / ومع ذلك",
+      "reference": {
+        "german": "trotzdem",
+        "plural_or_reference": "Konjunktionaladverb; danach steht das finite Verb an Position 2",
+        "type": "adverb"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR05-E04"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR18-E03",
+      "item_id": "V375",
+      "prompt_ar": "شهادة إنهاء الثانوية المؤهلة للدراسة الجامعية في ألمانيا",
+      "reference": {
+        "german": "das Abitur",
+        "plural_or_reference": "gewöhnlich kein Plural",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR05-E05"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR18-E04",
+      "item_id": "V139",
+      "prompt_ar": "التوصية / الترشيح أو النصيحة",
+      "reference": {
+        "german": "die Empfehlung",
+        "plural_or_reference": "die Empfehlungen",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR05-E07"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR18-E05",
+      "item_id": "V224",
+      "prompt_ar": "المناظر الطبيعية / طبيعة المنطقة",
+      "reference": {
+        "german": "die Landschaft",
+        "plural_or_reference": "die Landschaften",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR05-E08"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR18-E06",
+      "item_id": "V255",
+      "prompt_ar": "الدش / مكان الاستحمام",
+      "reference": {
+        "german": "die Dusche",
+        "plural_or_reference": "die Duschen",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR05-E09"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR18-E07",
+      "item_id": "V528",
+      "prompt_ar": "زي تنكري / زي مسرحي",
+      "reference": {
+        "german": "das Kostüm",
+        "plural_or_reference": "die Kostüme",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR06-E02"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR18-E08",
+      "item_id": "V511",
+      "prompt_ar": "شغال في مهنة أو مجال معين (صفة تُستخدم مع فعل يكون)",
+      "reference": {
+        "german": "tätig",
+        "plural_or_reference": "Adjektiv; häufig: als + Beruf tätig sein, bei + Arbeitgeber tätig sein, in + Dativ tätig sein",
+        "type": "adjective"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR06-E03"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR18-E09",
+      "item_id": "V125",
+      "prompt_ar": "جدول مواعيد المواصلات",
+      "reference": {
+        "german": "der Fahrplan",
+        "plural_or_reference": "die Fahrpläne",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR06-E05"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR18-E10",
+      "item_id": "V038",
+      "prompt_ar": "الوظيفة / الشغل",
+      "reference": {
+        "german": "der Job",
+        "plural_or_reference": "die Jobs",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR06-E07"
+    }
+  ]
+}
