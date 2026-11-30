@@ -81,11 +81,13 @@
   "issued_batches": [
     "CR16",
     "CR17",
-    "CR18"
+    "CR18",
+    "CR19"
   ],
   "completed_batches": [
     "CR16",
-    "CR17"
+    "CR17",
+    "CR18"
   ],
   "status": "open",
   "grammar_status": "pending",
