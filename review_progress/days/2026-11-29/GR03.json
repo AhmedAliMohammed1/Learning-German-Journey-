@@ -179,6 +179,13 @@
         7,
         14,
         30
+      ],
+      "audit_notes": [
+        {
+          "date": "2026-12-01",
+          "learner_clarification": "المستندات الي محتاج يقدمها مش الي لازم يقدمها",
+          "note": "Learner correctly distinguishes need from obligation. Semantic choice brauchen acknowledged; original infinitive placement remains incorrect. Natural alternatives include die er noch einreichen muss (contextual necessity), die er einzureichen hat (obligation), or die er für die Einreichung benötigt (different meaning: needs for submission). Affirmative brauchen + zu is restricted and bare die er einzureichen braucht is stylistically marked; do not require it. Preserve original assessment and clarify semantic nuance."
+        }
       ]
     }
   ],
