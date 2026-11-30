@@ -21,11 +21,15 @@
     "new_material_frozen": true
   },
   "order_path": "review_progress/order.json",
-  "current_day": 2,
-  "current_date": "2026-11-29",
-  "session_id": "2026-11-29-S01",
-  "active_batch": null,
-  "day_plan": "review_progress/days/2026-11-29/plan.json",
+  "current_day": 3,
+  "current_date": "2026-12-01",
+  "session_id": "2026-12-01-S01",
+  "active_batch": {
+    "batch_id": "CR16",
+    "path": "review_progress/days/2026-12-01/CR16.json",
+    "status": "issued"
+  },
+  "day_plan": "review_progress/days/2026-12-01/plan.json",
   "coverage": {
     "verbs": 60,
     "vocabulary": 76,
@@ -35,7 +39,7 @@
     "context_sentences": 10
   },
   "status": "active",
-  "next_action": "Start day 3 with overdue spaced retests, excluding learner-deferred Perfekt and low-priority geography/herb items. GR03 completed as carryover on Dec 1; grammar evidence backlog from earlier warmup remains.",
+  "next_action": "Grade CR16 overdue retest first; preserve remaining due items; Perfekt deferred, earlier grammar sync pending.",
   "deferred_new_items": [
     {
       "type": "verb",
