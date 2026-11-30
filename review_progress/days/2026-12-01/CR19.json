@@ -1,0 +1,131 @@
+{
+  "batch_id": "CR19",
+  "session_id": "2026-12-01-S01",
+  "date": "2026-12-01",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German; Perfekt deferred. Nouns: article and plural if remembered.",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-01-S01-CR19-E01",
+      "item_id": "V094",
+      "prompt_ar": "القرب (زي: محطة القطار قريبة من هنا)",
+      "reference": {
+        "german": "die Nähe",
+        "plural_or_reference": "—",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR06-E08"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR19-E02",
+      "item_id": "V350",
+      "prompt_ar": "العين",
+      "reference": {
+        "german": "das Auge",
+        "plural_or_reference": "die Augen",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR06-E09"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR19-E03",
+      "item_id": "V442",
+      "prompt_ar": "مؤلف موسيقي / ملحّن",
+      "reference": {
+        "german": "der Komponist / die Komponistin",
+        "plural_or_reference": "die Komponisten / die Komponistinnen (Komponisten auch Akk./Dat./Gen. Singular maskulin)",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR07-E01"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR19-E04",
+      "item_id": "V150",
+      "prompt_ar": "في البيت (مش إلى البيت)",
+      "reference": {
+        "german": "zu Hause",
+        "plural_or_reference": "—",
+        "type": "expression"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR07-E03"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR19-E05",
+      "item_id": "V571",
+      "prompt_ar": "بالصدفة / بشكل غير مقصود",
+      "reference": {
+        "german": "zufällig",
+        "plural_or_reference": "Adjektiv/Adverb; zufälliger; am zufälligsten (selten); related noun der Zufall V565",
+        "type": "adjective / adverb"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR07-E05"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR19-E06",
+      "item_id": "V390",
+      "prompt_ar": "مادة غذائية / نوع من الأكل",
+      "reference": {
+        "german": "das Nahrungsmittel",
+        "plural_or_reference": "die Nahrungsmittel",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR07-E08"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR19-E07",
+      "item_id": "V002",
+      "prompt_ar": "الموبايل / الهاتف المحمول",
+      "reference": {
+        "german": "das Handy",
+        "plural_or_reference": "die Handys",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR07-E09"
+    }
+  ]
+}
