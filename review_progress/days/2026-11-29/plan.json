@@ -97,10 +97,16 @@
     "CR12",
     "CR13",
     "CR14",
-    "CR15"
+    "CR15",
+    "GR03"
   ],
-  "status": "open",
-  "grammar_status": "in_progress",
-  "sentences_completed": 4,
-  "perfekt_status": "deferred_by_learner"
+  "status": "closed_with_deferred_work",
+  "grammar_status": "reviewed_needs_retest",
+  "sentences_completed": 5,
+  "perfekt_status": "deferred_by_learner",
+  "carryover": {
+    "completed_on": "2026-12-01",
+    "perfekt_status": "deferred_by_learner",
+    "pending_spaced_retests": true
+  }
 }
