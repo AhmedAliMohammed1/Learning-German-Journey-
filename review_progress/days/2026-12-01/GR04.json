@@ -1,0 +1,85 @@
+{
+  "batch_id": "GR04",
+  "session_id": "2026-12-01-S01",
+  "date": "2026-12-01",
+  "mode": "context_sentences",
+  "status": "issued",
+  "topic": "Relativsätze mit Präpositionen — Festigung",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-01-S01-GR04-E01",
+      "prompt_ar": "دي الموظفة اللي اتكلمت معاها امبارح.",
+      "reference": {
+        "sentence": "Das ist die Sachbearbeiterin, mit der ich gestern gesprochen habe."
+      },
+      "status": "pending",
+      "dimensions": [
+        "relative_clause",
+        "case",
+        "verb_order",
+        "infinitive_structure",
+        "spelling"
+      ]
+    },
+    {
+      "exercise_id": "2026-12-01-S01-GR04-E02",
+      "prompt_ar": "ده التقرير اللي المدير طلبه مني.",
+      "reference": {
+        "sentence": "Das ist der Bericht, um den mich der Chef gebeten hat."
+      },
+      "status": "pending",
+      "dimensions": [
+        "relative_clause",
+        "case",
+        "verb_order",
+        "infinitive_structure",
+        "spelling"
+      ]
+    },
+    {
+      "exercise_id": "2026-12-01-S01-GR04-E03",
+      "prompt_ar": "أنا أعرف الطلاب اللي شاركت معاهم في الاجتماع.",
+      "reference": {
+        "sentence": "Ich kenne die Studenten, mit denen ich an der Besprechung teilgenommen habe."
+      },
+      "status": "pending",
+      "dimensions": [
+        "relative_clause",
+        "case",
+        "verb_order",
+        "infinitive_structure",
+        "spelling"
+      ]
+    },
+    {
+      "exercise_id": "2026-12-01-S01-GR04-E04",
+      "prompt_ar": "أنا مستني الرد اللي اتكلمنا عنه امبارح، وبحاول أخلص الشغل قبل ما المدير يتصل بيا.",
+      "reference": {
+        "sentence": "Ich warte auf die Antwort, über die wir gestern gesprochen haben, und versuche, die Arbeit zu erledigen, bevor der Chef mich anruft."
+      },
+      "status": "pending",
+      "dimensions": [
+        "relative_clause",
+        "case",
+        "verb_order",
+        "infinitive_structure",
+        "spelling"
+      ]
+    },
+    {
+      "exercise_id": "2026-12-01-S01-GR04-E05",
+      "prompt_ar": "أنا قررت أساعد زميلي اللي اشتغلت معاه الأسبوع اللي فات، علشان يقدر يقدم الطلب اللي الموظفة طلبته منه، من غير ما يضطر يأجل الموعد.",
+      "reference": {
+        "sentence": "Ich habe mich entschieden, meinem Kollegen zu helfen, mit dem ich letzte Woche gearbeitet habe, damit er den Antrag einreichen kann, um den ihn die Sachbearbeiterin gebeten hat, ohne den Termin verschieben zu müssen."
+      },
+      "status": "pending",
+      "dimensions": [
+        "relative_clause",
+        "case",
+        "verb_order",
+        "infinitive_structure",
+        "spelling"
+      ]
+    }
+  ]
+}
