@@ -3,7 +3,7 @@
   "session_id": "2026-12-01-S01",
   "date": "2026-12-01",
   "mode": "isolated_recall",
-  "status": "issued",
+  "status": "graded",
   "instructions": "Arabic to German; Perfekt deferred at learner request. Nouns: article and plural if remembered.",
   "prompts": [
     {
@@ -17,9 +17,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-29-S01-CR15-E01"
+      "source_exercise_id": "2026-11-29-S01-CR15-E01",
+      "learner_answer_raw": "streichln",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "partial"
+      },
+      "correction": "streicheln — hat gestreichelt",
+      "note": "Missing e",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "weak"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR16-E02",
@@ -32,9 +51,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-29-S01-CR15-E05"
+      "source_exercise_id": "2026-11-29-S01-CR15-E05",
+      "learner_answer_raw": "sich verabreden",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "sich verabreden — hat sich verabredet",
+      "note": "Correct delayed lexical/infinitive recall; other dimensions not attempted",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR16-E03",
@@ -49,9 +87,32 @@
         "article_recall",
         "plural_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-29-S01-CR15-E08"
+      "source_exercise_id": "2026-11-29-S01-CR15-E08",
+      "learner_answer_raw": "durchbruch",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Durchbruch — die Durchbrüche",
+      "note": "Correct delayed lexical/infinitive recall; other dimensions not attempted",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "practicing",
+        "article_recall": "untested",
+        "plural_recall": "untested"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR16-E04",
@@ -64,9 +125,28 @@
       "dimensions": [
         "lexical_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-29-S01-CR15-E16"
+      "source_exercise_id": "2026-11-29-S01-CR15-E16",
+      "learner_answer_raw": "Deutsch sprach",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "lexical_recall": "partial"
+      },
+      "correction": "Deutsch — —; die deutsche Sprache",
+      "note": "Use Deutsch or die deutsche Sprache",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "lexical_recall": "weak"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR16-E05",
@@ -79,9 +159,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR01-E04"
+      "source_exercise_id": "2026-11-28-S01-CR01-E04",
+      "learner_answer_raw": "bekämpfen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "bekämpfen — hat bekämpft",
+      "note": "Correct delayed lexical/infinitive recall; other dimensions not attempted",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR16-E06",
@@ -94,9 +193,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR01-E06"
+      "source_exercise_id": "2026-11-28-S01-CR01-E06",
+      "learner_answer_raw": "wachsen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "wachsen — ist gewachsen",
+      "note": "Correct delayed lexical/infinitive recall; other dimensions not attempted",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR16-E07",
@@ -109,9 +227,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR02-E04"
+      "source_exercise_id": "2026-11-28-S01-CR02-E04",
+      "learner_answer_raw": "festmachen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "festmachen — hat festgemacht",
+      "note": "Correct delayed lexical/infinitive recall; other dimensions not attempted",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR16-E08",
@@ -124,9 +261,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR02-E07"
+      "source_exercise_id": "2026-11-28-S01-CR02-E07",
+      "learner_answer_raw": "reagieren",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "reagieren — hat reagiert",
+      "note": "Correct delayed lexical/infinitive recall; other dimensions not attempted",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR16-E09",
@@ -139,9 +295,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR02-E10"
+      "source_exercise_id": "2026-11-28-S01-CR02-E10",
+      "learner_answer_raw": "sichern",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "sichern — hat gesichert",
+      "note": "Correct delayed lexical/infinitive recall; other dimensions not attempted",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "practicing"
+      }
     },
     {
       "exercise_id": "2026-12-01-S01-CR16-E10",
@@ -154,9 +329,28 @@
       "dimensions": [
         "infinitive_recall"
       ],
-      "status": "pending",
+      "status": "graded",
       "kind": "retest",
-      "source_exercise_id": "2026-11-28-S01-CR03-E04"
+      "source_exercise_id": "2026-11-28-S01-CR03-E04",
+      "learner_answer_raw": "anfasen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "infinitive_recall": "partial"
+      },
+      "correction": "anfassen — hat angefasst",
+      "note": "Missing second s",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "dimension_status": {
+        "infinitive_recall": "weak"
+      }
     }
   ]
 }
