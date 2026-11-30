@@ -1,0 +1,162 @@
+{
+  "batch_id": "CR16",
+  "session_id": "2026-12-01-S01",
+  "date": "2026-12-01",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German; Perfekt deferred at learner request. Nouns: article and plural if remembered.",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-01-S01-CR16-E01",
+      "item_id": 282,
+      "prompt_ar": "يمسح بإيده بحنان على حيوان",
+      "reference": {
+        "infinitive": "streicheln",
+        "perfekt": "hat gestreichelt"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR15-E01"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR16-E02",
+      "item_id": 226,
+      "prompt_ar": "يتفق مع حد على مقابلة في وقت معين",
+      "reference": {
+        "infinitive": "sich verabreden",
+        "perfekt": "hat sich verabredet"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR15-E05"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR16-E03",
+      "item_id": "V502",
+      "prompt_ar": "اختراق أو إنجاز كبير ونقلة نوعية (مثل إنجاز علمي)",
+      "reference": {
+        "german": "der Durchbruch",
+        "plural_or_reference": "die Durchbrüche"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR15-E08"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR16-E04",
+      "item_id": "V016",
+      "prompt_ar": "اللغة الألمانية",
+      "reference": {
+        "german": "Deutsch",
+        "plural_or_reference": "—"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-29-S01-CR15-E16"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR16-E05",
+      "item_id": 370,
+      "prompt_ar": "يكافح / يحارب / يقاوم شيئًا بشكل مباشر",
+      "reference": {
+        "infinitive": "bekämpfen (user form: Bekämpft)",
+        "perfekt": "hat bekämpft"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR01-E04"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR16-E06",
+      "item_id": 340,
+      "prompt_ar": "يكبر / ينمو / يزداد / يتوسع",
+      "reference": {
+        "infinitive": "wachsen (user form: wächst)",
+        "perfekt": "ist gewachsen"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR01-E06"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR16-E07",
+      "item_id": 311,
+      "prompt_ar": "يثبّت أو يربط حاجة بإحكام (زي العجلة في السور)",
+      "reference": {
+        "infinitive": "festmachen",
+        "perfekt": "hat festgemacht"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR02-E04"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR16-E08",
+      "item_id": 277,
+      "prompt_ar": "يستجيب / يكون له رد فعل على موقف",
+      "reference": {
+        "infinitive": "reagieren",
+        "perfekt": "hat reagiert"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR02-E07"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR16-E09",
+      "item_id": 362,
+      "prompt_ar": "يؤمّن أو يضمن متطلبات المعيشة",
+      "reference": {
+        "infinitive": "sichern",
+        "perfekt": "hat gesichert"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR02-E10"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR16-E10",
+      "item_id": 350,
+      "prompt_ar": "يلمس أو يمسك حاجة بإيده",
+      "reference": {
+        "infinitive": "anfassen",
+        "perfekt": "hat angefasst"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "retest",
+      "source_exercise_id": "2026-11-28-S01-CR03-E04"
+    }
+  ]
+}
