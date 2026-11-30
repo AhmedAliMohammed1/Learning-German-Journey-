@@ -24,22 +24,18 @@
   "current_day": 2,
   "current_date": "2026-11-29",
   "session_id": "2026-11-29-S01",
-  "active_batch": {
-    "batch_id": "GR03",
-    "path": "review_progress/days/2026-11-29/GR03.json",
-    "status": "issued"
-  },
+  "active_batch": null,
   "day_plan": "review_progress/days/2026-11-29/plan.json",
   "coverage": {
     "verbs": 60,
     "vocabulary": 76,
     "perfekt": 29,
     "vocabulary_skipped": 3,
-    "grammar_topics_reviewed": 1,
-    "context_sentences": 9
+    "grammar_topics_reviewed": 2,
+    "context_sentences": 10
   },
   "status": "active",
-  "next_action": "GR03 sentences 1–4 graded; sentence 5 pending. Relative clauses and preposition case need review. Perfekt drills deferred; earlier grammar evidence backlog remains.",
+  "next_action": "Start day 3 with overdue spaced retests, excluding learner-deferred Perfekt and low-priority geography/herb items. GR03 completed as carryover on Dec 1; grammar evidence backlog from earlier warmup remains.",
   "deferred_new_items": [
     {
       "type": "verb",
