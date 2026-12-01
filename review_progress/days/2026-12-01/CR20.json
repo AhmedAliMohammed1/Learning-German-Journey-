@@ -1,0 +1,150 @@
+{
+  "batch_id": "CR20",
+  "session_id": "2026-12-01-S01",
+  "date": "2026-12-01",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German infinitive only; Perfekt deferred by learner request.",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-01-S01-CR20-E01",
+      "item_id": 35,
+      "prompt_ar": "يُسمح له بعمل حاجة (فعل مساعد)",
+      "reference": {
+        "infinitive": "dürfen",
+        "perfekt": "hat gedurft; with another infinitive: hat ... dürfen"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR20-E02",
+      "item_id": 84,
+      "prompt_ar": "يحجز فندق أو تذكرة",
+      "reference": {
+        "infinitive": "buchen",
+        "perfekt": "hat gebucht"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR20-E03",
+      "item_id": 50,
+      "prompt_ar": "يكون واقف بالفعل",
+      "reference": {
+        "infinitive": "stehen",
+        "perfekt": "hat gestanden"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR20-E04",
+      "item_id": 96,
+      "prompt_ar": "يشارك في كورس أو اجتماع (فعل مع an)",
+      "reference": {
+        "infinitive": "teilnehmen",
+        "perfekt": "hat teilgenommen"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR20-E05",
+      "item_id": 59,
+      "prompt_ar": "ينتظر",
+      "reference": {
+        "infinitive": "warten",
+        "perfekt": "hat gewartet"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR20-E06",
+      "item_id": 170,
+      "prompt_ar": "يخلط حاجتين مع بعض",
+      "reference": {
+        "infinitive": "mischen",
+        "perfekt": "hat gemischt"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR20-E07",
+      "item_id": 204,
+      "prompt_ar": "يعني / يكون معناه",
+      "reference": {
+        "infinitive": "bedeuten",
+        "perfekt": "hat bedeutet"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR20-E08",
+      "item_id": 179,
+      "prompt_ar": "يغلبه النوم / يبدأ ينام",
+      "reference": {
+        "infinitive": "einschlafen",
+        "perfekt": "ist eingeschlafen"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR20-E09",
+      "item_id": 297,
+      "prompt_ar": "يتزوج",
+      "reference": {
+        "infinitive": "heiraten",
+        "perfekt": "hat geheiratet"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR20-E10",
+      "item_id": 275,
+      "prompt_ar": "يكون عالق أو محشور ومش قادر يكمل (زي في الزحمة)",
+      "reference": {
+        "infinitive": "feststecken",
+        "perfekt": "hat festgesteckt"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    }
+  ]
+}
