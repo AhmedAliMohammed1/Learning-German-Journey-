@@ -3,7 +3,7 @@
   "session_id": "2026-12-01-S01",
   "date": "2026-12-01",
   "mode": "context_sentences",
-  "status": "issued",
+  "status": "graded",
   "topic": "Relativsätze mit Präpositionen — Festigung",
   "prompts": [
     {
@@ -12,13 +12,33 @@
       "reference": {
         "sentence": "Das ist die Sachbearbeiterin, mit der ich gestern gesprochen habe."
       },
-      "status": "pending",
+      "status": "graded",
       "dimensions": [
         "relative_clause",
         "case",
         "verb_order",
         "infinitive_structure",
         "spelling"
+      ],
+      "learner_answer_raw": "Das ist die Frau,über die ich habe gestern gesprochen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "relative_clause": "partial",
+        "case": "correct",
+        "verb_order": "incorrect",
+        "infinitive_structure": "not_applicable",
+        "spelling": "correct"
+      },
+      "correction": "Das ist die Frau, mit der ich gestern gesprochen habe.",
+      "note": "Frau accepted as generic woman, Sachbearbeiterin more precise. über die grammatical for speaking about her, but intended mit der; finite habe must follow gesprochen.",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
       ]
     },
     {
@@ -27,13 +47,33 @@
       "reference": {
         "sentence": "Das ist der Bericht, um den mich der Chef gebeten hat."
       },
-      "status": "pending",
+      "status": "graded",
       "dimensions": [
         "relative_clause",
         "case",
         "verb_order",
         "infinitive_structure",
         "spelling"
+      ],
+      "learner_answer_raw": "Das ist den Bericht,um den der Chef gebeten hat",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "relative_clause": "correct",
+        "case": "incorrect",
+        "verb_order": "correct",
+        "infinitive_structure": "not_applicable",
+        "spelling": "correct"
+      },
+      "correction": "Das ist der Bericht, um den mich der Chef gebeten hat.",
+      "note": "um den correct; sein requires nominative der Bericht; omitted mich.",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
       ]
     },
     {
@@ -42,13 +82,33 @@
       "reference": {
         "sentence": "Ich kenne die Studenten, mit denen ich an der Besprechung teilgenommen habe."
       },
-      "status": "pending",
+      "status": "graded",
       "dimensions": [
         "relative_clause",
         "case",
         "verb_order",
         "infinitive_structure",
         "spelling"
+      ],
+      "learner_answer_raw": "Ich weiß die Studenten,an der ich habe den Termin teilgenommen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "relative_clause": "incorrect",
+        "case": "incorrect",
+        "verb_order": "incorrect",
+        "infinitive_structure": "not_applicable",
+        "spelling": "correct"
+      },
+      "correction": "Ich kenne die Studenten, mit denen ich an der Besprechung teilgenommen habe.",
+      "note": "kennen vs wissen; mit denen refers to plural students, an der Besprechung separately governed by teilnehmen; finite habe last.",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
       ]
     },
     {
@@ -57,13 +117,33 @@
       "reference": {
         "sentence": "Ich warte auf die Antwort, über die wir gestern gesprochen haben, und versuche, die Arbeit zu erledigen, bevor der Chef mich anruft."
       },
-      "status": "pending",
+      "status": "graded",
       "dimensions": [
         "relative_clause",
         "case",
         "verb_order",
         "infinitive_structure",
         "spelling"
+      ],
+      "learner_answer_raw": "Ich warte die Antwort, auf die wir gestern geprochen,und ich versuche, die Arbeit zu erlidegen, bevor der Chef mich anruft",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "relative_clause": "partial",
+        "case": "partial",
+        "verb_order": "partial",
+        "infinitive_structure": "correct",
+        "spelling": "partial"
+      },
+      "correction": "Ich warte auf die Antwort, über die wir gestern gesprochen haben, und ich versuche, die Arbeit zu erledigen, bevor der Chef mich anruft.",
+      "note": "warten auf and sprechen über independently governed; missing haben, spelling gesprochen/erledigen; versuchen and bevor correct.",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
       ]
     },
     {
@@ -72,14 +152,35 @@
       "reference": {
         "sentence": "Ich habe mich entschieden, meinem Kollegen zu helfen, mit dem ich letzte Woche gearbeitet habe, damit er den Antrag einreichen kann, um den ihn die Sachbearbeiterin gebeten hat, ohne den Termin verschieben zu müssen."
       },
-      "status": "pending",
+      "status": "graded",
       "dimensions": [
         "relative_clause",
         "case",
         "verb_order",
         "infinitive_structure",
         "spelling"
+      ],
+      "learner_answer_raw": "Ich habe mich entschieden, meinem Freund zu helfen,mit Ihm ich habe letzt woche gearbeitet, um   den Antrag einreichen zu können,dass die Sachbearbeiterin gebeten hat,ohne  den Termin verschieben zu müssen",
+      "assessment_date": "2026-12-01",
+      "hint_used": false,
+      "results": {
+        "relative_clause": "incorrect",
+        "case": "partial",
+        "verb_order": "incorrect",
+        "infinitive_structure": "partial",
+        "spelling": "partial"
+      },
+      "correction": "Ich habe mich entschieden, meinem Kollegen zu helfen, mit dem ich letzte Woche gearbeitet habe, damit er den Antrag einreichen kann, um den ihn die Sachbearbeiterin gebeten hat, ohne den Termin verschieben zu müssen.",
+      "note": "helfen + Dat correct; mit dem relative not mit ihm; finite habe last; Freund differs from Kollege; purpose subject switches to colleague, use damit er; um den ihn for requested application; ohne modal structure correct.",
+      "next_retest_date": "2026-12-02",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
       ]
     }
-  ]
+  ],
+  "completed_on": "2026-12-01"
 }
