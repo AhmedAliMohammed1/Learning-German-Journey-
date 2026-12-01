@@ -1,0 +1,150 @@
+{
+  "batch_id": "CR21",
+  "session_id": "2026-12-01-S01",
+  "date": "2026-12-01",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German infinitive only; Perfekt deferred.",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-01-S01-CR21-E01",
+      "item_id": 46,
+      "prompt_ar": "يطبخ",
+      "reference": {
+        "infinitive": "kochen",
+        "perfekt": "hat gekocht"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR21-E02",
+      "item_id": 302,
+      "prompt_ar": "يوجع / يسبب ألم (زي راسي بتوجعني)",
+      "reference": {
+        "infinitive": "wehtun",
+        "perfekt": "hat wehgetan"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR21-E03",
+      "item_id": 187,
+      "prompt_ar": "ينشّف حاجة / ينشف",
+      "reference": {
+        "infinitive": "trocknen",
+        "perfekt": "hat getrocknet (transitive); ist getrocknet (intransitive)"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR21-E04",
+      "item_id": 198,
+      "prompt_ar": "يلاحظ حاجة أو خطأ",
+      "reference": {
+        "infinitive": "bemerken",
+        "perfekt": "hat bemerkt"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR21-E05",
+      "item_id": 335,
+      "prompt_ar": "يحكي أو يقدم تقرير عن حدث",
+      "reference": {
+        "infinitive": "berichten",
+        "perfekt": "hat berichtet"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR21-E06",
+      "item_id": 236,
+      "prompt_ar": "يقعد على كرسي (فعل انعكاسي منفصل)",
+      "reference": {
+        "infinitive": "sich hinsetzen",
+        "perfekt": "hat sich hingesetzt"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR21-E07",
+      "item_id": 159,
+      "prompt_ar": "يرجع حاجة لصاحبها بأنه يوصلها بنفسه",
+      "reference": {
+        "infinitive": "zurückbringen",
+        "perfekt": "hat zurückgebracht"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR21-E08",
+      "item_id": 342,
+      "prompt_ar": "يدهن الحيطة أو يشطب كلمة",
+      "reference": {
+        "infinitive": "streichen",
+        "perfekt": "hat gestrichen"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR21-E09",
+      "item_id": 247,
+      "prompt_ar": "يخس / ينزل وزنه",
+      "reference": {
+        "infinitive": "abnehmen",
+        "perfekt": "hat abgenommen"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-01-S01-CR21-E10",
+      "item_id": 88,
+      "prompt_ar": "يجيب حاجة معاه",
+      "reference": {
+        "infinitive": "mitbringen",
+        "perfekt": "hat mitgebracht"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    }
+  ]
+}
