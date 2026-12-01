@@ -24,22 +24,18 @@
   "current_day": 3,
   "current_date": "2026-12-01",
   "session_id": "2026-12-01-S01",
-  "active_batch": {
-    "batch_id": "GR04",
-    "path": "review_progress/days/2026-12-01/GR04.json",
-    "status": "issued"
-  },
+  "active_batch": null,
   "day_plan": "review_progress/days/2026-12-01/plan.json",
   "coverage": {
     "verbs": 60,
     "vocabulary": 76,
     "perfekt": 29,
     "vocabulary_skipped": 3,
-    "grammar_topics_reviewed": 2,
-    "context_sentences": 10
+    "grammar_topics_reviewed": 3,
+    "context_sentences": 15
   },
   "status": "active",
-  "next_action": "Grade GR04 five grammar consolidation sentences; first-pass vocabulary and verbs pending, Perfekt deferred; preserve remaining due retests.",
+  "next_action": "GR04 graded; next start first-pass day 3 verbs. Repeat relative prepositions, finite verb placement, and purpose subject control in later grammar practice. Perfekt deferred; remaining due items and old evidence backlog preserved.",
   "deferred_new_items": [
     {
       "type": "verb",
