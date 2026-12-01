@@ -84,14 +84,16 @@
     "CR18",
     "CR19",
     "GR04",
-    "CR20"
+    "CR20",
+    "CR21"
   ],
   "completed_batches": [
     "CR16",
     "CR17",
     "CR18",
     "CR19",
-    "GR04"
+    "GR04",
+    "CR20"
   ],
   "status": "open",
   "grammar_status": "reviewed_needs_retest",
