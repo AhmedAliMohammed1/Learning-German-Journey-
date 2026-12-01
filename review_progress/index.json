@@ -25,13 +25,13 @@
   "current_date": "2026-12-01",
   "session_id": "2026-12-01-S01",
   "active_batch": {
-    "batch_id": "CR20",
-    "path": "review_progress/days/2026-12-01/CR20.json",
+    "batch_id": "CR21",
+    "path": "review_progress/days/2026-12-01/CR21.json",
     "status": "issued"
   },
   "day_plan": "review_progress/days/2026-12-01/plan.json",
   "coverage": {
-    "verbs": 60,
+    "verbs": 70,
     "vocabulary": 76,
     "perfekt": 29,
     "vocabulary_skipped": 3,
@@ -39,7 +39,7 @@
     "context_sentences": 15
   },
   "status": "active",
-  "next_action": "Grade CR20 first-pass infinitives; Perfekt deferred, remaining due retests preserved.",
+  "next_action": "Grade CR21. CR20 seven correct, two partial, one incorrect. Perfekt deferred; preserve due retests.",
   "deferred_new_items": [
     {
       "type": "verb",
