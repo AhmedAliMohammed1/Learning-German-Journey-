@@ -776,6 +776,22 @@
       "added_date": "2026-12-02",
       "status": "introduced_unassessed",
       "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 412,
+      "lemma": "verlassen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V665",
+      "lemma": "sich auf jemanden / etwas verlassen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
