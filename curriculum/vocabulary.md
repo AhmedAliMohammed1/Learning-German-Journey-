@@ -683,6 +683,11 @@
 | V675 | das Selbstvertrauen | meist Singular | الثقة بالنفس | Sie hat viel Selbstvertrauen. | عندها ثقة كبيرة بنفسها. | noun | introduced |
 | V676 | vertrauenswürdig | Adjektiv | جدير بالثقة | Er ist vertrauenswürdig. | هو جدير بالثقة. | adjective | introduced |
 | V677 | vertraut | Adjektiv; mit + Dat vertraut | مألوف / على دراية بشيء | Ich bin mit dem System vertraut. | أنا على دراية بالنظام. | adjective | introduced |
+| V678 | sich verlaufen | reflexive Akk; hat sich verlaufen | يتوه في الطريق | Ich habe mich im Wald verlaufen. | أنا تهت في الغابة. | expression | introduced |
+| V679 | der Verlauf | die Verläufe | سير الأحداث / المسار | Der Verlauf des Gesprächs war positiv. | سير المحادثة كان إيجابي. | noun | introduced |
+| V680 | im Laufe der Zeit | expression | مع مرور الوقت | Im Laufe der Zeit wird es einfacher. | مع مرور الوقت الموضوع بيبقى أسهل. | expression | introduced |
+| V681 | reibungslos | Adjektiv / Adverb | بسلاسة / بدون مشاكل | Alles ist reibungslos verlaufen. | كل حاجة مشت بسلاسة. | adverb_or_adjective | introduced |
+| V682 | wie erwartet | expression | زي ما كان متوقع | Alles ist wie erwartet verlaufen. | كل حاجة مشت زي ما كان متوقع. | expression | introduced |
 
 ## Learning notes
 
