@@ -653,6 +653,9 @@
 | V645 | etwas aus den Augen verlieren | Akk | يفقد التركيز على حاجة / يغفل عنها | Ich möchte mein Ziel nicht aus den Augen verlieren. | مش عايز أفقد التركيز على هدفي. | expression | introduced |
 | V646 | sich entscheiden, etwas zu tun | reflexive + zu-infinitive | يقرر يعمل حاجة | Ich habe mich entschieden, ihn anzurufen. | قررت أتصل بيه. | expression | introduced |
 | V647 | stolz darauf sein, etwas getan zu haben | Perfektinfinitiv | يكون فخور إنه عمل حاجة | Ich bin stolz darauf, nicht aufgegeben zu haben. | أنا فخور إني مستسلمتش. | expression | introduced |
+| V648 | begeistert | begeistert von + Dat | متحمس / منبهر | Ich bin von deiner Idee begeistert. | أنا معجب جدًا بفكرتك. | adjective | introduced |
+| V649 | die Begeisterung | meist Singular; die Begeisterungen (selten) | الحماس / الإعجاب الشديد | Sie spricht mit Begeisterung über ihre Arbeit. | هي بتتكلم عن شغلها بحماس. | noun | introduced |
+| V650 | sich für etwas begeistern | für + Akk | يتحمس لحاجة / يكون شغوف بيها | Ich begeistere mich für künstliche Intelligenz. | أنا شغوف بالذكاء الاصطناعي. | expression | introduced |
 
 ## Learning notes
 
