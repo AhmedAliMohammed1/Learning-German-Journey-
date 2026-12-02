@@ -110,8 +110,34 @@
         "auch_wenn",
         "nested_zu"
       ],
-      "status": "pending",
-      "kind": "context"
+      "status": "graded",
+      "kind": "context",
+      "learner_answer_raw": "statt dass ich ausgebe, versuche ich , die Schwerigkeiten zu überwinden und von meinem Fehler zu lernen, weil mein Freund mich ermutigt, weiterzugehen, auch wenn es nicht einfach ist.",
+      "correction": "Statt aufzugeben, versuche ich, die Schwierigkeiten zu überwinden und aus meinen Fehlern zu lernen, weil mein Freund mich ermutigt, weiterzumachen, auch wenn es nicht einfach ist.",
+      "results": {
+        "anstatt_zu": "valid_alternative",
+        "parallel_zu": "correct",
+        "weil": "correct",
+        "auch_wenn": "correct",
+        "nested_zu": "correct",
+        "V2": "correct",
+        "lexical_recall": "partial",
+        "verb_frame": "partial",
+        "noun_plural": "incorrect",
+        "spelling": "partial"
+      },
+      "note": "Statt dass with same subject is grammatical; statt aufzugeben preferred. ausgebe changes lexical meaning, target aufgebe. Correct independent parallel infinitives, main inversion, weil finite-final before extraposed infinitive, mich accusative with ermutigen, separable weiterzugehen, and auch wenn clause. Weitergehen can figuratively mean continue but weitermachen more idiomatic here; von meinem Fehler singular and less idiomatic than aus meinen Fehlern (Dativ plural). Schwierigkeiten spelling. No mastery inferred.",
+      "assessment_date": "2026-12-03",
+      "hint_used": false,
+      "result": "partial",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E04",
@@ -152,8 +178,8 @@
       "kind": "context"
     }
   ],
-  "graded_count": 2,
-  "pending_count": 3,
+  "graded_count": 3,
+  "pending_count": 2,
   "carryover": {
     "original_date": "2026-12-02",
     "continued_on": "2026-12-03",
