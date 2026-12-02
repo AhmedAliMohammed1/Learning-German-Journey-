@@ -671,6 +671,11 @@
 | V663 | der Strahl | die Strahlen | الشعاع | Ein Strahl Licht fällt durch das Fenster. | شعاع نور داخل من الشباك. | noun | introduced |
 | V664 | die Strahlung | die Strahlungen (fachsprachlich) | الإشعاع | Die Strahlung wird gemessen. | يتم قياس الإشعاع. | noun | introduced |
 | V665 | sich auf jemanden / etwas verlassen | auf + Akk; hat sich verlassen | يعتمد على شخص أو شيء / يثق فيه | Du kannst dich auf mich verlassen. | تقدر تعتمد عليّ. | expression | introduced |
+| V666 | sich bewegen | reflexive Akk; hat sich bewegt | يتحرك | Du solltest dich mehr bewegen. | المفروض تتحرك أكتر. | expression | introduced |
+| V667 | die Bewegung | die Bewegungen | الحركة | Bewegung ist gut für den Körper. | الحركة مفيدة للجسم. | noun | introduced |
+| V668 | beweglich | Adjektiv | مرن / قابل للحركة | Das Gelenk ist beweglich. | المفصل قابل للحركة. | adjective | introduced |
+| V669 | unbeweglich | Adjektiv | غير قابل للحركة / ثابت | Er stand unbeweglich da. | وقف ثابت من غير حركة. | adjective | introduced |
+| V670 | bewegend | Partizip I / adjective | مؤثر عاطفيًا | Das war eine bewegende Geschichte. | دي كانت قصة مؤثرة. | adjective | introduced |
 
 ## Learning notes
 
