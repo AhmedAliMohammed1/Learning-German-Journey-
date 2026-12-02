@@ -149,8 +149,35 @@
         "ohne_zu",
         "nested_zu"
       ],
-      "status": "pending",
-      "kind": "context"
+      "status": "graded",
+      "kind": "context",
+      "learner_answer_raw": "Während meine Schwester die Unterlage vorbereitet, überprüfe ich den Bericht, dass der Chef brauct, um ihn zu schicken , bevor den Termin anfängt, ohne die Fehler korrigieren zu vergessen",
+      "correction": "Während meine Schwester die Unterlagen vorbereitet, überprüfe ich den Bericht, den der Chef braucht, um ihn ihm zu schicken, bevor die Besprechung beginnt, ohne zu vergessen, die Fehler zu korrigieren.",
+      "results": {
+        "während": "correct",
+        "relative_Akk": "incorrect",
+        "pronoun_order": "partial",
+        "um_zu": "correct",
+        "bevor": "partial",
+        "ohne_zu": "partial",
+        "nested_zu": "incorrect",
+        "V2": "correct",
+        "case": "partial",
+        "spelling": "partial",
+        "meaning": "partial"
+      },
+      "note": "Correct während and finite-final vorbereitet, main V2 überprüfe ich, den Bericht, purpose um ... zu, choice of bevor and ohne. Missing plural Unterlagen; relative den not dass; braucht spelling; missing Dativ recipient ihm (pronoun order not independently tested); der Termin as subject, die Besprechung begins more precise. Nested infinitive requires zu korrigieren as well as zu vergessen; alternative ohne die Fehler zu korrigieren zu vergessen possible but less clear. No independent mastery inferred.",
+      "assessment_date": "2026-12-02",
+      "hint_used": false,
+      "result": "partial",
+      "next_retest_date": "2026-12-03",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-02-S01-GR05-extra-E05",
@@ -171,6 +198,6 @@
       "kind": "context"
     }
   ],
-  "graded_count": 3,
-  "pending_count": 2
+  "graded_count": 4,
+  "pending_count": 1
 }
