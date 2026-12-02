@@ -640,6 +640,54 @@
       "added_date": "2026-12-02",
       "status": "introduced_unassessed",
       "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V656",
+      "lemma": "die Weltmeisterschaft",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V657",
+      "lemma": "der Weltmeister",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V658",
+      "lemma": "die Europameisterschaft",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V659",
+      "lemma": "die Meisterschaft",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V660",
+      "lemma": "das Turnier",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V661",
+      "lemma": "das Finale",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
