@@ -67,8 +67,35 @@
         "helfen_Dat",
         "nested_zu"
       ],
-      "status": "pending",
-      "kind": "context"
+      "status": "graded",
+      "kind": "context",
+      "learner_answer_raw": "Ich denke den Vorschlag an, den mein Freund sprechen,und ich weiß es nicht, ob ich die Preis selbst vergleichen muss,oder ich bitte von meiner Schwester mir helfen, die passende Wohnung auszuwählen",
+      "correction": "Ich denke über den Vorschlag nach, über den mein Freund spricht, und ich weiß nicht, ob ich die Preise selbst vergleichen oder meine Schwester bitten soll, mir zu helfen, die passende Wohnung auszuwählen.",
+      "results": {
+        "relative_preposition": "partial",
+        "ob": "correct",
+        "modal_parallel": "partial",
+        "bitten_Akk": "incorrect",
+        "helfen_Dat": "correct",
+        "nested_zu": "partial",
+        "verb_frame": "incorrect",
+        "conjugation": "incorrect",
+        "noun_plural": "incorrect",
+        "adjective_ending": "correct",
+        "separable_zu": "correct"
+      },
+      "note": "Correct relative den gender/case but missing über governed by sprechen; speaks requires spricht. Denken an + Akk is valid semantic alternative if preposition placed before object; nachdenken über better for considering a proposal. Correct ob, oder choice, selbst, first modal-final order; muss acceptable for necessity, soll more natural for deliberation. Second coordinated option should remain within ob clause: oder meine Schwester bitten soll (or repeated correctly ordered modal). Bitten takes person Akk, no von; mir after helfen correct; missing zu helfen while die passende Wohnung auszuwählen correct. Preise plural. Ich weiß es nicht is possible in isolation but ich weiß nicht, ob ... is more idiomatic here. No mastery inferred.",
+      "assessment_date": "2026-12-03",
+      "hint_used": false,
+      "result": "partial",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E03",
@@ -125,6 +152,12 @@
       "kind": "context"
     }
   ],
-  "graded_count": 1,
-  "pending_count": 4
+  "graded_count": 2,
+  "pending_count": 3,
+  "carryover": {
+    "original_date": "2026-12-02",
+    "continued_on": "2026-12-03",
+    "status": "in_progress",
+    "original_session_id": "2026-12-02-S01"
+  }
 }
