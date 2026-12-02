@@ -968,6 +968,70 @@
       "added_date": "2026-12-02",
       "status": "introduced_unassessed",
       "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 418,
+      "lemma": "hineinkommen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V683",
+      "lemma": "plötzlich",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V684",
+      "lemma": "hinein",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V685",
+      "lemma": "herein",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V686",
+      "lemma": "hinaus",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V687",
+      "lemma": "heraus",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V688",
+      "lemma": "auf einmal",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V689",
+      "lemma": "unerwartet",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
