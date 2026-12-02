@@ -106,8 +106,33 @@
         "separable_zu",
         "Akk"
       ],
-      "status": "pending",
-      "kind": "context"
+      "status": "graded",
+      "kind": "context",
+      "learner_answer_raw": "Wenn ich mehr Zeit habe, versuche ich, meinen Freund zu überzeugen, dass er Deutsche anfange, zu lernen, aufzuhören, sein Zeit auf das Hendy zu verschwenden",
+      "correction": "Wenn ich mehr Zeit hätte, würde ich versuchen, meinen Freund davon zu überzeugen, anzufangen, Deutsch zu lernen, und aufzuhören, seine Zeit am Handy zu verschwenden.",
+      "results": {
+        "Konjunktiv_II": "incorrect",
+        "nested_zu": "partial",
+        "parallel_zu": "partial",
+        "separable_zu": "partial",
+        "Akk": "partial",
+        "V2": "correct",
+        "possessive": "incorrect",
+        "spelling": "partial",
+        "verb_frame": "partial"
+      },
+      "note": "Correct wenn finite-final and main V2, meinen Freund Akk, zu überzeugen, aufzuhören and zu verschwenden. Indicative habe/versuche changes hypothetical meaning; hätte/würde versuchen required. For intended action use jemanden davon überzeugen, anzufangen ... und aufzuhören ...; dass possible in other contexts, but learner mixes finite and infinitive coordination. Deutsch language, seine Zeit feminine Akk, am Handy idiomatic. No independent mastery inferred.",
+      "assessment_date": "2026-12-02",
+      "hint_used": false,
+      "result": "partial",
+      "next_retest_date": "2026-12-03",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-02-S01-GR05-extra-E04",
@@ -146,6 +171,6 @@
       "kind": "context"
     }
   ],
-  "graded_count": 2,
-  "pending_count": 3
+  "graded_count": 3,
+  "pending_count": 2
 }
