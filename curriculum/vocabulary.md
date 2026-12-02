@@ -670,6 +670,7 @@
 | V662 | strahlend | Partizip I / adjective; strahlender, strahlende, strahlendes | مشرق / ساطع / مبتهج | Sie hat ein strahlendes Lächeln. | عندها ابتسامة مشرقة. | adjective | introduced |
 | V663 | der Strahl | die Strahlen | الشعاع | Ein Strahl Licht fällt durch das Fenster. | شعاع نور داخل من الشباك. | noun | introduced |
 | V664 | die Strahlung | die Strahlungen (fachsprachlich) | الإشعاع | Die Strahlung wird gemessen. | يتم قياس الإشعاع. | noun | introduced |
+| V665 | sich auf jemanden / etwas verlassen | auf + Akk; hat sich verlassen | يعتمد على شخص أو شيء / يثق فيه | Du kannst dich auf mich verlassen. | تقدر تعتمد عليّ. | expression | introduced |
 
 ## Learning notes
 
