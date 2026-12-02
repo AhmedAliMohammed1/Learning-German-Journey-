@@ -1,0 +1,101 @@
+{
+  "batch_id": "GR05-extra",
+  "session_id": "2026-12-02-S01",
+  "date": "2026-12-02",
+  "mode": "context_sentences",
+  "status": "issued",
+  "topic": "Mixed cumulative grammar review; five sentences; Perfekt deferred",
+  "does_not_change_daily_coverage": true,
+  "preserved_batch": {
+    "batch_id": "CR21",
+    "path": "review_progress/days/2026-12-01/CR21.json",
+    "status": "issued"
+  },
+  "prompts": [
+    {
+      "exercise_id": "2026-12-02-S01-GR05-extra-E01",
+      "prompt_ar": "أنا بحط المفتاح بتاع أخويا في الشنطة، وبعد كده بساعد أختي في شغلها، مع إن عندي وقت قليل.",
+      "reference": {
+        "sentence": "Ich lege den Schlüssel meines Bruders in die Tasche, und danach helfe ich meiner Schwester bei ihrer Arbeit, obwohl ich wenig Zeit habe."
+      },
+      "dimensions": [
+        "Genitiv",
+        "Wohin_Akk",
+        "Dativ",
+        "possessive",
+        "V2",
+        "obwohl"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-02-S01-GR05-extra-E02",
+      "prompt_ar": "أنا مستني الرد على الاقتراح اللي زميلي بيتكلم عنه، ومش عارف إذا كان المدير هيوافق عليه ولا لأ.",
+      "reference": {
+        "sentence": "Ich warte auf die Antwort auf den Vorschlag, über den mein Kollege spricht, und weiß nicht, ob der Chef ihm zustimmen wird."
+      },
+      "dimensions": [
+        "relative_preposition",
+        "warten_auf",
+        "ob",
+        "Futur_I",
+        "pronoun"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-02-S01-GR05-extra-E03",
+      "prompt_ar": "لو عندي وقت أكتر، كنت هحاول أقنع صاحبي إنه يبدأ يتعلم ألماني ويتوقف عن تضييع وقته على الموبايل.",
+      "reference": {
+        "sentence": "Wenn ich mehr Zeit hätte, würde ich versuchen, meinen Freund davon zu überzeugen, anzufangen, Deutsch zu lernen, und aufzuhören, seine Zeit am Handy zu verschwenden."
+      },
+      "dimensions": [
+        "Konjunktiv_II",
+        "nested_zu",
+        "parallel_zu",
+        "separable_zu",
+        "Akk"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-02-S01-GR05-extra-E04",
+      "prompt_ar": "بينما أختي بتحضّر المستندات، أنا براجع التقرير اللي المدير محتاجه، علشان أبعتهوله قبل ما يبدأ الاجتماع، ومن غير ما أنسى أصحح الأخطاء.",
+      "reference": {
+        "sentence": "Während meine Schwester die Unterlagen vorbereitet, überprüfe ich den Bericht, den der Chef braucht, um ihn ihm zu schicken, bevor die Besprechung beginnt, und ohne zu vergessen, die Fehler zu korrigieren."
+      },
+      "dimensions": [
+        "während",
+        "relative_Akk",
+        "pronoun_order",
+        "um_zu",
+        "bevor",
+        "ohne_zu",
+        "nested_zu"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-02-S01-GR05-extra-E05",
+      "prompt_ar": "أنا بحاول أساعد زميلي اللي بشتغل معاه، علشان يقدر يقدم الطلب اللي الموظفة بتطلبه منه، من غير ما يضطر يأجل الموعد، لأننا لازم نتحمل المسؤولية ونتجنب الأخطاء.",
+      "reference": {
+        "sentence": "Ich versuche, meinem Kollegen zu helfen, mit dem ich arbeite, damit er den Antrag einreichen kann, um den ihn die Sachbearbeiterin bittet, ohne den Termin verschieben zu müssen, weil wir Verantwortung übernehmen und Fehler vermeiden müssen."
+      },
+      "dimensions": [
+        "relative_preposition",
+        "Dativ",
+        "damit",
+        "modal_zu",
+        "weil",
+        "parallel_bare_infinitives",
+        "Akk"
+      ],
+      "status": "pending",
+      "kind": "context"
+    }
+  ]
+}
