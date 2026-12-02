@@ -39,7 +39,7 @@
     "context_sentences": 15
   },
   "status": "active",
-  "next_action": "GR05-extra completed; resume preserved CR21 on explicit continuation. Mixed grammar retests due Dec 3; Perfekt deferred.",
+  "next_action": "Grade GR06-extra five varied grammar prompts, preserve CR21 and prior due retests; Perfekt deferred.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -1035,43 +1035,17 @@
     }
   ],
   "extra_context": {
-    "batch_id": "GR05-extra",
-    "path": "review_progress/days/2026-12-02/GR05-extra.json",
-    "status": "graded",
+    "batch_id": "GR06-extra",
+    "path": "review_progress/days/2026-12-02/GR06-extra.json",
+    "status": "issued",
     "does_not_change_daily_coverage": true,
-    "graded": 5,
-    "pending": 0,
+    "graded": 0,
+    "pending": 5,
     "session_id": "2026-12-02-S01",
     "preserved_batch": {
       "batch_id": "CR21",
       "path": "review_progress/days/2026-12-01/CR21.json",
       "status": "issued"
-    },
-    "completed_on": "2026-12-02",
-    "summary": {
-      "attempted": 5,
-      "fully_correct": 0,
-      "partial": 5,
-      "strengths": [
-        "main V2 after fronted clauses/adverbs",
-        "während/obwohl/ob",
-        "helfen + Dativ",
-        "mit dem relative in E05",
-        "ohne + modal infinitive in E05"
-      ],
-      "priority_retests": [
-        "relative pronouns and governed prepositions; distinguish dass",
-        "nested and parallel infinitive structures",
-        "purpose actor: damit versus um zu",
-        "modal with coordinated bare infinitives",
-        "Konjunktiv II hypothetical",
-        "Genitiv masculine ending",
-        "directional Akk versus static Dat",
-        "recipient/object pronouns"
-      ],
-      "next_retest_date": "2026-12-03",
-      "perfekt": "deferred",
-      "no_first_pass_coverage_change": true
     }
   },
   "next_session_warmup": {
@@ -1099,6 +1073,46 @@
         "status": "completed"
       },
       "completed_on": "2026-11-29"
+    },
+    {
+      "batch_id": "GR05-extra",
+      "path": "review_progress/days/2026-12-02/GR05-extra.json",
+      "status": "graded",
+      "does_not_change_daily_coverage": true,
+      "graded": 5,
+      "pending": 0,
+      "session_id": "2026-12-02-S01",
+      "preserved_batch": {
+        "batch_id": "CR21",
+        "path": "review_progress/days/2026-12-01/CR21.json",
+        "status": "issued"
+      },
+      "completed_on": "2026-12-02",
+      "summary": {
+        "attempted": 5,
+        "fully_correct": 0,
+        "partial": 5,
+        "strengths": [
+          "main V2 after fronted clauses/adverbs",
+          "während/obwohl/ob",
+          "helfen + Dativ",
+          "mit dem relative in E05",
+          "ohne + modal infinitive in E05"
+        ],
+        "priority_retests": [
+          "relative pronouns and governed prepositions; distinguish dass",
+          "nested and parallel infinitive structures",
+          "purpose actor: damit versus um zu",
+          "modal with coordinated bare infinitives",
+          "Konjunktiv II hypothetical",
+          "Genitiv masculine ending",
+          "directional Akk versus static Dat",
+          "recipient/object pronouns"
+        ],
+        "next_retest_date": "2026-12-03",
+        "perfekt": "deferred",
+        "no_first_pass_coverage_change": true
+      }
     }
   ]
 }
