@@ -872,6 +872,54 @@
       "added_date": "2026-12-02",
       "status": "introduced_unassessed",
       "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 415,
+      "lemma": "vertrauen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 416,
+      "lemma": "misstrauen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V674",
+      "lemma": "das Vertrauen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V675",
+      "lemma": "das Selbstvertrauen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V676",
+      "lemma": "vertrauenswürdig",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V677",
+      "lemma": "vertraut",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
