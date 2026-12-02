@@ -39,7 +39,7 @@
     "context_sentences": 15
   },
   "status": "active",
-  "next_action": "Grade GR06-extra five varied grammar prompts, preserve CR21 and prior due retests; Perfekt deferred.",
+  "next_action": "Continue GR06-extra E02–E05; E01 graded partial, retest Dec 3; preserve CR21.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -1039,8 +1039,8 @@
     "path": "review_progress/days/2026-12-02/GR06-extra.json",
     "status": "issued",
     "does_not_change_daily_coverage": true,
-    "graded": 0,
-    "pending": 5,
+    "graded": 1,
+    "pending": 4,
     "session_id": "2026-12-02-S01",
     "preserved_batch": {
       "batch_id": "CR21",
