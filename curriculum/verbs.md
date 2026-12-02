@@ -410,6 +410,7 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 400 | vernachlässigen | يهمل | ich vernachlässige; er vernachlässigt | hat vernachlässigt | Ich möchte meine Arbeit nicht vernachlässigen. | introduced | Akk; inseparable. Deferred from current comprehensive review snapshot. |
 | 401 | bestehen | ينجح في امتحان / يتكون من | ich bestehe; er besteht | hat bestanden | Ich habe die Prüfung bestanden. | introduced | Akk exam; aus + Dat for composition. Deferred from current comprehensive review snapshot. |
 | 402 | begeistern | يحمّس شخصًا / يثير إعجابه | ich begeistere; er begeistert | hat begeistert | Der Film hat mich begeistert. | introduced | Akk person; reflexive sich für + Akk begeistern; hat sich begeistert; inseparable be-. Deferred from current comprehensive review snapshot. |
+| 403 | erfüllen | يحقق أمنية / يلبي / يستوفي | ich erfülle; er erfüllt | hat erfüllt | Ich erfülle alle Anforderungen für diese Stelle. | introduced | Inseparable er-; Akk; einen Wunsch, einen Traum, Anforderungen, Erwartungen, Voraussetzungen erfüllen; contrast ein Ziel erreichen. Deferred from current comprehensive review snapshot. |
 
 ## How to read the table
 
