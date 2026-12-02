@@ -39,7 +39,7 @@
     "context_sentences": 15
   },
   "status": "active",
-  "next_action": "Continue GR06-extra E02–E05; E01 graded partial, retest Dec 3; preserve CR21.",
+  "next_action": "Continue GR06-extra E03–E05, carried over to Dec 3; E02 retest Dec 4; preserve CR21 and prior due retests.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -1039,13 +1039,19 @@
     "path": "review_progress/days/2026-12-02/GR06-extra.json",
     "status": "issued",
     "does_not_change_daily_coverage": true,
-    "graded": 1,
-    "pending": 4,
+    "graded": 2,
+    "pending": 3,
     "session_id": "2026-12-02-S01",
     "preserved_batch": {
       "batch_id": "CR21",
       "path": "review_progress/days/2026-12-01/CR21.json",
       "status": "issued"
+    },
+    "carryover": {
+      "original_date": "2026-12-02",
+      "continued_on": "2026-12-03",
+      "status": "in_progress",
+      "original_session_id": "2026-12-02-S01"
     }
   },
   "next_session_warmup": {
