@@ -411,6 +411,13 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 401 | bestehen | ينجح في امتحان / يتكون من | ich bestehe; er besteht | hat bestanden | Ich habe die Prüfung bestanden. | introduced | Akk exam; aus + Dat for composition. Deferred from current comprehensive review snapshot. |
 | 402 | begeistern | يحمّس شخصًا / يثير إعجابه | ich begeistere; er begeistert | hat begeistert | Der Film hat mich begeistert. | introduced | Akk person; reflexive sich für + Akk begeistern; hat sich begeistert; inseparable be-. Deferred from current comprehensive review snapshot. |
 | 403 | erfüllen | يحقق أمنية / يلبي / يستوفي | ich erfülle; er erfüllt | hat erfüllt | Ich erfülle alle Anforderungen für diese Stelle. | introduced | Inseparable er-; Akk; einen Wunsch, einen Traum, Anforderungen, Erwartungen, Voraussetzungen erfüllen; contrast ein Ziel erreichen. Deferred from current comprehensive review snapshot. |
+| 404 | brechen | يكسر / ينكسر | ich breche; er bricht | hat / ist gebrochen | Ich habe mir den Arm gebrochen. | introduced | brach; transitive haben, intransitive change of state sein. Deferred from current comprehensive review snapshot. |
+| 405 | zerbrechen | يكسر / يتحطم | ich zerbreche; er zerbricht | hat / ist zerbrochen | Das Glas ist zerbrochen. | introduced | zerbrach; inseparable; transitive haben, intransitive sein. Deferred from current comprehensive review snapshot. |
+| 406 | abbrechen | يوقف حاجة قبل اكتمالها | ich breche ab; er bricht ab | hat abgebrochen / ist abgebrochen | Er hat sein Studium abgebrochen. | introduced | brach ab; separable; sein for a part breaking off. Deferred from current comprehensive review snapshot. |
+| 407 | unterbrechen | يقاطع / يوقف مؤقتًا | ich unterbreche; er unterbricht | hat unterbrochen | Bitte unterbrich mich nicht. | introduced | unterbrach; inseparable. Deferred from current comprehensive review snapshot. |
+| 408 | einbrechen | يقتحم / ينهار | ich breche ein; er bricht ein | ist eingebrochen | Jemand ist in das Haus eingebrochen. | introduced | brach ein; separable; in + Akk for break-in. Deferred from current comprehensive review snapshot. |
+| 409 | ausbrechen | يهرب / يندلع | ich breche aus; er bricht aus | ist ausgebrochen | Ein Feuer ist ausgebrochen. | introduced | brach aus; separable; aus + Dat for escape. Deferred from current comprehensive review snapshot. |
+| 410 | erbrechen | يتقيأ | ich erbreche; er erbricht | hat erbrochen / hat sich erbrochen | Er hat sich erbrochen. | introduced | erbrach; inseparable; reflexive or transitive. Deferred from current comprehensive review snapshot. |
 
 ## How to read the table
 
