@@ -418,6 +418,7 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 408 | einbrechen | يقتحم / ينهار | ich breche ein; er bricht ein | ist eingebrochen | Jemand ist in das Haus eingebrochen. | introduced | brach ein; separable; in + Akk for break-in. Deferred from current comprehensive review snapshot. |
 | 409 | ausbrechen | يهرب / يندلع | ich breche aus; er bricht aus | ist ausgebrochen | Ein Feuer ist ausgebrochen. | introduced | brach aus; separable; aus + Dat for escape. Deferred from current comprehensive review snapshot. |
 | 410 | erbrechen | يتقيأ | ich erbreche; er erbricht | hat erbrochen / hat sich erbrochen | Er hat sich erbrochen. | introduced | erbrach; inseparable; reflexive or transitive. Deferred from current comprehensive review snapshot. |
+| 411 | strahlen | يشع / يسطع / يشرق من الفرحة | ich strahle; er strahlt | hat gestrahlt | Er strahlt vor Freude. | introduced | Regular; vor Freude strahlen. Deferred from current comprehensive review snapshot. |
 
 ## How to read the table
 
