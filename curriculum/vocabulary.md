@@ -656,6 +656,11 @@
 | V648 | begeistert | begeistert von + Dat | متحمس / منبهر | Ich bin von deiner Idee begeistert. | أنا معجب جدًا بفكرتك. | adjective | introduced |
 | V649 | die Begeisterung | meist Singular; die Begeisterungen (selten) | الحماس / الإعجاب الشديد | Sie spricht mit Begeisterung über ihre Arbeit. | هي بتتكلم عن شغلها بحماس. | noun | introduced |
 | V650 | sich für etwas begeistern | für + Akk | يتحمس لحاجة / يكون شغوف بيها | Ich begeistere mich für künstliche Intelligenz. | أنا شغوف بالذكاء الاصطناعي. | expression | introduced |
+| V651 | die Anforderungen erfüllen | Akk | يستوفي المتطلبات | Ich erfülle alle Anforderungen. | أنا مستوفي كل المتطلبات. | expression | introduced |
+| V652 | die Erwartungen erfüllen | Akk | يلبي التوقعات | Das Ergebnis erfüllt unsere Erwartungen. | النتيجة بتلبي توقعاتنا. | expression | introduced |
+| V653 | die Voraussetzungen erfüllen | Akk | يستوفي الشروط | Sie erfüllt alle Voraussetzungen. | هي مستوفية كل الشروط. | expression | introduced |
+| V654 | einen Wunsch erfüllen | Akk | يحقق أمنية | Ich möchte mir einen Wunsch erfüllen. | عايز أحقق لنفسي أمنية. | expression | introduced |
+| V655 | einen Traum erfüllen | Akk | يحقق حلمًا | Ich möchte mir meinen Traum erfüllen. | عايز أحقق حلمي. | expression | introduced |
 
 ## Learning notes
 
