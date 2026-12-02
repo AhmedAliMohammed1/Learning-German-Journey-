@@ -424,6 +424,7 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 414 | vermehren | يزيد العدد أو الكمية / يتكاثر (انعكاسي) | ich vermehre; er vermehrt | hat vermehrt | Bakterien vermehren sich sehr schnell. | introduced | Inseparable ver-; Präteritum vermehrte; Akk or reflexive; hat sich vermehrt. Deferred from current comprehensive review snapshot. |
 | 415 | vertrauen | يثق في شخص أو شيء | ich vertraue; er vertraut | hat vertraut | Ich vertraue dir. | introduced | Dativ without preposition; also auf etwas vertrauen + Akk; Präteritum vertraute. Deferred from current comprehensive review snapshot. |
 | 416 | misstrauen | لا يثق / يرتاب في | ich misstraue; er misstraut | hat misstraut | Ich misstraue ihm. | introduced | Dativ; Präteritum misstraute. Deferred from current comprehensive review snapshot. |
+| 417 | verlaufen | يسير / يجري بطريقة معينة؛ يتوه (انعكاسي) | ich verlaufe; er verläuft | ist verlaufen; hat sich verlaufen | Alles ist gut verlaufen. | introduced | Strong, inseparable ver-; Präteritum verlief; sich verlaufen = get lost on foot. Deferred from current comprehensive review snapshot. |
 
 ## How to read the table
 
