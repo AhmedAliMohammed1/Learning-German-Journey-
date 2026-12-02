@@ -688,6 +688,13 @@
 | V680 | im Laufe der Zeit | expression | مع مرور الوقت | Im Laufe der Zeit wird es einfacher. | مع مرور الوقت الموضوع بيبقى أسهل. | expression | introduced |
 | V681 | reibungslos | Adjektiv / Adverb | بسلاسة / بدون مشاكل | Alles ist reibungslos verlaufen. | كل حاجة مشت بسلاسة. | adverb_or_adjective | introduced |
 | V682 | wie erwartet | expression | زي ما كان متوقع | Alles ist wie erwartet verlaufen. | كل حاجة مشت زي ما كان متوقع. | expression | introduced |
+| V683 | plötzlich | Adverb / adjective | فجأة / مفاجئ | Plötzlich hat es angefangen zu regnen. | فجأة الدنيا بدأت تمطر. | adverb_or_adjective | introduced |
+| V684 | hinein | directional adverb; colloquial rein | إلى الداخل بعيدًا عن المتكلم | Geh bitte hinein! | ادخل جوه من فضلك! | adverb | introduced |
+| V685 | herein | directional adverb; colloquial rein | إلى الداخل باتجاه المتكلم | Komm bitte herein! | اتفضل ادخل! | adverb | introduced |
+| V686 | hinaus | directional adverb; colloquial raus | إلى الخارج بعيدًا عن المتكلم | Geh bitte hinaus! | اخرج بره من فضلك! | adverb | introduced |
+| V687 | heraus | directional adverb; colloquial raus | إلى الخارج باتجاه المتكلم | Komm bitte heraus! | تعالى بره من فضلك! | adverb | introduced |
+| V688 | auf einmal | expression | فجأة / مرة واحدة | Auf einmal war alles still. | فجأة كل حاجة سكتت. | expression | introduced |
+| V689 | unerwartet | adjective/adverb | غير متوقع / بشكل غير متوقع | Er kam unerwartet zurück. | رجع بشكل غير متوقع. | adverb_or_adjective | introduced |
 
 ## Learning notes
 
