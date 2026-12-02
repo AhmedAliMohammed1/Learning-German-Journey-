@@ -39,7 +39,7 @@
     "context_sentences": 15
   },
   "status": "active",
-  "next_action": "Grade CR21. CR20 seven correct, two partial, one incorrect. Perfekt deferred; preserve due retests.",
+  "next_action": "Grade GR05-extra (five mixed grammar sentences), then resume preserved CR21; Perfekt deferred.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -1035,18 +1035,18 @@
     }
   ],
   "extra_context": {
-    "batch_id": "GR02-extra",
-    "path": "review_progress/days/2026-11-28/GR02-extra.json",
-    "status": "graded",
+    "batch_id": "GR05-extra",
+    "path": "review_progress/days/2026-12-02/GR05-extra.json",
+    "status": "issued",
     "does_not_change_daily_coverage": true,
-    "graded": 10,
-    "pending": 0,
-    "carryover": {
-      "original_date": "2026-11-28",
-      "continued_on": "2026-11-29",
-      "status": "completed"
-    },
-    "completed_on": "2026-11-29"
+    "graded": 0,
+    "pending": 5,
+    "session_id": "2026-12-02-S01",
+    "preserved_batch": {
+      "batch_id": "CR21",
+      "path": "review_progress/days/2026-12-01/CR21.json",
+      "status": "issued"
+    }
   },
   "next_session_warmup": {
     "status": "completed_in_chat_pending_evidence_sync",
@@ -1058,5 +1058,21 @@
     "source_batch": "review_progress/days/2026-11-28/GR02-extra.json",
     "priority": "before daily review",
     "preserve_due_retests": true
-  }
+  },
+  "extra_context_history": [
+    {
+      "batch_id": "GR02-extra",
+      "path": "review_progress/days/2026-11-28/GR02-extra.json",
+      "status": "graded",
+      "does_not_change_daily_coverage": true,
+      "graded": 10,
+      "pending": 0,
+      "carryover": {
+        "original_date": "2026-11-28",
+        "continued_on": "2026-11-29",
+        "status": "completed"
+      },
+      "completed_on": "2026-11-29"
+    }
+  ]
 }
