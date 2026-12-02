@@ -1,0 +1,104 @@
+{
+  "batch_id": "GR06-extra",
+  "session_id": "2026-12-02-S01",
+  "date": "2026-12-02",
+  "mode": "context_sentences",
+  "status": "issued",
+  "topic": "Second cumulative mixed grammar round; varied conjunctions and historical verbs; Perfekt deferred",
+  "does_not_change_daily_coverage": true,
+  "preserved_batch": {
+    "batch_id": "CR21",
+    "path": "review_progress/days/2026-12-01/CR21.json",
+    "status": "issued"
+  },
+  "prompts": [
+    {
+      "exercise_id": "2026-12-02-S01-GR06-extra-E01",
+      "prompt_ar": "من ساعة ما بصحى بدري، عندي وقت أكتر علشان أجهز نفسي للامتحان، ورغم كده لازم أستعجل كل صباح.",
+      "reference": {
+        "sentence": "Seitdem ich früh aufstehe, habe ich mehr Zeit, um mich auf die Prüfung vorzubereiten. Trotzdem muss ich mich jeden Morgen beeilen."
+      },
+      "dimensions": [
+        "seitdem",
+        "trotzdem",
+        "V2",
+        "reflexive",
+        "separable_zu",
+        "modal"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-02-S01-GR06-extra-E02",
+      "prompt_ar": "أنا بفكر في الاقتراح اللي صاحبي بيتكلم عنه، ومش عارف إذا كان لازم أقارن الأسعار بنفسي ولا أطلب من أختي تساعدني في اختيار الشقة المناسبة.",
+      "reference": {
+        "sentence": "Ich denke über den Vorschlag nach, über den mein Freund spricht, und weiß nicht, ob ich die Preise selbst vergleichen oder meine Schwester bitten soll, mir bei der Auswahl der passenden Wohnung zu helfen."
+      },
+      "dimensions": [
+        "relative_preposition",
+        "ob",
+        "modal_parallel",
+        "bitten_Akk",
+        "helfen_Dat",
+        "nested_zu"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-02-S01-GR06-extra-E03",
+      "prompt_ar": "بدل ما أستسلم، بحاول أتغلب على الصعوبات وأتعلم من أخطائي، لأن صاحبي بيشجعني إني أكمل، حتى لو الموضوع مش سهل.",
+      "reference": {
+        "sentence": "Anstatt aufzugeben, versuche ich, die Schwierigkeiten zu überwinden und aus meinen Fehlern zu lernen, weil mein Freund mich ermutigt, weiterzumachen, auch wenn es nicht einfach ist."
+      },
+      "dimensions": [
+        "anstatt_zu",
+        "parallel_zu",
+        "weil",
+        "auch_wenn",
+        "nested_zu"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-02-S01-GR06-extra-E04",
+      "prompt_ar": "لو كنت مكانك، كنت هطلب من الجار اللي بثق فيه إنه يعتني بشقة أخويا، لحد ما أرجع، علشان أقدر أسافر من غير ما أقلق.",
+      "reference": {
+        "sentence": "An deiner Stelle würde ich den Nachbarn, dem ich vertraue, bitten, sich um die Wohnung meines Bruders zu kümmern, bis ich zurückkomme, damit ich reisen kann, ohne mir Sorgen zu machen."
+      },
+      "dimensions": [
+        "Konjunktiv_II",
+        "relative_Dat",
+        "Genitiv",
+        "reflexive",
+        "bis",
+        "damit",
+        "ohne_zu"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-02-S01-GR06-extra-E05",
+      "prompt_ar": "أنا بوعد أختي إني هفتكر الموعد اللي لازم تشارك فيه، وهبعتلها المستندات قبل ما تخرج من البيت، علشان تقدر تراجعها وتقدم الطلب في الوقت المناسب من غير ما تضطر تأجل الموعد.",
+      "reference": {
+        "sentence": "Ich verspreche meiner Schwester, dass ich mich an den Termin erinnere, an dem sie teilnehmen muss, und ihr die Unterlagen schicke, bevor sie das Haus verlässt, damit sie sie überprüfen und den Antrag rechtzeitig einreichen kann, ohne den Termin verschieben zu müssen."
+      },
+      "dimensions": [
+        "dass",
+        "sich_erinnern_an",
+        "relative_preposition",
+        "parallel_finite",
+        "Dativ_Akk",
+        "bevor",
+        "damit",
+        "modal_parallel",
+        "ohne_modal_zu"
+      ],
+      "status": "pending",
+      "kind": "context"
+    }
+  ]
+}
