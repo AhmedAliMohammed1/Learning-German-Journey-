@@ -420,6 +420,7 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 410 | erbrechen | يتقيأ | ich erbreche; er erbricht | hat erbrochen / hat sich erbrochen | Er hat sich erbrochen. | introduced | erbrach; inseparable; reflexive or transitive. Deferred from current comprehensive review snapshot. |
 | 411 | strahlen | يشع / يسطع / يشرق من الفرحة | ich strahle; er strahlt | hat gestrahlt | Er strahlt vor Freude. | introduced | Regular; vor Freude strahlen. Deferred from current comprehensive review snapshot. |
 | 412 | verlassen | يغادر / يترك شخصًا أو مكانًا | ich verlasse; er verlässt | hat verlassen | Ich verlasse das Haus um acht Uhr. | introduced | Strong, inseparable ver-; Präteritum verließ; Akk. sich auf jemanden/etwas verlassen + Akk = rely on. Deferred from current comprehensive review snapshot. |
+| 413 | bewegen | يحرّك / يتحرك (انعكاسي) / يؤثر عاطفيًا | ich bewege; er bewegt | hat bewegt | Ich kann meinen Arm nicht bewegen. | introduced | Inseparable be-; Akk; sich bewegen; Präteritum bewegte. Separate sense jemanden zu etwas bewegen (induce): bewog, hat bewogen. Deferred from current comprehensive review snapshot. |
 
 ## How to read the table
 
