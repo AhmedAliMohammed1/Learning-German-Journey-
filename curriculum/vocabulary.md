@@ -661,6 +661,12 @@
 | V653 | die Voraussetzungen erfüllen | Akk | يستوفي الشروط | Sie erfüllt alle Voraussetzungen. | هي مستوفية كل الشروط. | expression | introduced |
 | V654 | einen Wunsch erfüllen | Akk | يحقق أمنية | Ich möchte mir einen Wunsch erfüllen. | عايز أحقق لنفسي أمنية. | expression | introduced |
 | V655 | einen Traum erfüllen | Akk | يحقق حلمًا | Ich möchte mir meinen Traum erfüllen. | عايز أحقق حلمي. | expression | introduced |
+| V656 | die Weltmeisterschaft | die Weltmeisterschaften | بطولة العالم / كأس العالم | Deutschland hat die Weltmeisterschaft gewonnen. | ألمانيا فازت بكأس العالم. | noun | introduced |
+| V657 | der Weltmeister | die Weltmeister | بطل العالم | Er ist Weltmeister geworden. | هو أصبح بطل العالم. | noun | introduced |
+| V658 | die Europameisterschaft | die Europameisterschaften | بطولة أوروبا | Die Europameisterschaft beginnt bald. | بطولة أوروبا هتبدأ قريب. | noun | introduced |
+| V659 | die Meisterschaft | die Meisterschaften | البطولة | Die Mannschaft gewinnt die Meisterschaft. | الفريق بيفوز بالبطولة. | noun | introduced |
+| V660 | das Turnier | die Turniere | بطولة / مسابقة | Wir nehmen an einem Turnier teil. | إحنا بنشارك في بطولة. | noun | introduced |
+| V661 | das Finale | die Finals / die Finale | النهائي | Wir sehen uns das Finale an. | هنتفرج على النهائي. | noun | introduced |
 
 ## Learning notes
 
