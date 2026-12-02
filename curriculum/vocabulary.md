@@ -667,6 +667,9 @@
 | V659 | die Meisterschaft | die Meisterschaften | البطولة | Die Mannschaft gewinnt die Meisterschaft. | الفريق بيفوز بالبطولة. | noun | introduced |
 | V660 | das Turnier | die Turniere | بطولة / مسابقة | Wir nehmen an einem Turnier teil. | إحنا بنشارك في بطولة. | noun | introduced |
 | V661 | das Finale | die Finals / die Finale | النهائي | Wir sehen uns das Finale an. | هنتفرج على النهائي. | noun | introduced |
+| V662 | strahlend | Partizip I / adjective; strahlender, strahlende, strahlendes | مشرق / ساطع / مبتهج | Sie hat ein strahlendes Lächeln. | عندها ابتسامة مشرقة. | adjective | introduced |
+| V663 | der Strahl | die Strahlen | الشعاع | Ein Strahl Licht fällt durch das Fenster. | شعاع نور داخل من الشباك. | noun | introduced |
+| V664 | die Strahlung | die Strahlungen (fachsprachlich) | الإشعاع | Die Strahlung wird gemessen. | يتم قياس الإشعاع. | noun | introduced |
 
 ## Learning notes
 
