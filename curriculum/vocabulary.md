@@ -676,6 +676,9 @@
 | V668 | beweglich | Adjektiv | مرن / قابل للحركة | Das Gelenk ist beweglich. | المفصل قابل للحركة. | adjective | introduced |
 | V669 | unbeweglich | Adjektiv | غير قابل للحركة / ثابت | Er stand unbeweglich da. | وقف ثابت من غير حركة. | adjective | introduced |
 | V670 | bewegend | Partizip I / adjective | مؤثر عاطفيًا | Das war eine bewegende Geschichte. | دي كانت قصة مؤثرة. | adjective | introduced |
+| V671 | sich vermehren | reflexive Akk; hat sich vermehrt | يتكاثر | Bakterien vermehren sich schnell. | البكتيريا بتتكاثر بسرعة. | expression | introduced |
+| V672 | die Vermehrung | die Vermehrungen (rare) | التكاثر / الزيادة | Die Vermehrung der Bakterien wird untersucht. | يتم دراسة تكاثر البكتيريا. | noun | introduced |
+| V673 | vermehrt | adjective/adverb | بشكل متزايد / أكثر من المعتاد | In letzter Zeit treten vermehrt Probleme auf. | المشاكل بقت بتحصل بشكل متزايد. | adverb_or_adjective | introduced |
 
 ## Learning notes
 
