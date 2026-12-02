@@ -26,8 +26,32 @@
         "separable_zu",
         "modal"
       ],
-      "status": "pending",
-      "kind": "context"
+      "status": "graded",
+      "kind": "context",
+      "learner_answer_raw": "Seit wach ich früh auf, habe ich mehr Zeit, um die Prüfung vorzubereiten, trotzdem muss ich mich jeden Morgen beeilen",
+      "correction": "Seitdem ich früh aufstehe, habe ich mehr Zeit, um mich auf die Prüfung vorzubereiten. Trotzdem muss ich mich jeden Morgen beeilen.",
+      "results": {
+        "seitdem": "partial",
+        "trotzdem": "correct",
+        "V2": "correct",
+        "reflexive": "partial",
+        "separable_zu": "correct",
+        "modal": "correct",
+        "subordinate_verb_order": "incorrect",
+        "meaning": "partial"
+      },
+      "note": "Seit is also valid as subordinating conjunction; error is finite separable verb placement and conjugation (Seit ich früh aufwache). Aufwachen is valid alternative to aufstehen for Arabic بصحى. Correct main V2 habe ich, purpose construction and vorzubereiten spelling, trotzdem muss ich mich jeden Morgen beeilen. Missing reflexive mich and auf in sich auf die Prüfung vorbereiten; die Prüfung vorbereiten is grammatical but means preparing the exam itself. No mastery inferred.",
+      "assessment_date": "2026-12-02",
+      "hint_used": false,
+      "result": "partial",
+      "next_retest_date": "2026-12-03",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E02",
@@ -100,5 +124,7 @@
       "status": "pending",
       "kind": "context"
     }
-  ]
+  ],
+  "graded_count": 1,
+  "pending_count": 4
 }
