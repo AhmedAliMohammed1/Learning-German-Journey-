@@ -688,6 +688,62 @@
       "added_date": "2026-12-02",
       "status": "introduced_unassessed",
       "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 404,
+      "lemma": "brechen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 405,
+      "lemma": "zerbrechen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 406,
+      "lemma": "abbrechen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 407,
+      "lemma": "unterbrechen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 408,
+      "lemma": "einbrechen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 409,
+      "lemma": "ausbrechen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 410,
+      "lemma": "erbrechen",
+      "added_date": "2026-12-02",
+      "status": "introduced_unassessed",
+      "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
