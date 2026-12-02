@@ -679,6 +679,10 @@
 | V671 | sich vermehren | reflexive Akk; hat sich vermehrt | يتكاثر | Bakterien vermehren sich schnell. | البكتيريا بتتكاثر بسرعة. | expression | introduced |
 | V672 | die Vermehrung | die Vermehrungen (rare) | التكاثر / الزيادة | Die Vermehrung der Bakterien wird untersucht. | يتم دراسة تكاثر البكتيريا. | noun | introduced |
 | V673 | vermehrt | adjective/adverb | بشكل متزايد / أكثر من المعتاد | In letzter Zeit treten vermehrt Probleme auf. | المشاكل بقت بتحصل بشكل متزايد. | adverb_or_adjective | introduced |
+| V674 | das Vertrauen | meist Singular | الثقة | Ich habe Vertrauen in dich. | أنا عندي ثقة فيك. | noun | introduced |
+| V675 | das Selbstvertrauen | meist Singular | الثقة بالنفس | Sie hat viel Selbstvertrauen. | عندها ثقة كبيرة بنفسها. | noun | introduced |
+| V676 | vertrauenswürdig | Adjektiv | جدير بالثقة | Er ist vertrauenswürdig. | هو جدير بالثقة. | adjective | introduced |
+| V677 | vertraut | Adjektiv; mit + Dat vertraut | مألوف / على دراية بشيء | Ich bin mit dem System vertraut. | أنا على دراية بالنظام. | adjective | introduced |
 
 ## Learning notes
 
