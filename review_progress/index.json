@@ -1032,6 +1032,78 @@
       "added_date": "2026-12-02",
       "status": "introduced_unassessed",
       "reason": "learner standing vocabulary request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 419,
+      "lemma": "zulassen",
+      "added_date": "2026-12-03",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent words; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V690",
+      "lemma": "die Zulassung",
+      "added_date": "2026-12-03",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent words; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V691",
+      "lemma": "die Erlaubnis",
+      "added_date": "2026-12-03",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent words; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V692",
+      "lemma": "beziehungsweise (bzw.)",
+      "added_date": "2026-12-03",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent words; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V693",
+      "lemma": "beispielsweise (bspw.)",
+      "added_date": "2026-12-03",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent words; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V694",
+      "lemma": "zum Beispiel (z. B.)",
+      "added_date": "2026-12-03",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent words; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V695",
+      "lemma": "und so weiter (usw.)",
+      "added_date": "2026-12-03",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent words; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V696",
+      "lemma": "das heißt (d. h.)",
+      "added_date": "2026-12-03",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent words; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V697",
+      "lemma": "gegebenenfalls (ggf.)",
+      "added_date": "2026-12-03",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent words; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
