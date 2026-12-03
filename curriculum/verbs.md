@@ -426,6 +426,7 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 416 | misstrauen | لا يثق / يرتاب في | ich misstraue; er misstraut | hat misstraut | Ich misstraue ihm. | introduced | Dativ; Präteritum misstraute. Deferred from current comprehensive review snapshot. |
 | 417 | verlaufen | يسير / يجري بطريقة معينة؛ يتوه (انعكاسي) | ich verlaufe; er verläuft | ist verlaufen; hat sich verlaufen | Alles ist gut verlaufen. | introduced | Strong, inseparable ver-; Präteritum verlief; sich verlaufen = get lost on foot. Deferred from current comprehensive review snapshot. |
 | 418 | hineinkommen | يدخل / يتمكن من الدخول | ich komme hinein; er kommt hinein | ist hineingekommen | Ich habe versucht, hineinzukommen. | introduced | Separable; Präteritum kam hinein; zu form hineinzukommen; colloquial reinkommen. Deferred from current comprehensive review snapshot. |
+| 419 | zulassen | يسمح / يقبل رسميًا / يصرّح | ich lasse zu; du lässt zu; er/sie/es lässt zu | hat zugelassen | Die Universität lässt mich zur Prüfung zu. | introduced | Strong separable; Präteritum ließ zu; zu-infinitive zuzulassen; jemanden (Akk) zu etwas (Dat) zulassen. Example Arabic: الجامعة بتسمح لي بدخول الامتحان. Deferred from comprehensive review snapshot. |
 
 ## How to read the table
 
