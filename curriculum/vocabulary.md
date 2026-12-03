@@ -695,6 +695,14 @@
 | V687 | heraus | directional adverb; colloquial raus | إلى الخارج باتجاه المتكلم | Komm bitte heraus! | تعالى بره من فضلك! | adverb | introduced |
 | V688 | auf einmal | expression | فجأة / مرة واحدة | Auf einmal war alles still. | فجأة كل حاجة سكتت. | expression | introduced |
 | V689 | unerwartet | adjective/adverb | غير متوقع / بشكل غير متوقع | Er kam unerwartet zurück. | رجع بشكل غير متوقع. | adverb_or_adjective | introduced |
+| V690 | die Zulassung | die Zulassungen | القبول / التصريح الرسمي | Ich warte noch auf meine Zulassung zum Studium. | أنا لسه مستني القبول للدراسة. | noun | introduced |
+| V691 | die Erlaubnis | die Erlaubnisse | الإذن / السماح | Ich brauche deine Erlaubnis. | أنا محتاج إذنك. | noun | introduced |
+| V692 | beziehungsweise (bzw.) | — | أو حسب الحالة / أو بالأحرى / على الترتيب | Die Kinder sind fünf bzw. acht Jahre alt. | عمر الطفلين خمس وتمان سنين على الترتيب. | conjunction_abbreviation | introduced |
+| V693 | beispielsweise (bspw.) | — | على سبيل المثال | Du kannst beispielsweise mit dem Bus fahren. | ممكن مثلًا تروح بالأتوبيس. | adverb_abbreviation | introduced |
+| V694 | zum Beispiel (z. B.) | — | مثلًا / على سبيل المثال | Ich esse gern Obst, zum Beispiel Äpfel. | أنا بحب آكل فاكهة، مثلًا التفاح. | expression_abbreviation | introduced |
+| V695 | und so weiter (usw.) | — | وهكذا / إلخ | Wir brauchen Brot, Milch, Käse usw. | إحنا محتاجين عيش ولبن وجبنة وهكذا. | expression_abbreviation | introduced |
+| V696 | das heißt (d. h.) | — | يعني / أي | Ich arbeite Teilzeit, d. h. nicht den ganzen Tag. | أنا بشتغل بدوام جزئي، يعني مش طول اليوم. | expression_abbreviation | introduced |
+| V697 | gegebenenfalls (ggf.) | — | عند الحاجة / لو لزم الأمر | Bitte bringen Sie gegebenenfalls weitere Unterlagen mit. | من فضلك هات مستندات إضافية لو لزم الأمر. | adverb_abbreviation | introduced |
 
 ## Learning notes
 
