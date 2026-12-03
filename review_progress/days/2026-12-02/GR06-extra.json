@@ -3,7 +3,7 @@
   "session_id": "2026-12-02-S01",
   "date": "2026-12-02",
   "mode": "context_sentences",
-  "status": "issued",
+  "status": "graded",
   "topic": "Second cumulative mixed grammar round; varied conjunctions and historical verbs; Perfekt deferred",
   "does_not_change_daily_coverage": true,
   "preserved_batch": {
@@ -154,8 +154,33 @@
         "damit",
         "ohne_zu"
       ],
-      "status": "pending",
-      "kind": "context"
+      "status": "graded",
+      "kind": "context",
+      "assessment_date": "2026-12-03",
+      "hint_used": null,
+      "result": "partial",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "learner_answer_raw": "Wenn ich an deiner stelle wäre, hätte ich von meinem Nachbarn bitten, den ich vertraue, dass er   die Wohnung meines Bruders aufpasst, bis ich zurückkomme,um reisen zu können, ohne dass ich Angst(nervig ) habe",
+      "correction": "Wenn ich an deiner Stelle wäre, würde ich meinen Nachbarn, dem ich vertraue, bitten, auf die Wohnung meines Bruders aufzupassen, bis ich zurückkomme, damit ich reisen kann, ohne mir Sorgen zu machen.",
+      "results": {
+        "Konjunktiv_II": "partial",
+        "relative_Dat": "incorrect",
+        "Genitiv": "correct",
+        "reflexive": "partial",
+        "bis": "correct",
+        "damit": "valid_alternative",
+        "ohne_zu": "valid_alternative",
+        "bitten_Akk": "incorrect",
+        "verb_frame": "incorrect"
+      },
+      "note": "Correct wäre, bis and modal infinitive order. Use würde bitten, person Akk without von, dem with vertrauen, auf + Akk with aufpassen. Purpose um zu possible if clearly attached to main subject; damit clarifies. Angst haben grammatical but Sorgen machen closer; nervig means annoying. Hint usage unknown."
     },
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E05",
@@ -174,16 +199,41 @@
         "modal_parallel",
         "ohne_modal_zu"
       ],
-      "status": "pending",
-      "kind": "context"
+      "status": "graded",
+      "kind": "context",
+      "assessment_date": "2026-12-03",
+      "hint_used": null,
+      "result": "partial",
+      "next_retest_date": "2026-12-04",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ],
+      "learner_answer_raw": "Ich verspreche meine Schwester, den Termin mich zu erinnern, dass sie teilnehmen muss, und die Unterlagen zu schicken, bevor sie die Haus ausgehet, um überprüfen zu können, und den Antrag rechtzeitig einzureichen, ohne ihren Termin verschieben zu müssen",
+      "correction": "Ich verspreche meiner Schwester, mich an den Termin zu erinnern, an dem sie teilnehmen muss, und ihr die Unterlagen zu schicken, bevor sie das Haus verlässt, damit sie sie überprüfen und den Antrag rechtzeitig einreichen kann, ohne ihren Termin verschieben zu müssen.",
+      "results": {
+        "dass": "valid_alternative",
+        "sich_erinnern_an": "incorrect",
+        "relative_preposition": "incorrect",
+        "parallel_finite": "valid_alternative",
+        "Dativ_Akk": "partial",
+        "bevor": "partial",
+        "damit": "incorrect",
+        "modal_parallel": "partial",
+        "ohne_modal_zu": "correct"
+      },
+      "note": "Parallel zu after versprechen valid; person Dativ, reflexive mich an + Akk, teilnehmen an + Dat relative an dem, recipient ihr missing, das Haus verlassen or aus dem Haus gehen. Changed purpose subject requires damit here; explicit object sie and shared kann. Final ohne modal construction correct. Hint usage unknown."
     }
   ],
-  "graded_count": 3,
-  "pending_count": 2,
+  "graded_count": 5,
+  "pending_count": 0,
   "carryover": {
     "original_date": "2026-12-02",
     "continued_on": "2026-12-03",
-    "status": "in_progress",
+    "status": "completed",
     "original_session_id": "2026-12-02-S01"
   }
 }
