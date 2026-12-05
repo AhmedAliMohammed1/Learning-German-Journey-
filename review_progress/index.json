@@ -1104,6 +1104,14 @@
       "added_date": "2026-12-03",
       "status": "introduced_unassessed",
       "reason": "learner requested registration of recent words; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "vocabulary",
+      "item_id": "V698",
+      "lemma": "das Fernweh",
+      "added_date": "2026-12-05",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
