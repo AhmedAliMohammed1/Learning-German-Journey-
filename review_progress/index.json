@@ -1112,6 +1112,22 @@
       "added_date": "2026-12-05",
       "status": "introduced_unassessed",
       "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 420,
+      "lemma": "sicherstellen",
+      "added_date": "2026-12-05",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 421,
+      "lemma": "sich vergewissern",
+      "added_date": "2026-12-05",
+      "status": "introduced_unassessed",
+      "reason": "explicit learner request; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {

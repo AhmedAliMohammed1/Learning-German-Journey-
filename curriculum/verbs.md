@@ -1,4 +1,4 @@
-# Verb curriculum — 401 introduced verbs
+# Verb curriculum — 421 introduced verbs
 
 There is **no fixed final verb target**. This is one open-ended verb inventory. Every future new verb gets the next sequential ID.
 
@@ -484,3 +484,5 @@ All 137 verbs that existed as of 2026-10-09 have a Präsens reference, a Perfekt
 ## First batch158–167 answer —2026-10-18 continuation
 - Original exercise 2026-10-17-S04-E01, issuedOct17 and answeredOct18 in 2026-10-18-S01; independent correct `Meine Schwester hat gestern beim Kundendienst nachgefragt, danach hat sie ihrem Kollegen eine Nachricht geschickt`.
 -165 nachfragen Perfekt/context now practicing with first actual correct attempt, not mastered;64 schicken form/Dat recipient correct. Präsens165 unassessed. Other9 new verbs unassessed. No isolated recall or oral promotion.
+| 420 | sicherstellen | يتأكد من / يضمن | ich stelle sicher; er stellt sicher | hat sichergestellt | Ich möchte sicherstellen, dass alles richtig ist. | introduced | Separable; zu: sicherzustellen; Präteritum stellte sicher. Example Arabic: أنا عايز أتأكد إن كل حاجة صح. Deferred from comprehensive review snapshot. |
+| 421 | sich vergewissern | يتأكد بنفسه من حاجة | ich vergewissere mich; er vergewissert sich | hat sich vergewissert | Ich vergewissere mich, dass die Tür geschlossen ist. | introduced | Reflexive; sich einer Sache vergewissern (Genitiv) or dass clause. Example Arabic: أنا بتأكد بنفسي إن الباب مقفول. Deferred from comprehensive review snapshot. |
