@@ -4,12 +4,12 @@
   "date": "2026-11-28",
   "mode": "isolated_recall",
   "status": "graded",
-  "instructions": "Arabic to German; nouns with article and plural; other entries in registered form. If unknown write مش فاكر. Score separately.",
+  "instructions": "Arabic to German; nouns with article and plural; other entries in registered form. If unknown write I don't remember. Score separately.",
   "prompts": [
     {
       "exercise_id": "2026-11-28-S01-CR04-E01",
       "item_id": "V014",
-      "prompt_ar": "القطار",
+      "prompt_en": "train",
       "reference": {
         "german": "der Zug",
         "plural_or_reference": "die Züge",
@@ -49,7 +49,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR04-E02",
       "item_id": "V010",
-      "prompt_ar": "الصورة (زي صورة معلقة على الحيطة)",
+      "prompt_en": "picture (Like a picture hanging on the precaution)",
       "reference": {
         "german": "das Bild",
         "plural_or_reference": "die Bilder",
@@ -89,7 +89,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR04-E03",
       "item_id": "V322",
-      "prompt_ar": "بس / فقط",
+      "prompt_en": "only",
       "reference": {
         "german": "nur",
         "plural_or_reference": "—",
@@ -122,7 +122,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR04-E04",
       "item_id": "V568",
-      "prompt_ar": "بيليفيلد (اسم مدينة ألمانية في شمال الراين-وستفاليا)",
+      "prompt_en": "Jilfield (The name of a German town in the north of Rhine.-Westphalia)",
       "reference": {
         "german": "Bielefeld",
         "plural_or_reference": "Eigenname; Stadt in Nordrhein-Westfalen; normalerweise ohne Artikel; nach Bielefeld / in Bielefeld",
@@ -133,7 +133,7 @@
       ],
       "kind": "first_pass",
       "status": "skipped",
-      "learner_answer_raw": "مش مهمه !",
+      "learner_answer_raw": "It's not important !",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "results": {
@@ -151,7 +151,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR04-E05",
       "item_id": "V504",
-      "prompt_ar": "الطاقية / غطاء الرأس من القماش أو الصوف",
+      "prompt_en": "Energy / Head cover from the fabric or the wool.",
       "reference": {
         "german": "die Mütze",
         "plural_or_reference": "die Mützen",
@@ -191,7 +191,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR04-E06",
       "item_id": "V278",
-      "prompt_ar": "مضحك / مسلّي / مرح",
+      "prompt_en": "funny",
       "reference": {
         "german": "lustig",
         "plural_or_reference": "—",
@@ -224,7 +224,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR04-E07",
       "item_id": "V602",
-      "prompt_ar": "الاعتذار / عذر أو تبرير",
+      "prompt_en": "Apology / Excuse or justification",
       "reference": {
         "german": "die Entschuldigung",
         "plural_or_reference": "die Entschuldigungen; related verb sich entschuldigen (#156)",
@@ -264,7 +264,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR04-E08",
       "item_id": "V012",
-      "prompt_ar": "مفتاح العربية",
+      "prompt_en": "Arabic key.",
       "reference": {
         "german": "der Autoschlüssel",
         "plural_or_reference": "die Autoschlüssel",
@@ -304,7 +304,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR04-E09",
       "item_id": "V058",
-      "prompt_ar": "مع بعض / معًا",
+      "prompt_en": "Together / together",
       "reference": {
         "german": "zusammen",
         "plural_or_reference": "—",
@@ -339,7 +339,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR04-E10",
       "item_id": "V457",
-      "prompt_ar": "لعبة حركية فيها نشاط بدني",
+      "prompt_en": "A motion game with physical activity.",
       "reference": {
         "german": "das Bewegungsspiel",
         "plural_or_reference": "die Bewegungsspiele",
@@ -352,7 +352,7 @@
       ],
       "kind": "first_pass",
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "results": {

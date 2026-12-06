@@ -9,7 +9,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR18-E01",
       "item_id": "V450",
-      "prompt_ar": "للأسف",
+      "prompt_en": "Sorry.",
       "reference": {
         "german": "leider",
         "plural_or_reference": "— (Adverb; nicht steigerbar)",
@@ -44,7 +44,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR18-E02",
       "item_id": "V522",
-      "prompt_ar": "رغم كده / ومع ذلك",
+      "prompt_en": "Even so / Still.",
       "reference": {
         "german": "trotzdem",
         "plural_or_reference": "Konjunktionaladverb; danach steht das finite Verb an Position 2",
@@ -79,7 +79,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR18-E03",
       "item_id": "V375",
-      "prompt_ar": "شهادة إنهاء الثانوية المؤهلة للدراسة الجامعية في ألمانيا",
+      "prompt_en": "Graduate completion certificate for university education in Germany",
       "reference": {
         "german": "das Abitur",
         "plural_or_reference": "gewöhnlich kein Plural",
@@ -117,7 +117,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR18-E04",
       "item_id": "V139",
-      "prompt_ar": "التوصية / الترشيح أو النصيحة",
+      "prompt_en": "Recommendation / Candidature or advice",
       "reference": {
         "german": "die Empfehlung",
         "plural_or_reference": "die Empfehlungen",
@@ -158,7 +158,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR18-E05",
       "item_id": "V224",
-      "prompt_ar": "المناظر الطبيعية / طبيعة المنطقة",
+      "prompt_en": "The landscape / Nature of the region",
       "reference": {
         "german": "die Landschaft",
         "plural_or_reference": "die Landschaften",
@@ -199,7 +199,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR18-E06",
       "item_id": "V255",
-      "prompt_ar": "الدش / مكان الاستحمام",
+      "prompt_en": "shower",
       "reference": {
         "german": "die Dusche",
         "plural_or_reference": "die Duschen",
@@ -240,7 +240,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR18-E07",
       "item_id": "V528",
-      "prompt_ar": "زي تنكري / زي مسرحي",
+      "prompt_en": "Like a disguise / Like my play.",
       "reference": {
         "german": "das Kostüm",
         "plural_or_reference": "die Kostüme",
@@ -281,7 +281,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR18-E08",
       "item_id": "V511",
-      "prompt_ar": "شغال في مهنة أو مجال معين (صفة تُستخدم مع فعل يكون)",
+      "prompt_en": "Employment in a particular profession or area (A character used with an act that would be)",
       "reference": {
         "german": "tätig",
         "plural_or_reference": "Adjektiv; häufig: als + Beruf tätig sein, bei + Arbeitgeber tätig sein, in + Dativ tätig sein",
@@ -316,7 +316,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR18-E09",
       "item_id": "V125",
-      "prompt_ar": "جدول مواعيد المواصلات",
+      "prompt_en": "Schedule of communications",
       "reference": {
         "german": "der Fahrplan",
         "plural_or_reference": "die Fahrpläne",
@@ -357,7 +357,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR18-E10",
       "item_id": "V038",
-      "prompt_ar": "الوظيفة / الشغل",
+      "prompt_en": "job / Work.",
       "reference": {
         "german": "der Job",
         "plural_or_reference": "die Jobs",

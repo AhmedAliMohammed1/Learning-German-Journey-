@@ -4,15 +4,15 @@
   "date": "2026-11-28",
   "mode": "isolated_recall",
   "status": "graded",
-  "instructions": "Arabic to German; nouns with article and plural where applicable; other entries in registered form. Item 10 asks singular and plural. If unknown write مش فاكر. Score separately.",
+  "instructions": "Arabic to German; nouns with article and plural where applicable; other entries in registered form. Item 10 asks singular and plural. If unknown write I don't remember. Score separately.",
   "prompts": [
     {
       "exercise_id": "2026-11-28-S01-CR05-E01",
       "item_id": "V546",
-      "prompt_ar": "حاجة / شيء / موضوع (وفي الجمع حاجات أو أغراض)",
+      "prompt_en": "Something / something / Subject (And in the collection of things or things,)",
       "reference": {
         "german": "die Sache",
-        "plural_or_reference": "die Sachen (Plural); Sache = أمر / موضوع أيضًا",
+        "plural_or_reference": "die Sachen (Plural); Sache = Order / A subject too.",
         "type": "noun"
       },
       "dimensions": [
@@ -49,7 +49,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR05-E02",
       "item_id": "V280",
-      "prompt_ar": "بنفسه / بنفسي (من غير مساعدة)",
+      "prompt_en": "Same / myself (Without help)",
       "reference": {
         "german": "selbst",
         "plural_or_reference": "—",
@@ -82,7 +82,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR05-E03",
       "item_id": "V450",
-      "prompt_ar": "للأسف",
+      "prompt_en": "Sorry.",
       "reference": {
         "german": "leider",
         "plural_or_reference": "— (Adverb; nicht steigerbar)",
@@ -116,7 +116,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR05-E04",
       "item_id": "V522",
-      "prompt_ar": "رغم كده / ومع ذلك",
+      "prompt_en": "Even so / Still.",
       "reference": {
         "german": "trotzdem",
         "plural_or_reference": "Konjunktionaladverb; danach steht das finite Verb an Position 2",
@@ -150,7 +150,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR05-E05",
       "item_id": "V375",
-      "prompt_ar": "شهادة إنهاء الثانوية المؤهلة للدراسة الجامعية في ألمانيا",
+      "prompt_en": "Graduate completion certificate for university education in Germany",
       "reference": {
         "german": "das Abitur",
         "plural_or_reference": "gewöhnlich kein Plural",
@@ -187,7 +187,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR05-E06",
       "item_id": "V192",
-      "prompt_ar": "إلى الشغل",
+      "prompt_en": "to work",
       "reference": {
         "german": "zur Arbeit",
         "plural_or_reference": "—",
@@ -220,7 +220,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR05-E07",
       "item_id": "V139",
-      "prompt_ar": "التوصية / الترشيح أو النصيحة",
+      "prompt_en": "Recommendation / Candidature or advice",
       "reference": {
         "german": "die Empfehlung",
         "plural_or_reference": "die Empfehlungen",
@@ -260,7 +260,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR05-E08",
       "item_id": "V224",
-      "prompt_ar": "المناظر الطبيعية / طبيعة المنطقة",
+      "prompt_en": "The landscape / Nature of the region",
       "reference": {
         "german": "die Landschaft",
         "plural_or_reference": "die Landschaften",
@@ -273,7 +273,7 @@
       ],
       "kind": "first_pass",
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "results": {
@@ -300,7 +300,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR05-E09",
       "item_id": "V255",
-      "prompt_ar": "الدش / مكان الاستحمام",
+      "prompt_en": "shower",
       "reference": {
         "german": "die Dusche",
         "plural_or_reference": "die Duschen",
@@ -340,7 +340,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR05-E10",
       "item_id": "V056",
-      "prompt_ar": "الناس (اكتب المفرد والجمع)",
+      "prompt_en": "people (Write alone and collect)",
       "reference": {
         "german": "die Menschen",
         "plural_or_reference": "already plural; singular: der Mensch",

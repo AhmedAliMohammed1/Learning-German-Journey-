@@ -12,7 +12,7 @@ User requested all work saved and no more lessons today. The FINAL chosen set of
 
 # LATEST handoff — Nov02 S02 new verbs #231–240 introduced (4→2)
 
-Learner switched from Konjunktiv II E08 (paused) to ten important everyday NEW verbs, after auditing existing 230 rows: #231 ausleihen, #232 überprüfen, #233 zurückrufen, #234 abheben, #235 einzahlen, #236 verschlafen, #237 ausprobieren, #238 mitteilen, #239 wegbringen, #240 sich erkundigen nach. Presented Arabic meanings, Präsens, Perfekt, and real-life examples. Introduced only, **no learner attempts**. Now 240 introduced verbs/200 vocabulary. First new-verb exercise pending: «امبارح كنت عايز أسحب فلوس من البنك، بس اكتشفت إن رصيدي مش كفاية.» Previous E08, B15 and all older pending preserved. Day remains OPEN. Structured progress.json still needs reconciliation.
+Learner switched from Konjunktiv II E08 (paused) to ten important everyday NEW verbs, after auditing existing 230 rows: #231 ausleihen, #232 überprüfen, #233 zurückrufen, #234 abheben, #235 einzahlen, #236 verschlafen, #237 ausprobieren, #238 mitteilen, #239 wegbringen, #240 sich erkundigen nach. Presented Arabic meanings, Präsens, Perfekt, and real-life examples. Introduced only, **no learner attempts**. Now 240 introduced verbs/200 vocabulary. First new-verb exercise pending: «Yesterday I wanted to draw money from the bank, but I figured my balance wasn't enough.» Previous E08, B15 and all older pending preserved. Day remains OPEN. Structured progress.json still needs reconciliation.
 
 ---
 
@@ -42,13 +42,13 @@ Konjunktiv II E03: learner independently wrote `Ich würde nach München fahren,
 
 # Nov02 S02 E02 graded — hypothetical condition needs hätte
 
-Raw answer: `Ich würde gern ein neues Auto kaufen, wenn ich das genug Geld habe`. Natural correction: `Ich würde gern ein neues Auto kaufen, wenn ich genug Geld hätte.` Correct independent würde + kaufen, adjective `ein neues Auto`, and weil/wenn verb-final structure. Repairs: no `das` with `genug Geld`; use Konjunktiv II `hätte` for hypothetical possession. E03 unattempted: «أنا كنت هسافر ميونخ لو كان عندي وقت أكتر.» Keep B15 recall paused at 140/162. Full evidence in days/2026-11-02.md. Structured progress.json not yet reconciled.
+Raw answer: `Ich würde gern ein neues Auto kaufen, wenn ich das genug Geld habe`. Natural correction: `Ich würde gern ein neues Auto kaufen, wenn ich genug Geld hätte.` Correct independent würde + kaufen, adjective `ein neues Auto`, and weil/wenn verb-final structure. Repairs: no `das` with `genug Geld`; use Konjunktiv II `hätte` for hypothetical possession. E03 unattempted: «I was traveling Munich if I had more time.» Keep B15 recall paused at 140/162. Full evidence in days/2026-11-02.md. Structured progress.json not yet reconciled.
 
 ---
 
 # LATEST handoff — Nov02 S02: new grammar Konjunktiv II introduced; E01 pending
 
-After selecting main menu 4→1, learner received first new lesson on **Konjunktiv II: würde + Infinitiv**, audited absent from the grammar topic map. Examples and complete würde conjugation explained in Egyptian Arabic; topic only **introduced**, not practiced/mastered. New session 2026-11-02-S02; pending first sentence 2026-11-02-S02-E01: «أنا كنت أحب أشتغل في ألمانيا، لأن عندي فرص كويسة هناك.» Wait for independently typed full sentence before correcting or giving answer model. Old isolated recall B15 paused at 140/162 with 22 unseen; no day closure. 230 verbs/200 vocab/63 documented sessions. Large progress.json still stale and should be reconciled from dated logs.
+After selecting main menu 4→1, learner received first new lesson on **Konjunktiv II: würde + Infinitiv**, audited absent from the grammar topic map. Examples and complete würde conjugation explained in Egyptian Arabic; topic only **introduced**, not practiced/mastered. New session 2026-11-02-S02; pending first sentence 2026-11-02-S02-E01: «I used to like working in Germany, because I have a good chance there.» Wait for independently typed full sentence before correcting or giving answer model. Old isolated recall B15 paused at 140/162 with 22 unseen; no day closure. 230 verbs/200 vocab/63 documented sessions. Large progress.json still stale and should be reconciled from dated logs.
 
 ---
 
@@ -116,13 +116,13 @@ Learner chose targeted review (main menu 2→5), resumed isolated recall activit
 
 # LATEST handoff — Oct28 S02 A02 ACTIVE: broader everyday verbs221–230
 
-Learner corrected household-heavy selection, asking important broadly useful daily verbs never taught before. Full220/199 inventories and prior logs audited. New221–230: lassen, passieren, reichen, halten, erwarten, sich verabreden, reden, sich wünschen, genießen, sich interessieren für. Present/Perfekt/examples/usage taught; zero learner attempts. V200 die Meinung/die Meinungen. Counts230 introduced verbs/200 registered vocabulary/60 sessions. Same S02; A01 household lesson paused,E01 preserved; IDs211–220 retained. New A02 active, first pending 2026-10-28-S02-E02 Perfekt: «امبارح أختي اتفقت مع أخويا على مقابلة، وبعد كده اتكلمت معاه عن رأيه.». No full exercise model yet. Old recall40/162 paused and all historical pending retained. Preference saved in LEARNING_PROFILE.md/progress.json. Read newest day event.
+Learner corrected household-heavy selection, asking important broadly useful daily verbs never taught before. Full220/199 inventories and prior logs audited. New221–230: lassen, passieren, reichen, halten, erwarten, sich verabreden, reden, sich wünschen, genießen, sich interessieren für. Present/Perfekt/examples/usage taught; zero learner attempts. V200 die Meinung/die Meinungen. Counts230 introduced verbs/200 registered vocabulary/60 sessions. Same S02; A01 household lesson paused,E01 preserved; IDs211–220 retained. New A02 active, first pending 2026-10-28-S02-E02 Perfekt: «Yesterday my sister agreed with my brother to meet, and then I spoke to him about his opinion.». No full exercise model yet. Old recall40/162 paused and all historical pending retained. Preference saved in LEARNING_PROFILE.md/progress.json. Read newest day event.
 
 ---
 
 # LATEST handoff — Oct28 S02 ACTIVE: household verbs211–220
 
-Explicit menu4→2. Full210/198 inventories and prior teaching logs audited before introducing aufschließen, abschließen, einräumen, ausräumen, wegwerfen, aufheben, bügeln, wischen, abwaschen, abtrocknen, with Präsens/Perfekt/examples/usage. New V199 die Spülmaschine/die Spülmaschinen. Now220 introduced verbs/199 registered vocabulary/60 documented sessions, not mastery. Day OPEN, session 2026-10-28-S02, activity 2026-10-28-S02-A01. Next unanswered 2026-10-28-S02-E01 Perfekt: «أختي فضّت غسالة الأطباق امبارح، وبعد كده نشّفت الكوبايات.». No full exercise model shown; await independent answer. Previous S01 recall40/162 PAUSED,122 unseen, B05 and retries retained; every historical prompt preserved. Approx70%new/30%embedded review; no audio assessed. Read progress.json and latest day session.
+Explicit menu4→2. Full210/198 inventories and prior teaching logs audited before introducing aufschließen, abschließen, einräumen, ausräumen, wegwerfen, aufheben, bügeln, wischen, abwaschen, abtrocknen, with Präsens/Perfekt/examples/usage. New V199 die Spülmaschine/die Spülmaschinen. Now220 introduced verbs/199 registered vocabulary/60 documented sessions, not mastery. Day OPEN, session 2026-10-28-S02, activity 2026-10-28-S02-A01. Next unanswered 2026-10-28-S02-E01 Perfekt: «My sister broke the dishwasher last night, and then that's how she spread the coke.». No full exercise model shown; await independent answer. Previous S01 recall40/162 PAUSED,122 unseen, B05 and retries retained; every historical prompt preserved. Approx70%new/30%embedded review; no audio assessed. Read progress.json and latest day session.
 
 ---
 
@@ -164,7 +164,7 @@ Learner requested all uncertain verbs including new FIRST. Isolated Arabic→Ger
 
 # LATEST handoff — 2026-10-28 S01 ACTIVE: history-wide targeted sentence review
 
-Explicit menu 2 → 4. Read progress.json, CURRENT_STATE.md and days/2026-10-28.md. Full inventories audited: 210 verbs / now 198 vocabulary, 59 documented sessions. New V198 die Ermäßigung / die Ermäßigungen introduced with teacher example; no learner attempt. Day OPEN, session 2026-10-28-S01/activity 2026-10-28-S01-A01. First pending 2026-10-28-S01-E01 (Perfekt): «أختي سلّفتني الكتاب امبارح، وبعد كده أنا رجّعته لها.». No German model shown; wait for full independent answer. Rotate unresolved tense/context/grammar across entire history, not only recent verbs; lexical strong labels remain separate. Oct27 S02 paused, day remains OPEN; all pending prompts retained. No audio assessed.
+Explicit menu 2 → 4. Read progress.json, CURRENT_STATE.md and days/2026-10-28.md. Full inventories audited: 210 verbs / now 198 vocabulary, 59 documented sessions. New V198 die Ermäßigung / die Ermäßigungen introduced with teacher example; no learner attempt. Day OPEN, session 2026-10-28-S01/activity 2026-10-28-S01-A01. First pending 2026-10-28-S01-E01 (Perfekt): «My sister gave me the book yesterday, and then that's how I brought it back.». No German model shown; wait for full independent answer. Rotate unresolved tense/context/grammar across entire history, not only recent verbs; lexical strong labels remain separate. Oct27 S02 paused, day remains OPEN; all pending prompts retained. No audio assessed.
 
 ---
 
@@ -172,7 +172,7 @@ Explicit menu 2 → 4. Read progress.json, CURRENT_STATE.md and days/2026-10-28.
 
 ## LATEST handoff — 2026-10-27 S02 ACTIVE: 10 NEW practical everyday verbs
 
-Explicit user selection menu 4 → 2, preference for useful everyday verbs **not previously taught**. Audited full 200-verb / 196-vocabulary curricula before registering new **#201–210**: dauern, passen, gehören, bedeuten, sich freuen, klappen, schaffen, aufpassen, anprobieren, sich fühlen. All have teaching references with Egyptian Arabic meaning, Präsens, Perfekt and usage examples, no learner attempts or mastery. New vocabulary **V197 die Größe / die Größen**. Total **210 verbs / 197 vocabulary**. Day OPEN, current `2026-10-27-S02` and activity `2026-10-27-S02-A01`. Exact next unanswered `2026-10-27-S02-E01` (Perfekt): «أختي جرّبت الجاكيت امبارح، لكن للأسف الجاكيت ما كانش مناسب ليها.». **Do NOT reveal complete German translation/model until learner attempts.** Old 149-item recall and #94 independently answered, retest9 optional, all historical pending exercises retained. Read `CURRENT_STATE.md`, `days/2026-10-27.md`, canonical inventories and structured `progress.json` (large; fetch by blob SHA if needed).
+Explicit user selection menu 4 → 2, preference for useful everyday verbs **not previously taught**. Audited full 200-verb / 196-vocabulary curricula before registering new **#201–210**: dauern, passen, gehören, bedeuten, sich freuen, klappen, schaffen, aufpassen, anprobieren, sich fühlen. All have teaching references with Egyptian Arabic meaning, Präsens, Perfekt and usage examples, no learner attempts or mastery. New vocabulary **V197 die Größe / die Größen**. Total **210 verbs / 197 vocabulary**. Day OPEN, current `2026-10-27-S02` and activity `2026-10-27-S02-A01`. Exact next unanswered `2026-10-27-S02-E01` (Perfekt): «My sister tried the jacket yesterday, but unfortunately the jacket wasn't good for her.». **Do NOT reveal complete German translation/model until learner attempts.** Old 149-item recall and #94 independently answered, retest9 optional, all historical pending exercises retained. Read `CURRENT_STATE.md`, `days/2026-10-27.md`, canonical inventories and structured `progress.json` (large; fetch by blob SHA if needed).
 
 
 ## Historical handoff — 2026-10-27 S01 PAUSED, main menu requested
@@ -190,7 +190,7 @@ Read live JSON and explain in Egyptian Arabic; when structured JSON lags, honor 
 
 ## LIVE checkpoint — 2026-10-23-S04 new grammar seitdem
 
-User explicitly chose main menu 4 → 1 for genuinely new grammar. Verified `seitdem` absent from all main grammar topics; taught full temporal conjunction/adverb rules, fronted and postposed clause order, Präsens ongoing, Perfekt, modal, separable/reflexive, seit + Dativ versus vor + Dativ, contrast während. **Introduced not mastered**. New V188 **die Gewohnheit** verified unique in the 187-entry inventory. Status day OPEN, active session `2026-10-23-S04` / activity `2026-10-23-S04-A01`; 187 verbs / 188 vocabulary / 55 documented sessions. Exact next unanswered `2026-10-23-S04-E01` (Präsens): «أخويا بيصحى بدري كل يوم، من ساعة ما بقى بيشتغل في ميونخ.» No German exercise model or learner answer yet. Do not show answer until learner attempts. Prior S03 bulk review graded; 5 unresolved retry IDs [181,37,182,187,31] deferred. Earlier S02-E08, während E02, all Perfekt/history queues preserved. Read progress.json, CURRENT_STATE.md and today's day log.
+User explicitly chose main menu 4 → 1 for genuinely new grammar. Verified `seitdem` absent from all main grammar topics; taught full temporal conjunction/adverb rules, fronted and postposed clause order, Präsens ongoing, Perfekt, modal, separable/reflexive, seit + Dativ versus vor + Dativ, contrast während. **Introduced not mastered**. New V188 **die Gewohnheit** verified unique in the 187-entry inventory. Status day OPEN, active session `2026-10-23-S04` / activity `2026-10-23-S04-A01`; 187 verbs / 188 vocabulary / 55 documented sessions. Exact next unanswered `2026-10-23-S04-E01` (Präsens): «My brother wakes up with Drey every day, from an hour he's been working in Munich.» No German exercise model or learner answer yet. Do not show answer until learner attempts. Prior S03 bulk review graded; 5 unresolved retry IDs [181,37,182,187,31] deferred. Earlier S02-E08, während E02, all Perfekt/history queues preserved. Read progress.json, CURRENT_STATE.md and today's day log.
 
 ## Historical checkpoint — 2026-10-23-S03 bulk verb answers graded
 
@@ -198,47 +198,47 @@ User submitted all 17 verbs at once and asked for bulk testing, not one-by-one. 
 
 ## Historical pause checkpoint —2026-10-23-S02
 
-User «كفايه كدا دلوقتي سيف كل حاجه و بكره نكمل». DayOPEN,no active session; paused2026-10-23-S02/activity2026-10-23-S02-A01 after7real answers, E08unanswered.187verbs/187vocabulary/53sessions,2today. Next on return2026-10-23-S02-E08 Perfekt «أخويا صحي بدري امبارح، وبعد كده صحّى أخته.», no model/answer yet. E07 only gebeeilt→beeilt; correct ausruhen/reflexives retained. All10new verbs attempted, no mastery/full tense claim. E07first short diagnostic; at most3–5then progression. All old أثناء/während/recall/Perfekt/dated queues preserved. Pause not day closure, intended returnOct24,no automation scheduled. ReadJSON/day.
+User «Enough already. The sword of every need, and tomorrow we'll continue». DayOPEN,no active session; paused2026-10-23-S02/activity2026-10-23-S02-A01 after7real answers, E08unanswered.187verbs/187vocabulary/53sessions,2today. Next on return2026-10-23-S02-E08 Perfekt «My brother was healthy yesterday, and then his sister woke up.», no model/answer yet. E07 only gebeeilt→beeilt; correct ausruhen/reflexives retained. All10new verbs attempted, no mastery/full tense claim. E07first short diagnostic; at most3–5then progression. All old During./während/recall/Perfekt/dated queues preserved. Pause not day closure, intended returnOct24,no automation scheduled. ReadJSON/day.
 
 ## LIVE answer checkpoint —2026-10-23-S02-E07 graded
 
-Active2026-10-23-S02,7attempts. Raw `Meine Schwester hat sich gestern gebeeilt, danach hat sie sich zu Hause ausgeruht` → `Meine Schwester hat sich gestern beeilt, danach hat sie sich zu Hause ausgeruht.`. Only gebeeilt→beeilt, inseparable be- no ge-. Both reflexive pronouns/auxiliaries correct; full ausruhen clause independent correct.181/182Perfekt practicing. Next2026-10-23-S02-E08 Perfekt «أخويا صحي بدري امبارح، وبعد كده صحّى أخته.», no model. Diagnostic2 following first full new-verb pass; at most3–5then progression.187/187/53unchanged; all prior queues retained.
+Active2026-10-23-S02,7attempts. Raw `Meine Schwester hat sich gestern gebeeilt, danach hat sie sich zu Hause ausgeruht` → `Meine Schwester hat sich gestern beeilt, danach hat sie sich zu Hause ausgeruht.`. Only gebeeilt→beeilt, inseparable be- no ge-. Both reflexive pronouns/auxiliaries correct; full ausruhen clause independent correct.181/182Perfekt practicing. Next2026-10-23-S02-E08 Perfekt «My brother was healthy yesterday, and then his sister woke up.», no model. Diagnostic2 following first full new-verb pass; at most3–5then progression.187/187/53unchanged; all prior queues retained.
 
 ## LIVE answer checkpoint —2026-10-23-S02-E06 graded
 
-Active2026-10-23-S02,6attempts; all10new verbs attempted, not mastery/full tense coverage. Raw `Mein Bruder hat gestern eingeschlaft, danach hat meine Schwester den Wecker ausgeschaltet (or zugemacht)`; correction `Mein Bruder ist gestern eingeschlafen, danach hat meine Schwester den Wecker ausgeschaltet.`. Repair sein/PartizipII; whole primary alarm clause correct. Alternative zugemacht inappropriate for switching off alarm, correct primary retained. V187denWecker correct, practicing. Next2026-10-23-S02-E07 Perfekt «أختي استعجلت امبارح، وبعد كده ارتاحت في البيت.», no model. Short cross-tense diagnostic up to3–5sentences then progression.187/187/53unchanged; all old queues retained.
+Active2026-10-23-S02,6attempts; all10new verbs attempted, not mastery/full tense coverage. Raw `Mein Bruder hat gestern eingeschlaft, danach hat meine Schwester den Wecker ausgeschaltet (or zugemacht)`; correction `Mein Bruder ist gestern eingeschlafen, danach hat meine Schwester den Wecker ausgeschaltet.`. Repair sein/PartizipII; whole primary alarm clause correct. Alternative zugemacht inappropriate for switching off alarm, correct primary retained. V187denWecker correct, practicing. Next2026-10-23-S02-E07 Perfekt «My sister rushed out yesterday, and then she just walked away at home.», no model. Short cross-tense diagnostic up to3–5sentences then progression.187/187/53unchanged; all old queues retained.
 
 ## LIVE answer checkpoint —2026-10-23-S02-E05 graded
 
-Active2026-10-23-S02,5attempts. E05 `Meine Schwester trockt das Hemd, danach hängt sie es auf` → `Meine Schwester trocknet das Hemd, danach hängt sie es auf.`. Only trockt→trocknet form repair; independent hängt...auf/es/danach/sie correct. First clause near-model support, no full independent success.186/187Präsens practicing. Next2026-10-23-S02-E06 Perfekt «أخويا غلبه النوم امبارح، وبعد كده أختي طفت المنبّه.», last unattempted179einschlafen+old100ausschalten/V187Wecker. No model.187/187/53unchanged; prior queues retained.
+Active2026-10-23-S02,5attempts. E05 `Meine Schwester trockt das Hemd, danach hängt sie es auf` → `Meine Schwester trocknet das Hemd, danach hängt sie es auf.`. Only trockt→trocknet form repair; independent hängt...auf/es/danach/sie correct. First clause near-model support, no full independent success.186/187Präsens practicing. Next2026-10-23-S02-E06 Perfekt «My brother fell asleep yesterday, and then my sister flew the alarm.», last unattempted179einschlafen+old100ausschalten/V187Wecker. No model.187/187/53unchanged; prior queues retained.
 
 ## LIVE answer checkpoint —2026-10-23-S02-E04 graded
 
-Active2026-10-23-S02,4attempts. E04 `Mein Bruder hat gestern das Fenster aufgemacht, danach hat er der Tür zugemacht` → `Mein Bruder hat gestern das Fenster aufgemacht, danach hat er die Tür zugemacht.`. Both new Perfekt forms correct, only der Tür→die Tür feminine Akk object.184/185Perfekt practicing, no mastery. Next2026-10-23-S02-E05 Präsens «أختي بتنشف القميص، وبعد كده بتعلّقه.», no model yet.187/187/53unchanged. All prior mistakes/prompts/queues retained.
+Active2026-10-23-S02,4attempts. E04 `Mein Bruder hat gestern das Fenster aufgemacht, danach hat er der Tür zugemacht` → `Mein Bruder hat gestern das Fenster aufgemacht, danach hat er die Tür zugemacht.`. Both new Perfekt forms correct, only der Tür→die Tür feminine Akk object.184/185Perfekt practicing, no mastery. Next2026-10-23-S02-E05 Präsens «My sister's spinning the shirt, and then it's like this.», no model yet.187/187/53unchanged. All prior mistakes/prompts/queues retained.
 
 ## LIVE answer checkpoint —2026-10-23-S02-E03 graded
 
-Active2026-10-23-S02,3attempts. E03 `Meine Schwester hat gestern aufgewacht, danach hat sie mit meinem Bruder gefrühstückt` → `Meine Schwester ist gestern früh aufgewacht, danach hat sie mit meinem Bruder gefrühstückt.`. Correct participles/full breakfast clause/mitDativ/danachV2/sie; repair sein auxiliary and missing früh.178/183Perfekt practicing; retestsOct24. Next2026-10-23-S02-E04 Perfekt «أخويا فتح الشباك امبارح، وبعد كده قفل الباب.», use new batch open/close forms, accept prior synonyms fairly. No model.187/187/53 unchanged, all older queues preserved.
+Active2026-10-23-S02,3attempts. E03 `Meine Schwester hat gestern aufgewacht, danach hat sie mit meinem Bruder gefrühstückt` → `Meine Schwester ist gestern früh aufgewacht, danach hat sie mit meinem Bruder gefrühstückt.`. Correct participles/full breakfast clause/mitDativ/danachV2/sie; repair sein auxiliary and missing früh.178/183Perfekt practicing; retestsOct24. Next2026-10-23-S02-E04 Perfekt «My brother opened the window yesterday, and then he locked the door.», use new batch open/close forms, accept prior synonyms fairly. No model.187/187/53 unchanged, all older queues preserved.
 
 ## LIVE answer checkpoint —2026-10-23-S02-E02 graded
 
-Active2026-10-23-S02,2attempts. E02 `Mein Bruder beeilt sich weil der Bus kommt, und meine Schwester ruht sich zu Hause aus` correct grammar/reflexive/conjugation/word order; add comma before weil. Prior two teaching examples are near models, so supported success, not independent fresh transfer.181/182Präsens practicing; delayed transferOct24. Next2026-10-23-S02-E03 Perfekt «أختي صحيت بدري امبارح، وبعد كده فطرت مع أخويا.», no model. E01 case/aufstehen repairs and all old queues retained.187verbs/187vocabulary/53sessions unchanged.
+Active2026-10-23-S02,2attempts. E02 `Mein Bruder beeilt sich weil der Bus kommt, und meine Schwester ruht sich zu Hause aus` correct grammar/reflexive/conjugation/word order; add comma before weil. Prior two teaching examples are near models, so supported success, not independent fresh transfer.181/182Präsens practicing; delayed transferOct24. Next2026-10-23-S02-E03 Perfekt «My sister went to Madrid yesterday, and then I broke up with my brother.», no model. E01 case/aufstehen repairs and all old queues retained.187verbs/187vocabulary/53sessions unchanged.
 
 ## LIVE answer checkpoint —2026-10-23-S02-E01 graded
 
-Active2026-10-23-S02; E01 raw `Meine Schwester hat gestern meinem Bruder aufgeweckt, danach hat er aufgestehet` corrected `Meine Schwester hat gestern meinen Bruder aufgeweckt, danach ist er aufgestanden.`. Correct new180Perfekt form, intended er and danach position; repair Akk meinen, ist aufgestanden. One attempt,0 fully correct sentences;180practicing, old48Perfekt errors separate from mastered infinitive. Next2026-10-23-S02-E02 Präsens «أخويا بيستعجل علشان الأتوبيس جاي، وأختي بتاخد راحة في البيت.», no model yet.187verbs/187vocabulary/53sessions unchanged. Case/aufstehen retestsOct24; all old queues retained.
+Active2026-10-23-S02; E01 raw `Meine Schwester hat gestern meinem Bruder aufgeweckt, danach hat er aufgestehet` corrected `Meine Schwester hat gestern meinen Bruder aufgeweckt, danach ist er aufgestanden.`. Correct new180Perfekt form, intended er and danach position; repair Akk meinen, ist aufgestanden. One attempt,0 fully correct sentences;180practicing, old48Perfekt errors separate from mastered infinitive. Next2026-10-23-S02-E02 Präsens «My brother's rushing you to the bus, Jay, and my sister's taking a break home.», no model yet.187verbs/187vocabulary/53sessions unchanged. Case/aufstehen retestsOct24; all old queues retained.
 
 ## LIVE handoff —2026-10-23 new verbs178–187
 
-Explicit main menu4→2. DayOPEN active2026-10-23-S02, activity2026-10-23-S02-A01;187verbs/187vocabulary/53sessions,2today. New178aufwachen,179einschlafen,180aufwecken,181sich ausruhen,182sich beeilen,183frühstücken,184aufmachen,185zumachen,186aufhängen,187trocknen andV187der Wecker introduced with present/Perfekt/examples/usage. Zero attempts. Exact next2026-10-23-S02-E01, Perfekt «أختي صحّت أخويا من النوم امبارح، وبعد كده هو قام من السرير.»; no German exercise-specific model. Preserve deferred أثناء/während2026-10-22-S02-E02 in pausedOct23-S01, all earlier recall/sentence/Perfekt/retest queues. No day closure/mastery/audio inference. Full inventory/history uniqueness verified. Next practice70%new/30%embedded old. ReadJSON/day.
+Explicit main menu4→2. DayOPEN active2026-10-23-S02, activity2026-10-23-S02-A01;187verbs/187vocabulary/53sessions,2today. New178aufwachen,179einschlafen,180aufwecken,181sich ausruhen,182sich beeilen,183frühstücken,184aufmachen,185zumachen,186aufhängen,187trocknen andV187der Wecker introduced with present/Perfekt/examples/usage. Zero attempts. Exact next2026-10-23-S02-E01, Perfekt «My sister woke my brother out of bed yesterday, and then he came out of bed.»; no German exercise-specific model. Preserve deferred During./während2026-10-22-S02-E02 in pausedOct23-S01, all earlier recall/sentence/Perfekt/retest queues. No day closure/mastery/audio inference. Full inventory/history uniqueness verified. Next practice70%new/30%embedded old. ReadJSON/day.
 
 ## Historical handoff — 2026-10-23 continuation of während (after midnight)
 
-Oct23 day OPEN, new session **2026-10-23-S01** is active; Oct22-S02 paused at date rollover, Oct22 day not closed. Last real answer Oct22 E01 fully correct: `Während meine Schwester das Essen vorbereitet, prüfe ich die Nachricht`. Topic während practicing, not mastered. **Exact next exercise** (keep original ID **2026-10-22-S02-E02**, issued on Oct22 and still unanswered): «أنا بوضّب الشنطة، بينما أخويا بيحضّر الأكل.» User writes full German Präsens sentence, no German model before first answer. Tests postposed während and separable einpacken. No Oct23 answer yet. 177 verbs, 186 vocabulary, 52 sessions including new Oct23 S01; Oct22 29 verb recall and all older queues preserved. Updated progress.json and days/2026-10-23.md, verified. Continue already-selected grammar activity if user asks to continue, or offer nine-choice menu on generic startup.
+Oct23 day OPEN, new session **2026-10-23-S01** is active; Oct22-S02 paused at date rollover, Oct22 day not closed. Last real answer Oct22 E01 fully correct: `Während meine Schwester das Essen vorbereitet, prüfe ich die Nachricht`. Topic während practicing, not mastered. **Exact next exercise** (keep original ID **2026-10-22-S02-E02**, issued on Oct22 and still unanswered): «I'm packing the bag. My brother grows to eat.» User writes full German Präsens sentence, no German model before first answer. Tests postposed während and separable einpacken. No Oct23 answer yet. 177 verbs, 186 vocabulary, 52 sessions including new Oct23 S01; Oct22 29 verb recall and all older queues preserved. Updated progress.json and days/2026-10-23.md, verified. Continue already-selected grammar activity if user asks to continue, or offer nine-choice menu on generic startup.
 
 ## LIVE handoff — 2026-10-22-S02 new grammar während introduced
 
-User chose 4 → 1 (Start new study day → New grammar). Existing Oct22 day now active S02 (second session same date). New topic **während** absent from prior grammar list, explained comprehensively: simultaneous time and contrasting “whereas”; subordinate finite verb last, fronted V2, postposed clause; Perfekt/modals/separable/reflexive, negative scope, and preposition + Genitiv. Teaching logged in curriculum/grammar.md and days/2026-10-22.md. **2026-10-22-S02-E01 answered independently, fully correctly:** «Während meine Schwester das Essen vorbereitet, prüfe ich die Nachricht» (period optional). während now practicing, first independent correct attempt only. Next unanswered **2026-10-22-S02-E02** full translation Präsens: «أنا بوضّب الشنطة، بينما أخويا بيحضّر الأكل.» Test postposed während + separable einpacken. Do not reveal model before answer. Counts: 177 verbs,186 vocab,51 documented sessions. Prior 29-verb review S01 paused, all raw answers preserved. progress.json successfully synced and verified on Oct22 with 29 learner answers and active grammar session. Preserve all older queues unchanged.
+User chose 4 → 1 (Start new study day → New grammar). Existing Oct22 day now active S02 (second session same date). New topic **während** absent from prior grammar list, explained comprehensively: simultaneous time and contrasting “whereas”; subordinate finite verb last, fronted V2, postposed clause; Perfekt/modals/separable/reflexive, negative scope, and preposition + Genitiv. Teaching logged in curriculum/grammar.md and days/2026-10-22.md. **2026-10-22-S02-E01 answered independently, fully correctly:** «Während meine Schwester das Essen vorbereitet, prüfe ich die Nachricht» (period optional). während now practicing, first independent correct attempt only. Next unanswered **2026-10-22-S02-E02** full translation Präsens: «I'm packing the bag. My brother grows to eat.» Test postposed während + separable einpacken. Do not reveal model before answer. Counts: 177 verbs,186 vocab,51 documented sessions. Prior 29-verb review S01 paused, all raw answers preserved. progress.json successfully synced and verified on Oct22 with 29 learner answers and active grammar session. Preserve all older queues unchanged.
 
 ## LIVE handoff — 2026-10-22 29-verb targeted recall graded, returned to main menu
 
@@ -252,19 +252,19 @@ DayOPEN active2026-10-21-S01, activity2026-10-20-S03-A01. All132 B01 answers gra
 
 Latest override: all132 infinitive prompts issued as S03-B01 on explicit request. Await numbered answers; no answers/model yet. E01 reused, separate Perfekt coverage retained. Use persisted batch mapping.
 
-Day OPEN, active2026-10-20-S03/activity2026-10-20-S03-A01. Targeted isolated verb recall across entire history: 132 eligible IDs, 264 form targets (infinitive then full Perfekt), zero answers. Prioritize unresolved/new; prior correct recall labels retained.177verbs/186vocabulary/48sessions,3today. Exact pending2026-10-20-S03-E01: «يخبز / يسوّي في الفرن» infinitive only; no model. S02-E06 and all older pending/recall queues preserved paused. No mastery/audio changes.
+Day OPEN, active2026-10-20-S03/activity2026-10-20-S03-A01. Targeted isolated verb recall across entire history: 132 eligible IDs, 264 form targets (infinitive then full Perfekt), zero answers. Prioritize unresolved/new; prior correct recall labels retained.177verbs/186vocabulary/48sessions,3today. Exact pending2026-10-20-S03-E01: «Cheating / Set up in the oven» infinitive only; no model. S02-E06 and all older pending/recall queues preserved paused. No mastery/audio changes.
 
 ## Historical handoff —2026-10-20 S02 paused / main menu
 
-DayOPEN no active session; paused2026-10-20-S02/activity2026-10-20-S02-A01 afterE05 on explicit save-to-GitHub/main-menu request. Show nine choices, no automatic exercise.177verbs/186vocabulary/47sessions,2today. New168–177 introduced, E01/E04 fully correct; E03 propiert→probiert spelling only; E02 verb/tense/object repairs; E05 mit Kaffee valid, supported mixing clause, schmeckt/meinem Bruder repair.172backen/176riechen unattempted. Exact pending2026-10-20-S02-E06 Perfekt «أختي خبزت امبارح، والأكل كانت ريحته حلوة.», no answer/model. All old ohne prompts/12recall retries/122Perfekt forms/dated queues retained. No day closure/mastery/audio changes. Read JSON/day.
+DayOPEN no active session; paused2026-10-20-S02/activity2026-10-20-S02-A01 afterE05 on explicit save-to-GitHub/main-menu request. Show nine choices, no automatic exercise.177verbs/186vocabulary/47sessions,2today. New168–177 introduced, E01/E04 fully correct; E03 propiert→probiert spelling only; E02 verb/tense/object repairs; E05 mit Kaffee valid, supported mixing clause, schmeckt/meinem Bruder repair.172backen/176riechen unattempted. Exact pending2026-10-20-S02-E06 Perfekt «My sister baked yesterday, and the food was his sweet comfort.», no answer/model. All old ohne prompts/12recall retries/122Perfekt forms/dated queues retained. No day closure/mastery/audio changes. Read JSON/day.
 
 ## Historical handoff —2026-10-20 new verbs168–177
 
-DayOPEN active2026-10-20-S02/activity2026-10-20-S02-A01. Explicit menu4→2. New verbs168schneiden,169schälen,170mischen,171rühren,172backen,173braten,174probieren,175schmecken,176riechen,177servieren; present/Perfekt/examples/usage taught, zero attempts. NewV186die Zwiebel/die Zwiebeln. Counts177/186/47,2sessions today. Full previous inventories/history checked. Exact pending2026-10-20-S02-E01 Perfekt «أختي قشّرت البصلة امبارح، وبعد كده قطّعتها.». No answer/full sentence model. PriorS01/ohneE02 and all old queues/recall coverage retained paused; no forced review before new material. Read JSON/day.
+DayOPEN active2026-10-20-S02/activity2026-10-20-S02-A01. Explicit menu4→2. New verbs168schneiden,169schälen,170mischen,171rühren,172backen,173braten,174probieren,175schmecken,176riechen,177servieren; present/Perfekt/examples/usage taught, zero attempts. NewV186die Zwiebel/die Zwiebeln. Counts177/186/47,2sessions today. Full previous inventories/history checked. Exact pending2026-10-20-S02-E01 Perfekt «My sister cracked the onion yesterday, and then I cut it.». No answer/full sentence model. PriorS01/ohneE02 and all old queues/recall coverage retained paused; no forced review before new material. Read JSON/day.
 
 ## Historical handoff —2026-10-20 paused / main menu
 
-Day OPEN, no active session; paused2026-10-20-S01/activity2026-10-19-S02-A01 on explicit save-everything/main-menu request. Show nine choices, no automatic exercise. Exact pending2026-10-20-S01-E02: «أنا ببعت الرسالة من غير ما أضيف المرفق.» (Präsens, ohne...zu), no answer/model.167 verbs/185 vocabulary/46 sessions,1today. New ohne grammar3 attempts:1 independent structure success,1 supported success,0 fully correct translations; ohne dass untested. Latest auszuschalten correct with near-model support; die Licht→das Licht. Previous zu mitnehmen→mitzunehmen, das Ladekabel; läuft accepted walking variant. RetestsOct21; all old prompts/12 recall retries/122 Perfekt forms preserved. Read live JSON/day; old days not closed. Prior dashboard archived.
+Day OPEN, no active session; paused2026-10-20-S01/activity2026-10-19-S02-A01 on explicit save-everything/main-menu request. Show nine choices, no automatic exercise. Exact pending2026-10-20-S01-E02: «I sold the letter without adding the facility.» (Präsens, ohne...zu), no answer/model.167 verbs/185 vocabulary/46 sessions,1today. New ohne grammar3 attempts:1 independent structure success,1 supported success,0 fully correct translations; ohne dass untested. Latest auszuschalten correct with near-model support; die Licht→das Licht. Previous zu mitnehmen→mitzunehmen, das Ladekabel; läuft accepted walking variant. RetestsOct21; all old prompts/12 recall retries/122 Perfekt forms preserved. Read live JSON/day; old days not closed. Prior dashboard archived.
 
 ## Historical handoff —2026-10-18 new-batch continuation
 
@@ -272,23 +272,23 @@ DayOPEN active2026-10-18-S02, isolated activity2026-10-18-S02-A01. All123 actual
 
 ## Historical handoff —2026-10-17 S04 verbs158–167
 
-DayOPEN active2026-10-17-S04; learner selected4→new verbs2. New10 verbs158leihen,159zurückbringen,160zurückschicken,161aufbewahren,162erhalten,163bestätigen,164benachrichtigen,165nachfragen,166nachschauen,167sich kümmern um; present/Perfekt/examples/usage shown, zero learner attempts. Full inventory/history uniqueness check; mitteilen excluded as already explained Oct7. NewV183 Kundendienst/Kundendienste; counts167/183/41,4sessions same file. Exact pending2026-10-17-S04-E01 Perfekt «أختي استفسرت عند خدمة العملاء امبارح، وبعد كده بعتت رسالة لزميلها.». No model/answer. Planned70% new/30% embedded review, progression-first. All old Imperativ/relative/ob/recall/reading/retests retained. Read liveJSON/day; introduced is not mastered.
+DayOPEN active2026-10-17-S04; learner selected4→new verbs2. New10 verbs158leihen,159zurückbringen,160zurückschicken,161aufbewahren,162erhalten,163bestätigen,164benachrichtigen,165nachfragen,166nachschauen,167sich kümmern um; present/Perfekt/examples/usage shown, zero learner attempts. Full inventory/history uniqueness check; mitteilen excluded as already explained Oct7. NewV183 Kundendienst/Kundendienste; counts167/183/41,4sessions same file. Exact pending2026-10-17-S04-E01 Perfekt «My sister inquired at the customer service yesterday, and then I sold a message to her colleague.». No model/answer. Planned70% new/30% embedded review, progression-first. All old Imperativ/relative/ob/recall/reading/retests retained. Read liveJSON/day; introduced is not mastered.
 
 ## Historical handoff —2026-10-17 S03 comprehensive Imperativ
 
-DayOPEN, no active session; paused2026-10-17-S03/activityA02 on explicit save-and-main-menu request. Show nine choices, no automatic exercise. Latest E06/pause saved locally; approval review succeeded on retry, verify Git refs for remote persistence; learner explicitly requested الأمر from A to Z. Full Egyptian Arabic lesson curriculum/imperativ.md, Imperativ practicing: E05 nimm...mit/bitte/Acc den correct, requested your omitted→deinen.2 actual Imperativ attempts/1 command-form success/0 exact full translations; E06 hilft→helft with Dativ and final bitte correct. NewV180bitte/V181mal/V182doch; counts157/182/40,3sessions today. Exact pending2026-10-17-S03-E07 ihr «اطلب من أصحابك: «من فضلكم اقفلوا الباب.»». No German exercise model. RelativeE04 «دي الطابعات اللي موجودة في الورشة.» paused unchanged, all older evidence/retests retained. New persistent preference: complete practical grammar rules/subrules/exceptions/examples before gradual practice, accurately describe rare-form scope. Read JSON/current day.
+DayOPEN, no active session; paused2026-10-17-S03/activityA02 on explicit save-and-main-menu request. Show nine choices, no automatic exercise. Latest E06/pause saved locally; approval review succeeded on retry, verify Git refs for remote persistence; learner explicitly requested It's from A to Z. Full Egyptian Arabic lesson curriculum/imperativ.md, Imperativ practicing: E05 nimm...mit/bitte/Acc den correct, requested your omitted→deinen.2 actual Imperativ attempts/1 command-form success/0 exact full translations; E06 hilft→helft with Dativ and final bitte correct. NewV180bitte/V181mal/V182doch; counts157/182/40,3sessions today. Exact pending2026-10-17-S03-E07 ihr «Ask your friends: «Please lock the door.»». No German exercise model. RelativeE04 «These printers are in the workshop.» paused unchanged, all older evidence/retests retained. New persistent preference: complete practical grammar rules/subrules/exceptions/examples before gradual practice, accurately describe rare-form scope. Read JSON/current day.
 
 ## Historical handoff —2026-10-17 S03 relative clauses
 
-DayOPEN active2026-10-17-S03; learner selected4→new grammar1. New main topic relative clauses with Nominativ subject der/die/das/pluraldie only. E01 answered: der relative/final liegt/static Dativ correct; steht preferred for normal printer position, not a grammar failure.3 independent relative-structure successes; E02 fully correct, E03 das/order correct but list→liest. Topic practicing, whole translation success separate. NewV179 Drucker/pluralDrucker, counts157/179/40,3 sessions same date file. Exact pending2026-10-17-S03-E04 Präsens «دي الطابعات اللي موجودة في الورشة.».... No exercise-specific German model. obS02-E02 and all S01/recall/reading/retests preserved, do not force old pending before selected progression. Reread JSON/current day.
+DayOPEN active2026-10-17-S03; learner selected4→new grammar1. New main topic relative clauses with Nominativ subject der/die/das/pluraldie only. E01 answered: der relative/final liegt/static Dativ correct; steht preferred for normal printer position, not a grammar failure.3 independent relative-structure successes; E02 fully correct, E03 das/order correct but list→liest. Topic practicing, whole translation success separate. NewV179 Drucker/pluralDrucker, counts157/179/40,3 sessions same date file. Exact pending2026-10-17-S03-E04 Präsens «These printers are in the workshop.».... No exercise-specific German model. obS02-E02 and all S01/recall/reading/retests preserved, do not force old pending before selected progression. Reread JSON/current day.
 
 ## Historical handoff —2026-10-17 S02 new grammar ob
 
-Day OPEN, no active session; paused2026-10-17-S02 on explicit save-and-main-menu request. Offer nine choices, do not auto-start E02. Learner selected4→new grammar1. Genuinely new main topic ob indirect yes/no questions; E01 answered: ob/final braucht correct; full sentence needs Meine Schwester, weiß, ihr Kollege and eine Auskunft. Topic practicing,1 attempt,0 fully correct translations. NewV178 Auskunft/Auskünfte; counts157/178/39,2 sessions today in same file. Exact pending2026-10-17-S02-E02 Präsens «أخويا مش عارف إذا كانت أخته بتشتغل النهارده.».. No exercise German model shown. OlderS01/123 graded recall/17 repairs/122 Perfekt forms/reading pending preserved; do not force deferred work. Read JSON and current day.
+Day OPEN, no active session; paused2026-10-17-S02 on explicit save-and-main-menu request. Offer nine choices, do not auto-start E02. Learner selected4→new grammar1. Genuinely new main topic ob indirect yes/no questions; E01 answered: ob/final braucht correct; full sentence needs Meine Schwester, weiß, ihr Kollege and eine Auskunft. Topic practicing,1 attempt,0 fully correct translations. NewV178 Auskunft/Auskünfte; counts157/178/39,2 sessions today in same file. Exact pending2026-10-17-S02-E02 Präsens «Brother, I don't know if his sister's working today.».. No exercise German model shown. OlderS01/123 graded recall/17 repairs/122 Perfekt forms/reading pending preserved; do not force deferred work. Read JSON and current day.
 
 ## Historical handoff —2026-10-17 isolated123 GRADED
 
-Paused session2026-10-17-S01 on explicit request to return to main menu; day OPEN, no active session. Show nine choices, do not auto-start E01. All123 isolated answers saved:106 correct forms,8 spellings,6 contrasts,2 accepted alternatives with general target unconfirmed,1 reflexive omission. Labels139 mastered/18 review scoped to infinitive only; correct zustimmen review request preserved. On explicit continuation only, resume existing sentenceA01/E01: «امبارح أختي جابت لزميلها خطة العمل، وبعد كده وافقت على اقتراحه.» No sentence model/answer yet; bringen recently corrected, lexical support flagged.17 repairs dueOct18 and122 applicable Perfekt forms deferred. Counts157/177/38, day open; old work retained. Read JSON/current day for any later state.
+Paused session2026-10-17-S01 on explicit request to return to main menu; day OPEN, no active session. Show nine choices, do not auto-start E01. All123 isolated answers saved:106 correct forms,8 spellings,6 contrasts,2 accepted alternatives with general target unconfirmed,1 reflexive omission. Labels139 mastered/18 review scoped to infinitive only; correct zustimmen review request preserved. On explicit continuation only, resume existing sentenceA01/E01: «Yesterday my sister came to her colleague's work plan, and then she agreed to his proposal.» No sentence model/answer yet; bringen recently corrected, lexical support flagged.17 repairs dueOct18 and122 applicable Perfekt forms deferred. Counts157/177/38, day open; old work retained. Read JSON/current day for any later state.
 
 ## Historical handoff —2026-10-14 S05 final157 GRADED
 
@@ -306,25 +306,25 @@ Latest explicit override: **all 117 meanings shuffled at once**, batch 2026-10-1
 
 Day open, active **2026-10-14-S03**. Learner explicitly requested practice of preceding unresolved list; full-sentence default. 117 verb IDs saved in sentence_review_tracking activity 2026-10-14-S03-A01; rotate entire scope and both tenses, no coverage completed yet.
 
-Next unanswered **2026-10-14-S03-E01**, Präsens: «أنا بستنى أخويا قدام الورشة، وبعد كده برجع له المفتاح.». New V175 die Werkstatt / die Werkstätten, no attempt. Inventories 157/175, 34 documented sessions. S02-E10/S01-E06 and all older pending retained. Do not reveal model or start isolated recall unless chosen. Existing retests kept; no audio assessed. New review saved locally, remote sync pending. Always reread progress.json.
+Next unanswered **2026-10-14-S03-E01**, Präsens: «I wait for my brother outside the workshop and then give him back the key.». New V175 die Werkstatt / die Werkstätten, no attempt. Inventories 157/175, 34 documented sessions. S02-E10/S01-E06 and all older pending retained. Do not reveal model or start isolated recall unless chosen. Existing retests kept; no audio assessed. New review saved locally, remote sync pending. Always reread progress.json.
 
 ## Historical handoff — 2026-10-14 S02 pause (superseded by active S03)
 
-Learner: «كفايه كدا دلوقتي ارفع كل حاجه وارجع للقائمه الرئيسيه». Day open, no active session; **paused_session_id=2026-10-14-S02**. Return the nine choices; do not auto-start pending work. Full GitHub learning checkpoint uploaded; remote main verified equal to cbed4c1aadd678af62451ee78b3b3a1cd56acd36.
+Learner: «Enough already. Pull up every need and get back to the main list». Day open, no active session; **paused_session_id=2026-10-14-S02**. Return the nine choices; do not auto-start pending work. Full GitHub learning checkpoint uploaded; remote main verified equal to cbed4c1aadd678af62451ee78b3b3a1cd56acd36.
 
 Inventories **157 verbs / 174 vocabulary / 33 documented sessions**. New batch 148–157 all practicing, not mastered. S02 E01–E09 answered/corrected; exact original responses, support flags and dimension evidence saved. No fully correct whole S02 translation yet; many verb/case/order dimensions independently correct.
 
-Exact next unanswered **2026-10-14-S02-E10** (Perfekt): «أخويا قبل الاقتراح امبارح، وبعد كده اعتذر لزميله عن التأخير.». No learner answer/model yet. S01-E06 and all older pending preserved; Oct13 still open. S01 damit five attempts/three independent full successes, with supported E03 and schläft correction retained. No audio assessment. Retests due Oct15 and older queue retained.
+Exact next unanswered **2026-10-14-S02-E10** (Perfekt): «My brother accepted the suggestion yesterday and then apologized to his colleague for being late.». No learner answer/model yet. S01-E06 and all older pending preserved; Oct13 still open. S01 damit five attempts/three independent full successes, with supported E03 and schläft correction retained. No audio assessment. Retests due Oct15 and older queue retained.
 
 Latest E09: ihrem Kollegen/einen Termin and besprochen correct; repair vorgeschlagen, den Vorschlag, mit ihm. Key targets offered/accepted/proposed irregular participles, Dativ and reflexive preposition frames. Do not reset correct evidence or require all errors fixed before progression. **Always reread JSON/current day for later changes.**
 
 ## Historical handoff — 2026-10-14 S01 pause (superseded by S02)
 
-Learner requested: «كفايه كدا سجل التعديلات وارجع للقائمه الرئيسيه». Day open; no active session, paused_session_id=2026-10-14-S01. Return the nine-choice main menu, do not auto-start another exercise.
+Learner requested: «That's enough to record the amendments and go back to the main list». Day open; no active session, paused_session_id=2026-10-14-S01. Return the nine-choice main menu, do not auto-start another exercise.
 
 New main grammar topic **damit** practicing: 5 real written attempts; E01/E02/E04 independently fully correct. E03 omitted es after a near-model explaining damit/weil; E05 correct purpose/order but schlaft requires schläft. Original answers/corrections in progress.json and days/2026-10-14.md. No audio assessment.
 
-Next unanswered on explicit resume: **2026-10-14-S01-E06** «علشان أخويا يقدر يقرأ دليل التعليمات، أختي طبعت نسخة امبارح.» (fronted purpose Präsens; main Perfekt). No German exercise model shown. Old Oct13 S02-E05/S01-E03 and all older pending exercises remain preserved, Oct13 still open.
+Next unanswered on explicit resume: **2026-10-14-S01-E06** «My sister printed a copy yesterday so my brother could read the instruction manual.» (fronted purpose Präsens; main Perfekt). No German exercise model shown. Old Oct13 S02-E05/S01-E03 and all older pending exercises remain preserved, Oct13 still open.
 
 Inventories: **147 verbs / 172 vocabulary entries / 32 documented sessions**; introduced is not mastered. V172 die Anleitung practicing with two independent contextual uses. Retests for damit and schlafen due **2026-10-15**; no background reminder implied. Saved locally; remote sync pending. Reread current structured state on startup.
 
@@ -333,11 +333,11 @@ Inventories: **147 verbs / 172 vocabulary entries / 32 documented sessions**; in
 **Current status:** Day `2026-10-13` is **open**, NOT closed. User requested a break, so **no active session**: `current_session_id=null`, `paused_session_id=2026-10-13-S02`. Mode was **main menu 2 → option 3** (review recent material). No answer submitted to E05; maintenance must not fabricate one. **31 documented sessions**, **147 introduced verbs** and **171 registered vocabulary entries**; counts do not establish mastery.
 
 **NEXT UNANSWERED when learner resumes S02: `2026-10-13-S02-E05` (Perfekt):**
-> امبارح أخويا أجّل الموعد ليوم الجمعة، وبعد كده بعت رسالة لأخته.
+> Yesterday my brother postponed the appointment until Friday and then sent his sister a message.
 
 Goal: `verschieben` (#145, new verb) Perfekt, `den Termin auf Freitag`, Dativ `seiner Schwester`, `danach` word order. **Do not reveal full model before their answer.**
 
-**Previous paused S01-E03 also unanswered:** «أختي بتختار المرفق، وبعد كده بتضيفه للرسالة.» Exercise `2026-10-13-S01-E03` is preserved, as are Oct12 and older pending retests. Do not merge or complete these prompts without independent attempts.
+**Previous paused S01-E03 also unanswered:** «My sister selects the attachment and then adds it to the message.» Exercise `2026-10-13-S01-E03` is preserved, as are Oct12 and older pending retests. Do not merge or complete these prompts without independent attempts.
 
 **S02 already completed E01–E04**, recorded with full original answers and corrections in [progress.json](progress.json) and [days/2026-10-13.md](days/2026-10-13.md):
 - **E01:** `hat geprüft / hat geschickt` correct; `sei` spelling slip for `sie`; `ihrem Kollegen` for her colleague.
@@ -374,24 +374,24 @@ Summarize actual verb progress, current grammar, known vocabulary state, active 
 
 Startup summary must come from the latest saved state, never a frozen example. Include the day status, exact pending work, current weak/improving areas, and any due skill retests. Do not infer oral skill from written answers.
 
-> 1. مراجعة شاملة
-> 2. مراجعة جزء معين
-> 3. نكمّل آخر جلسة
-> 4. نبدأ يوم مذاكرة جديد
-> 5. أعرض تقدمي
-> 6. التحدث — ترجمة جمل بصوتك
-> 7. المحادثة — موقف وحوار بالألماني
-> 8. القراءة — قطعة وفهم وترجمة
-> 9. السماعي — تسمع موضوع وتجاوب
+> 1. Comprehensive audit
+> 2. Review of a particular part
+> 3. We complete the last session.
+> 4. Start a new study day.
+> 5. I'm offering.
+> 6. Talk — You sounded beautiful.
+> 7. Talk — A scenario and dialogue in German
+> 8. Reading — A piece, understanding, translation.
+> 9. Hearing — You hear a subject and a response.
 
 Offer all nine choices when no study choice was already provided. If the learner already selected a mode, honor it directly after loading state. "Show progress" and startup alone do not create a study session, reopen a closed day, or change mastery.
 
 ### New-study-day track choice — explicit learner preference 2026-10-07
 
-When the learner selects **4. Start a new study day / نبدأ يوم مذاكرة جديد**, do **not** automatically default to new verbs and do not immediately create exercises. First offer exactly these two learning-track choices:
+When the learner selects **4. Start a new study day / Start a new study day.**, do **not** automatically default to new verbs and do not immediately create exercises. First offer exactly these two learning-track choices:
 
-1. **قاعدة جديدة — New grammar rule**
-2. **أفعال جديدة — New verbs**
+1. **New rule — New grammar rule**
+2. **New acts — New verbs**
 
 Opening this two-choice submenu is navigation/configuration only. It does not itself create a new study session, introduce material, increment counters, or replace preserved pending work. Start/open the day's study session when the learner chooses one of the two tracks and actual study begins.
 
@@ -431,7 +431,7 @@ At local midnight, new exercises belong to the new date. Preserve the earlier un
 
 ### Targeted review selection policy — learner preference 2026-10-06
 
-When the learner selects **2. Targeted review / مراجعة جزء معين**, do not assume they mean the newest material. Offer targeted-review subchoices that include:
+When the learner selects **2. Targeted review / Review of a particular part**, do not assume they mean the newest material. Offer targeted-review subchoices that include:
 
 1. Review a specific verb range or named topic.
 2. Review current grammar/mistake patterns.
@@ -459,16 +459,16 @@ For sentence/grammar review modes (isolated recall follows its explicit scope ex
 
 These are additional choices inside main-menu **1 Full review** and **2 Targeted review**. Keep all nine main-menu choices and the existing sentence/grammar review available. Opening a submenu alone is configuration/navigation, not study.
 
-**Full review / مراجعة شاملة** offers:
-1. **كل الأفعال — عربي → ألماني**: recall every actually introduced numbered verb through the latest batch, including strong/mastered verbs.
-2. **كل الكلمات — عربي → ألماني**: recall every deduplicated introduced entry in the vocabulary register through the latest batch, regardless of status.
-3. **مراجعة بالجمل والقواعد**: the existing cumulative Arabic-to-German full-sentence review.
+**Full review / Comprehensive audit** offers:
+1. **All acts — Arab → German.**: recall every actually introduced numbered verb through the latest batch, including strong/mastered verbs.
+2. **All the words — Arab → German.**: recall every deduplicated introduced entry in the vocabulary register through the latest batch, regardless of status.
+3. **Review of sentences and rules**: the existing cumulative Arabic-to-German full-sentence review.
 
 The full verb pool is rebuilt from the **entire unified learned-verb inventory** in curriculum/verbs.md/progress.json. The current count is a live value, not a frozen limit. Do not split verbs into numbered vs supplemental pools.
 
-**Targeted review / مراجعة جزء معين** keeps subchoices 1–4 above and adds:
-5. **الأفعال اللي لسه تحت التدريب أو جديدة — عربي → ألماني**.
-6. **الكلمات اللي لسه تحت التدريب أو جديدة — عربي → ألماني**.
+**Targeted review / Review of a particular part** keeps subchoices 1–4 above and adds:
+5. **Acts still under training or new — Arab → German.**.
+6. **Words that are still under training or new — Arab → German.**.
 
 Targeted recall draws from the whole history, not only the latest batch: include individual entries whose status is not strong/mastered (introduced, practicing, improving, weak, needs_check, or unassessed/unknown), plus explicit item-level evidence that recall is unresolved. Group-level strength cannot hide an individually unresolved verb. A grammatical case/order error with a correctly recalled lemma does not by itself prove poor lexical recall. Do not treat an imported "introduced" vocabulary status as mastered.
 
@@ -549,11 +549,11 @@ Increment totals only for genuinely new, identified material. Unknown-to-known m
 
 Before writing, refresh the current main branch and relevant files; preserve any concurrent changes. Commit related updates together where supported and use a normal non-force update. Verify the remote branch after saving. Do not claim remote persistence merely because a local file was edited.
 
-If repository writing is unavailable, prepare the updated files/diff and explicitly say saving is pending; do not say "اتحفظ على GitHub". Keep the real learning results available for the next capable writer.
+If repository writing is unavailable, prepare the updated files/diff and explicitly say saving is pending; do not say "Reserve to me GitHub". Keep the real learning results available for the next capable writer.
 
 ## 6. End-of-day trigger
 
-**"أنا خلصت النهارده"** triggers closing automatically. Also recognize clear equivalents such as "خلصت النهارده" and "أنا خلصت انهردا". Do not require another confirmation.
+**"I'm done today"** triggers closing automatically. Also recognize clear equivalents such as "I'm done today" and "I'm done today". Do not require another confirmation.
 
 1. Resolve the actual date and active session; refresh stored state.
 2. Append the current session's real work, new items, answers, corrections, strengths, recurring mistakes, and remaining work to the date file.
@@ -597,7 +597,7 @@ Keep CURRENT_STATE, README dashboard, progress.json, numbered rows, curriculum, 
 
 Before an activity, inspect the exact current verb/vocabulary inventory, grammar statuses, recent answers/hints, weak patterns, mode-specific evidence, and due retests. Do not guess a CEFR level from the number of introduced verbs. Use a short diagnostic when that skill is unassessed. Select familiar practical topics and manageable novelty.
 
-### 6 — Speaking / التحدث
+### 6 — Speaking / Talk.
 
 1. Give one Egyptian Arabic sentence at a time. The learner says the full German sentence themselves; wait for the answer before showing a German model.
 2. Build sentences from known verbs/grammar and one or two new useful words for the activity. Gradually include current weaknesses in practical contexts.
@@ -608,7 +608,7 @@ Before an activity, inspect the exact current verb/vocabulary inventory, grammar
 
 **Audio evidence rule:** A transcript, dictation result, or typed German text supports text grammar correction but cannot prove pronunciation, accent, stress, or fluency. If no usable original audio or phonetic assessment capability is available, set pronunciation outcome not_assessed, explain briefly, and offer voice/audio practice if supported. Do not claim to have heard a mistake from spelling alone. With ambiguous audio, ask for a repeat before labeling it an error.
 
-### 7 — Conversation / المحادثة
+### 7 — Conversation / Talk.
 
 1. Choose a realistic situation matching current evidence: shopping, directions, an appointment, work, transport, or another familiar topic. Give a short role/goal in Egyptian Arabic; do not reveal a complete script to memorize.
 2. Begin in German and take one turn at a time. Wait for the learner's reply and respond meaningfully to it; adapt the next turn to what they actually said.
@@ -618,7 +618,7 @@ Before an activity, inspect the exact current verb/vocabulary inventory, grammar
 6. If the learner stops or closes the day, respect that request and save the scenario as paused with remaining goals. Never manufacture success to finish it.
 7. Schedule a later retest of the same communicative skill in a new situation. Do not assess pronunciation/fluency from text-only role-play. Text role-play is a valid conversation-production exercise with those dimensions unassessed.
 
-### 8 — Reading / القراءة
+### 8 — Reading / Reading.
 
 1. Provide a short original German passage tailored to current verbs, grammar, weak patterns, and a small amount of new vocabulary. A starting guideline is 50–90 words, adjustable to evidence; this is not a CEFR claim.
 2. Offer full translation, translation of a selected part, comprehension questions, or a mix. Choose a reasonable starting task and follow the learner's preference.
@@ -627,7 +627,7 @@ Before an activity, inspect the exact current verb/vocabulary inventory, grammar
 5. Ask a fresh related question without the model visible. Distinguish independent comprehension from supported German production and from copying.
 6. Adapt passage length and sentence complexity; reuse new vocabulary in another sentence and schedule later transfer/retention checks.
 
-### 9 — Listening / السماعي
+### 9 — Listening / Hearing.
 
 1. Check whether this interface can actually deliver audible German. If unavailable, keep listening unassessed and explain that real audio/voice is needed; offer another chosen mode. A displayed text read silently is not listening practice.
 2. Choose a short level-appropriate topic grounded in known material, with manageable new words. Starting guideline: 30–60 seconds or 4–6 short German sentences at a clear natural pace.

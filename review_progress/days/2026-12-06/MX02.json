@@ -8,7 +8,7 @@
   "prompts": [
     {
       "exercise_id": "2026-12-06-S02-MX02-E01",
-      "prompt_ar": "مؤلّف موسيقي أو ملحّن (بصيغة المذكر)",
+      "prompt_en": "A musician or a beard (As mentioned)",
       "item_id": "V442",
       "reference": {
         "german": "der Komponist",
@@ -46,7 +46,7 @@
     },
     {
       "exercise_id": "2026-12-06-S02-MX02-E02",
-      "prompt_ar": "يلمس حاجة بإيده، زي لما تقول لطفل: ما تلمسش ده.",
+      "prompt_en": "He touches something with his own hands, like what you say to a child: What are you touching?.",
       "item_id": 350,
       "reference": {
         "infinitive": "anfassen",
@@ -79,7 +79,7 @@
     },
     {
       "exercise_id": "2026-12-06-S02-MX02-E03",
-      "prompt_ar": "كل ما أتكلم ألماني أكتر، ثقتي في نفسي بتزيد، رغم إني لسه بغلط.",
+      "prompt_en": "The more German I speak, the more confident I become, even though I still make mistakes.",
       "reference": {
         "sentence": "Je mehr Deutsch ich spreche, desto selbstbewusster werde ich, obwohl ich noch Fehler mache."
       },
@@ -115,7 +115,7 @@
     },
     {
       "exercise_id": "2026-12-06-S02-MX02-E04",
-      "prompt_ar": "غريب أو مش طبيعي، زي لما تقول: الكلام ده شكله غريب.",
+      "prompt_en": "Strange or not, like you say: That's weird.",
       "item_id": "V394",
       "reference": {
         "german": "komisch",
@@ -147,7 +147,7 @@
     },
     {
       "exercise_id": "2026-12-06-S02-MX02-E05",
-      "prompt_ar": "قبل ما تبعتلي المستندات، اتأكد إن التقرير جاهز وإنك عارف هتتكلم عنه مع مين.",
+      "prompt_en": "Before you send me the documents, make sure the report is ready and that you know who you want to talk to about it.",
       "reference": {
         "sentence": "Bevor du mir die Unterlagen schickst, stell sicher, dass der Bericht fertig ist und dass du weißt, mit wem du darüber sprechen willst."
       },
@@ -194,7 +194,7 @@
     },
     {
       "exercise_id": "2026-12-06-S02-MX02-E06",
-      "prompt_ar": "يفكّر في موضوع أو اقتراح بتأنّي علشان ياخد قرار.",
+      "prompt_en": "Thinking about something or suggesting that I make a decision.",
       "item_id": 243,
       "reference": {
         "infinitive": "nachdenken",

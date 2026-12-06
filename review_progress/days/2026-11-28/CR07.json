@@ -4,12 +4,12 @@
   "date": "2026-11-28",
   "mode": "isolated_recall",
   "status": "graded",
-  "instructions": "Arabic to German; nouns with article and plural where applicable; other entries in registered form. Accept either gender form for composer. If unknown write مش فاكر. Score separately.",
+  "instructions": "Arabic to German; nouns with article and plural where applicable; other entries in registered form. Accept either gender form for composer. If unknown write I don't remember. Score separately.",
   "prompts": [
     {
       "exercise_id": "2026-11-28-S01-CR07-E01",
       "item_id": "V442",
-      "prompt_ar": "مؤلف موسيقي / ملحّن",
+      "prompt_en": "Music writer / Salt.",
       "reference": {
         "german": "der Komponist / die Komponistin",
         "plural_or_reference": "die Komponisten / die Komponistinnen (Komponisten auch Akk./Dat./Gen. Singular maskulin)",
@@ -49,7 +49,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR07-E02",
       "item_id": "V124",
-      "prompt_ar": "إيصال الدفع أو الشراء",
+      "prompt_en": "Delivery of payment or purchase",
       "reference": {
         "german": "die Quittung",
         "plural_or_reference": "die Quittungen",
@@ -89,7 +89,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR07-E03",
       "item_id": "V150",
-      "prompt_ar": "في البيت (مش إلى البيت)",
+      "prompt_en": "at home (I'm not home)",
       "reference": {
         "german": "zu Hause",
         "plural_or_reference": "—",
@@ -123,7 +123,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR07-E04",
       "item_id": "V011",
-      "prompt_ar": "الهدية",
+      "prompt_en": "gift",
       "reference": {
         "german": "das Geschenk",
         "plural_or_reference": "die Geschenke",
@@ -163,7 +163,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR07-E05",
       "item_id": "V571",
-      "prompt_ar": "بالصدفة / بشكل غير مقصود",
+      "prompt_en": "By accident / Unintentionally.",
       "reference": {
         "german": "zufällig",
         "plural_or_reference": "Adjektiv/Adverb; zufälliger; am zufälligsten (selten); related noun der Zufall V565",
@@ -174,7 +174,7 @@
       ],
       "kind": "first_pass",
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "results": {
@@ -197,7 +197,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR07-E06",
       "item_id": "V042",
-      "prompt_ar": "وجبة العشاء",
+      "prompt_en": "Dinner meal.",
       "reference": {
         "german": "das Abendessen",
         "plural_or_reference": "die Abendessen",
@@ -237,7 +237,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR07-E07",
       "item_id": "V063",
-      "prompt_ar": "الترابيزة / الطاولة",
+      "prompt_en": "Table / table",
       "reference": {
         "german": "der Tisch",
         "plural_or_reference": "die Tische",
@@ -277,7 +277,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR07-E08",
       "item_id": "V390",
-      "prompt_ar": "مادة غذائية / نوع من الأكل",
+      "prompt_en": "Food / Some kind of food.",
       "reference": {
         "german": "das Nahrungsmittel",
         "plural_or_reference": "die Nahrungsmittel",
@@ -290,7 +290,7 @@
       ],
       "kind": "first_pass",
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "results": {
@@ -317,7 +317,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR07-E09",
       "item_id": "V002",
-      "prompt_ar": "الموبايل / الهاتف المحمول",
+      "prompt_en": "Mobile / Mobile phone.",
       "reference": {
         "german": "das Handy",
         "plural_or_reference": "die Handys",
@@ -357,7 +357,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR07-E10",
       "item_id": "V046",
-      "prompt_ar": "المياه / الماء",
+      "prompt_en": "Water / water",
       "reference": {
         "german": "das Wasser",
         "plural_or_reference": "—",

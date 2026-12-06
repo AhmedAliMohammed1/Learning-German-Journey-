@@ -11,7 +11,7 @@
     {
       "exercise_id": "2026-11-07-S01-E11",
       "verb_id": 198,
-      "prompt_ar": "يلاحظ حاجة، زي غلطة",
+      "prompt_en": "He notices something, like a mistake.",
       "answer": "bemerken",
       "target": "bemerken",
       "outcome": "independent_correct",
@@ -20,7 +20,7 @@
     {
       "exercise_id": "2026-11-07-S01-E12",
       "verb_id": 149,
-      "prompt_ar": "يقبل عرض أو اقتراح",
+      "prompt_en": "accept",
       "answer": "annehmen",
       "target": "annehmen",
       "outcome": "independent_correct",
@@ -29,7 +29,7 @@
     {
       "exercise_id": "2026-11-07-S01-E13",
       "verb_id": 46,
-      "prompt_ar": "يطبخ أكل",
+      "prompt_en": "He cooks. Eating.",
       "answer": "kochen",
       "target": "kochen",
       "outcome": "independent_correct",
@@ -38,7 +38,7 @@
     {
       "exercise_id": "2026-11-07-S01-E14",
       "verb_id": 222,
-      "prompt_ar": "يحصل أو يحدث، زي حادثة",
+      "prompt_en": "It happens or happens, like an accident.",
       "answer": "passieren",
       "target": "passieren",
       "outcome": "independent_correct",
@@ -47,7 +47,7 @@
     {
       "exercise_id": "2026-11-07-S01-E15",
       "verb_id": 79,
-      "prompt_ar": "يملأ استمارة أو نموذج",
+      "prompt_en": "Fills out a form or model.",
       "answer": "ausfüllen",
       "target": "ausfüllen",
       "outcome": "independent_correct",
@@ -56,7 +56,7 @@
     {
       "exercise_id": "2026-11-07-S01-E16",
       "verb_id": 259,
-      "prompt_ar": "يفتح الحنفية باللفّ أو يعلي الصوت",
+      "prompt_en": "It opens the tap with a roll or it makes the sound.",
       "answer": "aufdrehen",
       "target": "aufdrehen",
       "outcome": "independent_correct",
@@ -65,7 +65,7 @@
     {
       "exercise_id": "2026-11-07-S01-E17",
       "verb_id": 125,
-      "prompt_ar": "يحسّن أو يطوّر حاجة",
+      "prompt_en": "It improves or develops something.",
       "answer": "verbessern",
       "target": "verbessern",
       "outcome": "independent_correct",
@@ -74,7 +74,7 @@
     {
       "exercise_id": "2026-11-07-S01-E18",
       "verb_id": 12,
-      "prompt_ar": "يسمع صوت أو كلام",
+      "prompt_en": "He hears a voice or words.",
       "answer": "hören",
       "target": "hören",
       "outcome": "independent_correct",
@@ -83,7 +83,7 @@
     {
       "exercise_id": "2026-11-07-S01-E19",
       "verb_id": 173,
-      "prompt_ar": "يقلي أو يحمّر الأكل في الطاسة",
+      "prompt_en": "Say or red eat in the bowl.",
       "answer": "braten",
       "target": "braten",
       "outcome": "independent_correct",
@@ -92,7 +92,7 @@
     {
       "exercise_id": "2026-11-07-S01-E20",
       "verb_id": 102,
-      "prompt_ar": "يشرح حاجة لحد",
+      "prompt_en": "Explains something so much.",
       "answer": "erklären",
       "target": "erklären",
       "outcome": "independent_correct",

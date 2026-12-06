@@ -4,12 +4,12 @@
   "date": "2026-11-28",
   "mode": "isolated_recall",
   "status": "graded",
-  "instructions": "Arabic to German; nouns with article and plural where applicable; other entries in registered form. If unknown write مش فاكر. Score separately.",
+  "instructions": "Arabic to German; nouns with article and plural where applicable; other entries in registered form. If unknown write I don't remember. Score separately.",
   "prompts": [
     {
       "exercise_id": "2026-11-28-S01-CR06-E01",
       "item_id": "V044",
-      "prompt_ar": "القاعدة (زي قاعدة نحوية أو قاعدة في لعبة)",
+      "prompt_en": "rule (Like a base or a base in a game)",
       "reference": {
         "german": "die Regel",
         "plural_or_reference": "die Regeln",
@@ -49,7 +49,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR06-E02",
       "item_id": "V528",
-      "prompt_ar": "زي تنكري / زي مسرحي",
+      "prompt_en": "Like a disguise / Like my play.",
       "reference": {
         "german": "das Kostüm",
         "plural_or_reference": "die Kostüme",
@@ -62,7 +62,7 @@
       ],
       "kind": "first_pass",
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "results": {
@@ -89,7 +89,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR06-E03",
       "item_id": "V511",
-      "prompt_ar": "شغال في مهنة أو مجال معين (صفة تُستخدم مع فعل يكون)",
+      "prompt_en": "Employment in a particular profession or area (A character used with an act that would be)",
       "reference": {
         "german": "tätig",
         "plural_or_reference": "Adjektiv; häufig: als + Beruf tätig sein, bei + Arbeitgeber tätig sein, in + Dativ tätig sein",
@@ -123,7 +123,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR06-E04",
       "item_id": "V275",
-      "prompt_ar": "ملتزم بالمواعيد / في المعاد بالضبط",
+      "prompt_en": "Time-bound / Right back.",
       "reference": {
         "german": "pünktlich",
         "plural_or_reference": "—",
@@ -156,7 +156,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR06-E05",
       "item_id": "V125",
-      "prompt_ar": "جدول مواعيد المواصلات",
+      "prompt_en": "Schedule of communications",
       "reference": {
         "german": "der Fahrplan",
         "plural_or_reference": "die Fahrpläne",
@@ -169,7 +169,7 @@
       ],
       "kind": "first_pass",
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "results": {
@@ -196,7 +196,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR06-E06",
       "item_id": "V474",
-      "prompt_ar": "متاح / متوفر للاستخدام",
+      "prompt_en": "Available / Available for use",
       "reference": {
         "german": "verfügbar",
         "plural_or_reference": "Adjektiv: verfügbar / nicht verfügbar; Komparativ verfügbarer (selten)",
@@ -229,7 +229,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR06-E07",
       "item_id": "V038",
-      "prompt_ar": "الوظيفة / الشغل",
+      "prompt_en": "job / Work.",
       "reference": {
         "german": "der Job",
         "plural_or_reference": "die Jobs",
@@ -269,7 +269,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR06-E08",
       "item_id": "V094",
-      "prompt_ar": "القرب (زي: محطة القطار قريبة من هنا)",
+      "prompt_en": "proximity or vicinity (Like: The train station's close to here)",
       "reference": {
         "german": "die Nähe",
         "plural_or_reference": "—",
@@ -306,7 +306,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR06-E09",
       "item_id": "V350",
-      "prompt_ar": "العين",
+      "prompt_en": "eye",
       "reference": {
         "german": "das Auge",
         "plural_or_reference": "die Augen",
@@ -346,7 +346,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR06-E10",
       "item_id": "V027",
-      "prompt_ar": "الباب",
+      "prompt_en": "door",
       "reference": {
         "german": "die Tür",
         "plural_or_reference": "die Türen",

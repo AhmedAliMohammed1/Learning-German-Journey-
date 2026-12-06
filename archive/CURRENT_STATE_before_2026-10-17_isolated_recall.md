@@ -2,7 +2,7 @@
 
 Day **open**, active session **2026-10-17-S01**, targeted history-wide unresolved **verb sentence review**, activity **2026-10-17-S01-A01**. First exercise unanswered.
 
-**2026-10-17-S01-E01 — Perfekt:** «امبارح أختي جابت لزميلها خطة العمل، وبعد كده وافقت على اقتراحه.»
+**2026-10-17-S01-E01 — Perfekt:** «Yesterday my sister came to her colleague's work plan, and then she agreed to his proposal.»
 
 Use full German sentences; do not show the model before the learner answers. Targets #37 bringen and #151 zustimmen; separate verb forms from Dativ, intended subject and whole-sentence accuracy.
 

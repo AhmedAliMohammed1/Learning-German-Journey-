@@ -17,22 +17,22 @@ E04: fixed würdet/hättet for singular sister to würde/hätte; comparative gr�
 E05: fixed nach eine großere Stadt to in eine größere Stadt; verb forms correct.
 E06: fully grammatical plural würden/hätten, but kaufen means buy; target was mieten, rent.
 E07: mieten correct; fixed eine Füherschein to einen Führerschein.
-E08 was issued but unanswered, now PAUSED: لو كان عندنا وقت أكتر، كنا هنزور أصحابنا في برلين.
+E08 was issued but unanswered, now PAUSED: If we had more time, we'd be visiting our friends in Berlin.
 Grammar not fully mastered; continue spaced practice later.
 
 ## Final everyday verbs chosen (only introduced; no attempt yet)
 Earlier proposed set numbered 231–240 in chat was rejected by learner and never registered in canonical verbs.md.
 Revised user-preferred ten checked against canonical 230 entries:
-1 abwischen — يمسح سطح; Ich wische den Tisch ab.
-2 staubsaugen — يكنس بالمكنسة; Ich muss heute staubsaugen.
-3 lüften — يهوي الأوضة; Ich lüfte jeden Morgen das Zimmer.
-4 aufwärmen — يسخن الأكل; Ich wärme das Essen auf.
-5 nachfüllen — يعيد ملء شيء; Kannst du bitte Wasser nachfüllen?
-6 sich hinsetzen — يقعد; Setz dich bitte hin!
-7 vorbeikommen — يعدي زيارة; Kannst du morgen vorbeikommen?
-8 losgehen — ينطلق; Wir müssen jetzt losgehen.
-9 abstellen — يركن/يضع شيء; Wo kann ich mein Fahrrad abstellen?
-10 sich merken — يفتكر معلومة; Ich kann mir den Namen nicht merken.
+1 abwischen — Wipe a roof; Ich wische den Tisch ab.
+2 staubsaugen — Be careful with the broom; Ich muss heute staubsaugen.
+3 lüften — He's shaving the room; Ich lüfte jeden Morgen das Zimmer.
+4 aufwärmen — He warms up; Ich wärme das Essen auf.
+5 nachfüllen — refill; Kannst du bitte Wasser nachfüllen?
+6 sich hinsetzen — He fell; Setz dich bitte hin!
+7 vorbeikommen — Make a visit; Kannst du morgen vorbeikommen?
+8 losgehen — It's going; Wir müssen jetzt losgehen.
+9 abstellen — Parking./Puts something on; Wo kann ich mein Fahrrad abstellen?
+10 sich merken — He's missing a tip; Ich kann mir den Namen nicht merken.
 These ten are the active set to practice tomorrow, no tests now.
 
 ## Other paused work

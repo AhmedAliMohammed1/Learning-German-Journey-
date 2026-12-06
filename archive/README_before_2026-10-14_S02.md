@@ -1,6 +1,6 @@
 # German Learning Journey 🇩🇪
 
-Latest saved state: **14 October 2026**, day open, session **2026-10-14-S01 paused**; no active session; main menu requested. Learner selected a new grammar rule: **damit** (purpose, علشان). E01/E02/E04 independently correct; E03 missing es after support; E05 schlaft → schläft; damit practicing. Retest due 2026-10-15.
+Latest saved state: **14 October 2026**, day open, session **2026-10-14-S01 paused**; no active session; main menu requested. Learner selected a new grammar rule: **damit** (purpose, For you). E01/E02/E04 independently correct; E03 missing es after support; E05 schlaft → schläft; damit practicing. Retest due 2026-10-15.
 
 | Item | Current state |
 | --- | --- |
@@ -10,7 +10,7 @@ Latest saved state: **14 October 2026**, day open, session **2026-10-14-S01 paus
 | Next unanswered exercise | 2026-10-14-S01-E06 |
 | New vocabulary | V172 die Anleitung / die Anleitungen |
 
-Next prompt (purpose Präsens; main Perfekt): **علشان أخويا يقدر يقرأ دليل التعليمات، أختي طبعت نسخة امبارح.** Do not reveal German model before answer.
+Next prompt (purpose Präsens; main Perfekt): **My sister printed a copy yesterday so my brother could read the instruction manual.** Do not reveal German model before answer.
 
 Oct13 remains open with paused S02-E05 and S01-E03 unanswered. All historical pending work and retests remain in [progress.json](progress.json). No oral assessment inferred.
 

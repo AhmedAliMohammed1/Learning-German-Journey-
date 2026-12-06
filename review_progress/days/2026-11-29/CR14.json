@@ -4,12 +4,12 @@
   "date": "2026-11-29",
   "mode": "isolated_recall",
   "status": "graded",
-  "instructions": "Arabic to German; for nouns include article and plural where applicable. If unknown write مش فاكر.",
+  "instructions": "Arabic to German; for nouns include article and plural where applicable. If unknown write I don't remember.",
   "prompts": [
     {
       "exercise_id": "2026-11-29-S01-CR14-E01",
       "item_id": "V365",
-      "prompt_ar": "النجاح / الإنجاز",
+      "prompt_en": "success",
       "reference": {
         "german": "der Erfolg",
         "plural_or_reference": "die Erfolge"
@@ -24,7 +24,7 @@
       "learner_answer_raw": "",
       "note": "Learner reports omitted known answer; reference already shown; no independent recall evidence. Retest, do not count as wrong or correct.",
       "feedback_reference_revealed": true,
-      "learner_followup_raw": "نسيت اكتبو بس انا عارفو",
+      "learner_followup_raw": "I forgot to write. I'm sorry.",
       "assessment_date": "2026-11-29",
       "hint_used": true,
       "results": {
@@ -50,7 +50,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR14-E02",
       "item_id": "V207",
-      "prompt_ar": "السفينة",
+      "prompt_en": "Ship.",
       "reference": {
         "german": "das Schiff",
         "plural_or_reference": "die Schiffe"
@@ -89,7 +89,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR14-E03",
       "item_id": "V026",
-      "prompt_ar": "الكرسي",
+      "prompt_en": "chair",
       "reference": {
         "german": "der Stuhl",
         "plural_or_reference": "die Stühle"
@@ -128,7 +128,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR14-E04",
       "item_id": "V392",
-      "prompt_ar": "ضد الميه / محكم ضد دخول الماء",
+      "prompt_en": "Against the water / A rule against water entry.",
       "reference": {
         "german": "wasserdicht",
         "plural_or_reference": "— (Adjektiv: auch wasserdichte, wasserdichter; Steigerung selten)"
@@ -161,7 +161,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR14-E05",
       "item_id": "V218",
-      "prompt_ar": "المحل / الدكان",
+      "prompt_en": "The store / The shop.",
       "reference": {
         "german": "der Laden",
         "plural_or_reference": "die Läden"
@@ -200,7 +200,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR14-E06",
       "item_id": "V082",
-      "prompt_ar": "المبنى",
+      "prompt_en": "building",
       "reference": {
         "german": "das Gebäude",
         "plural_or_reference": "die Gebäude"
@@ -239,7 +239,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR14-E07",
       "item_id": "V050",
-      "prompt_ar": "في عطلة نهاية الأسبوع",
+      "prompt_en": "at the weekend",
       "reference": {
         "german": "am Wochenende",
         "plural_or_reference": "—"
@@ -272,7 +272,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR14-E08",
       "item_id": "V133",
-      "prompt_ar": "النور / الضوء",
+      "prompt_en": "light",
       "reference": {
         "german": "das Licht",
         "plural_or_reference": "die Lichter"
@@ -311,7 +311,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR14-E09",
       "item_id": "V182",
-      "prompt_ar": "أداة للتشجيع أو الإلحاح أو الاعتراض حسب السياق (زي: تعالى بقى!)",
+      "prompt_en": "A tool for encouragement, urgency or objection by context (Like: Come stay!)",
       "reference": {
         "german": "doch",
         "plural_or_reference": "—"
@@ -344,7 +344,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR14-E10",
       "item_id": "V118",
-      "prompt_ar": "الإيجار / قيمة الإيجار",
+      "prompt_en": "rent",
       "reference": {
         "german": "die Miete",
         "plural_or_reference": "die Mieten"

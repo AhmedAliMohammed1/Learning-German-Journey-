@@ -9,7 +9,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR16-E01",
       "item_id": 282,
-      "prompt_ar": "يمسح بإيده بحنان على حيوان",
+      "prompt_en": "He's been wiped with his hands on an animal.",
       "reference": {
         "infinitive": "streicheln",
         "perfekt": "hat gestreichelt"
@@ -43,7 +43,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR16-E02",
       "item_id": 226,
-      "prompt_ar": "يتفق مع حد على مقابلة في وقت معين",
+      "prompt_en": "He agrees with someone on an interview at a certain time.",
       "reference": {
         "infinitive": "sich verabreden",
         "perfekt": "hat sich verabredet"
@@ -77,7 +77,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR16-E03",
       "item_id": "V502",
-      "prompt_ar": "اختراق أو إنجاز كبير ونقلة نوعية (مثل إنجاز علمي)",
+      "prompt_en": "Intrusion or significant achievement and qualitative transfer (Like a scientific achievement)",
       "reference": {
         "german": "der Durchbruch",
         "plural_or_reference": "die Durchbrüche"
@@ -117,7 +117,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR16-E04",
       "item_id": "V016",
-      "prompt_ar": "اللغة الألمانية",
+      "prompt_en": "German",
       "reference": {
         "german": "Deutsch",
         "plural_or_reference": "—"
@@ -151,7 +151,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR16-E05",
       "item_id": 370,
-      "prompt_ar": "يكافح / يحارب / يقاوم شيئًا بشكل مباشر",
+      "prompt_en": "combat",
       "reference": {
         "infinitive": "bekämpfen (user form: Bekämpft)",
         "perfekt": "hat bekämpft"
@@ -185,7 +185,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR16-E06",
       "item_id": 340,
-      "prompt_ar": "يكبر / ينمو / يزداد / يتوسع",
+      "prompt_en": "grow",
       "reference": {
         "infinitive": "wachsen (user form: wächst)",
         "perfekt": "ist gewachsen"
@@ -219,7 +219,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR16-E07",
       "item_id": 311,
-      "prompt_ar": "يثبّت أو يربط حاجة بإحكام (زي العجلة في السور)",
+      "prompt_en": "Stick or tie something tightly (Like the wheel in the fence)",
       "reference": {
         "infinitive": "festmachen",
         "perfekt": "hat festgemacht"
@@ -253,7 +253,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR16-E08",
       "item_id": 277,
-      "prompt_ar": "يستجيب / يكون له رد فعل على موقف",
+      "prompt_en": "Responding / He has a reaction to a situation.",
       "reference": {
         "infinitive": "reagieren",
         "perfekt": "hat reagiert"
@@ -287,7 +287,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR16-E09",
       "item_id": 362,
-      "prompt_ar": "يؤمّن أو يضمن متطلبات المعيشة",
+      "prompt_en": "Secure or secure living requirements.",
       "reference": {
         "infinitive": "sichern",
         "perfekt": "hat gesichert"
@@ -321,7 +321,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR16-E10",
       "item_id": 350,
-      "prompt_ar": "يلمس أو يمسك حاجة بإيده",
+      "prompt_en": "He touches or holds something with his own hands.",
       "reference": {
         "infinitive": "anfassen",
         "perfekt": "hat angefasst"

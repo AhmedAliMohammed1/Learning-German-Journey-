@@ -1,7 +1,7 @@
 # GR02 — sentence links and infinitives: reference and next practice
 Saved 2026-11-29. Evidence: [GR02-extra](days/2026-11-28/GR02-extra.json), ten partial answers, zero fully correct; original answers unchanged.
 
-## القاعدة المختصرة
+## Short rule
 - Hauptsatz: finite verb position 2 (Ich muss Deutsch lernen).
 - dass, weil, ob, bevor, damit: subordinate clause with subject and finite verb normally at end (dass du nicht vergisst; bevor ich sie drucke; ob er den Termin vorziehen kann). An infinitive complement can follow the finite verb: dass du nicht vergisst, mich anzurufen.
 - und, oder, aber, denn, sondern do not occupy position 1 when coordinating main clauses. deshalb, trotzdem, danach, außerdem occupy position 1 when fronted: Deshalb habe ich mich entschieden.

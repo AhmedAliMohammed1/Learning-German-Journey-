@@ -9,7 +9,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR17-E01",
       "item_id": 336,
-      "prompt_ar": "يشارك في نشاط / ينضم ويشارك",
+      "prompt_en": "join in",
       "reference": {
         "infinitive": "mitmachen",
         "perfekt": "hat mitgemacht"
@@ -43,7 +43,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR17-E02",
       "item_id": 343,
-      "prompt_ar": "ينتبه لحاجة / ياخد باله منها (زي المرور)",
+      "prompt_en": "He's paying attention / take care (Like traffic)",
       "reference": {
         "infinitive": "achten",
         "perfekt": "hat geachtet"
@@ -77,7 +77,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR17-E03",
       "item_id": 171,
-      "prompt_ar": "يقلّب خليط أو الشوربة",
+      "prompt_en": "He turns a mixture or a soup.",
       "reference": {
         "infinitive": "rühren",
         "perfekt": "hat gerührt"
@@ -111,7 +111,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR17-E04",
       "item_id": 361,
-      "prompt_ar": "يمارس الرياضة (الفعل المستخدم مع Sport)",
+      "prompt_en": "Playing sports (Act used with Sport)",
       "reference": {
         "infinitive": "treiben",
         "perfekt": "hat getrieben"
@@ -145,7 +145,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR17-E05",
       "item_id": 363,
-      "prompt_ar": "يكون لابس حاجة بالفعل، مش فعل ارتداء اللبس نفسه",
+      "prompt_en": "It's already nothing. He didn't wear the same.",
       "reference": {
         "infinitive": "anhaben",
         "perfekt": "hat angehabt"
@@ -179,7 +179,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR17-E06",
       "item_id": 180,
-      "prompt_ar": "يصحّي حد تاني من النوم",
+      "prompt_en": "Somebody wakes up a second from sleep.",
       "reference": {
         "infinitive": "aufwecken",
         "perfekt": "hat aufgeweckt"
@@ -213,7 +213,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR17-E07",
       "item_id": 54,
-      "prompt_ar": "يُجلس شخصًا / يخليه يقعد على كرسي",
+      "prompt_en": "He sits down / Let him fall in a chair.",
       "reference": {
         "infinitive": "setzen",
         "perfekt": "hat gesetzt"
@@ -247,7 +247,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR17-E08",
       "item_id": "V058",
-      "prompt_ar": "مع بعض / معًا",
+      "prompt_en": "Together / together",
       "reference": {
         "german": "zusammen",
         "plural_or_reference": "—",
@@ -282,7 +282,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR17-E09",
       "item_id": "V457",
-      "prompt_ar": "لعبة حركية فيها نشاط بدني",
+      "prompt_en": "A motion game with physical activity.",
       "reference": {
         "german": "das Bewegungsspiel",
         "plural_or_reference": "die Bewegungsspiele",
@@ -323,10 +323,10 @@
     {
       "exercise_id": "2026-12-01-S01-CR17-E10",
       "item_id": "V546",
-      "prompt_ar": "حاجة / شيء / موضوع (وفي الجمع حاجات أو أغراض)",
+      "prompt_en": "Something / something / Subject (And in the collection of things or things,)",
       "reference": {
         "german": "die Sache",
-        "plural_or_reference": "die Sachen (Plural); Sache = أمر / موضوع أيضًا",
+        "plural_or_reference": "die Sachen (Plural); Sache = Order / A subject too.",
         "type": "noun"
       },
       "dimensions": [
@@ -345,7 +345,7 @@
         "article_recall": "not_answered",
         "plural_recall": "not_answered"
       },
-      "correction": "die Sache — die Sachen (Plural); Sache = أمر / موضوع أيضًا",
+      "correction": "die Sache — die Sachen (Plural); Sache = Order / A subject too.",
       "note": "Canonical Sache recalled, also Dinge valid plural of Ding; article and target plural not supplied.",
       "next_retest_date": "2026-12-04",
       "retest_intervals_days": [

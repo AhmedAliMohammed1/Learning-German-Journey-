@@ -9,7 +9,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR21-E01",
       "item_id": 46,
-      "prompt_ar": "يطبخ",
+      "prompt_en": "cook",
       "reference": {
         "infinitive": "kochen",
         "perfekt": "hat gekocht"
@@ -42,7 +42,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR21-E02",
       "item_id": 302,
-      "prompt_ar": "يوجع / يسبب ألم (زي راسي بتوجعني)",
+      "prompt_en": "He's hungry / It causes pain (Like my head)",
       "reference": {
         "infinitive": "wehtun",
         "perfekt": "hat wehgetan"
@@ -75,7 +75,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR21-E03",
       "item_id": 187,
-      "prompt_ar": "ينشّف حاجة / ينشف",
+      "prompt_en": "dry",
       "reference": {
         "infinitive": "trocknen",
         "perfekt": "hat getrocknet (transitive); ist getrocknet (intransitive)"
@@ -108,7 +108,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR21-E04",
       "item_id": 198,
-      "prompt_ar": "يلاحظ حاجة أو خطأ",
+      "prompt_en": "He notices something or mistake.",
       "reference": {
         "infinitive": "bemerken",
         "perfekt": "hat bemerkt"
@@ -141,7 +141,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR21-E05",
       "item_id": 335,
-      "prompt_ar": "يحكي أو يقدم تقرير عن حدث",
+      "prompt_en": "Tell or report on an event.",
       "reference": {
         "infinitive": "berichten",
         "perfekt": "hat berichtet"
@@ -174,7 +174,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR21-E06",
       "item_id": 236,
-      "prompt_ar": "يقعد على كرسي (فعل انعكاسي منفصل)",
+      "prompt_en": "He's in a chair (Separate reversal)",
       "reference": {
         "infinitive": "sich hinsetzen",
         "perfekt": "hat sich hingesetzt"
@@ -207,7 +207,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR21-E07",
       "item_id": 159,
-      "prompt_ar": "يرجع حاجة لصاحبها بأنه يوصلها بنفسه",
+      "prompt_en": "Something comes back to her boyfriend that he's delivering it himself.",
       "reference": {
         "infinitive": "zurückbringen",
         "perfekt": "hat zurückgebracht"
@@ -240,7 +240,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR21-E08",
       "item_id": 342,
-      "prompt_ar": "يدهن الحيطة أو يشطب كلمة",
+      "prompt_en": "Hands up or writes the word.",
       "reference": {
         "infinitive": "streichen",
         "perfekt": "hat gestrichen"
@@ -273,7 +273,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR21-E09",
       "item_id": 247,
-      "prompt_ar": "يخس / ينزل وزنه",
+      "prompt_en": "He's a loser / He's dropping his weight.",
       "reference": {
         "infinitive": "abnehmen",
         "perfekt": "hat abgenommen"
@@ -306,7 +306,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR21-E10",
       "item_id": 88,
-      "prompt_ar": "يجيب حاجة معاه",
+      "prompt_en": "He's answering something.",
       "reference": {
         "infinitive": "mitbringen",
         "perfekt": "hat mitgebracht"

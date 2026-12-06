@@ -31,7 +31,7 @@
 5. Added `wenn` and `obwohl` to the grammar topic map; corrected `bevor` from introduced/pending to **practicing** after actual Oct12 written evidence.
 6. Normalized YAML metadata for Oct10–12, added explicit historical session headings for Oct8 and Oct12, and cleared stale Oct9 `active_session_id` after rollover. Historical day statuses **open/reopened** were **not** fabricated as `closed`. Missing original timestamps stay `null`.
 7. Reconciled `progress.sessions_recorded` to **31** documented session IDs and refreshed secondary stale fields `latest_study_date`, `latest_study_state`, `current_review_scope`, `last_verified_study_*`, and `next_suggested_action` from the already recorded Oct13 E01 study evidence.
-8. Preserved all existing original learner answers and corrections. The current Oct13 E01 remains **not fully correct**: `sei` is a spelling slip for `sie` and `ihrem Kollegen` is required for “لزميلها”; Perfekt and verb-second were correct.
+8. Preserved all existing original learner answers and corrections. The current Oct13 E01 remains **not fully correct**: `sei` is a spelling slip for `sie` and `ihrem Kollegen` is required for “For her colleague.”; Perfekt and verb-second were correct.
 
 ## Limits of older records (not silently repaired)
 

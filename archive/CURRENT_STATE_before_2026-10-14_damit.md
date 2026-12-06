@@ -6,13 +6,13 @@
 
 **Next unanswered `2026-10-13-S02-E05`** (Perfekt):
 
-> امبارح أخويا أجّل الموعد ليوم الجمعة، وبعد كده بعت رسالة لأخته.
+> Yesterday my brother postponed the appointment until Friday and then sent his sister a message.
 
 Target: `verschieben` (#145) in Perfekt; `den Termin auf Freitag`, `eine Nachricht seiner Schwester schicken`, `danach` verb-second. E05 has **no learner answer**. Ask one full Arabic → German sentence when the learner explicitly resumes. At fresh-chat startup, follow the normal menu first unless the learner chooses to continue directly.
 
 **Older paused question `2026-10-13-S01-E03`** also remains unanswered:
 
-> أختي بتختار المرفق، وبعد كده بتضيفه للرسالة.
+> My sister selects the attachment and then adds it to the message.
 
 Do not merge this with S02-E05 or mark it answered. Earlier Oct12 and Oct11 unfinished prompts and dated retests are retained in `progress.json`.
 

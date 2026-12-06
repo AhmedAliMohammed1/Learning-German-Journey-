@@ -14,7 +14,7 @@
   "prompts": [
     {
       "exercise_id": "2026-12-02-S01-GR05-extra-E01",
-      "prompt_ar": "أنا بحط المفتاح بتاع أخويا في الشنطة، وبعد كده بساعد أختي في شغلها، مع إن عندي وقت قليل.",
+      "prompt_en": "I put my brother’s key in my pocket, and afterwards I help my sister with her work, even though I have little time.",
       "reference": {
         "sentence": "Ich lege den Schlüssel meines Bruders in die Tasche, und danach helfe ich meiner Schwester bei ihrer Arbeit, obwohl ich wenig Zeit habe."
       },
@@ -56,7 +56,7 @@
     },
     {
       "exercise_id": "2026-12-02-S01-GR05-extra-E02",
-      "prompt_ar": "أنا مستني الرد على الاقتراح اللي زميلي بيتكلم عنه، ومش عارف إذا كان المدير هيوافق عليه ولا لأ.",
+      "prompt_en": "I am waiting for the answer to the proposal that my colleague is talking about, and I do not know if the boss will agree with it.",
       "reference": {
         "sentence": "Ich warte auf die Antwort auf den Vorschlag, über den mein Kollege spricht, und weiß nicht, ob der Chef ihm zustimmen wird."
       },
@@ -95,7 +95,7 @@
     },
     {
       "exercise_id": "2026-12-02-S01-GR05-extra-E03",
-      "prompt_ar": "لو عندي وقت أكتر، كنت هحاول أقنع صاحبي إنه يبدأ يتعلم ألماني ويتوقف عن تضييع وقته على الموبايل.",
+      "prompt_en": "If I had more time, I would try to convince my friend to start learning German and stop wasting his time on the phone.",
       "reference": {
         "sentence": "Wenn ich mehr Zeit hätte, würde ich versuchen, meinen Freund davon zu überzeugen, anzufangen, Deutsch zu lernen, und aufzuhören, seine Zeit am Handy zu verschwenden."
       },
@@ -136,7 +136,7 @@
     },
     {
       "exercise_id": "2026-12-02-S01-GR05-extra-E04",
-      "prompt_ar": "بينما أختي بتحضّر المستندات، أنا براجع التقرير اللي المدير محتاجه، علشان أبعتهوله قبل ما يبدأ الاجتماع، ومن غير ما أنسى أصحح الأخطاء.",
+      "prompt_en": "As my sister prepares the paperwork, I review the report the boss needs to send to him before the meeting begins, and without forgetting to correct the mistakes.",
       "reference": {
         "sentence": "Während meine Schwester die Unterlagen vorbereitet, überprüfe ich den Bericht, den der Chef braucht, um ihn ihm zu schicken, bevor die Besprechung beginnt, und ohne zu vergessen, die Fehler zu korrigieren."
       },
@@ -181,7 +181,7 @@
     },
     {
       "exercise_id": "2026-12-02-S01-GR05-extra-E05",
-      "prompt_ar": "أنا بحاول أساعد زميلي اللي بشتغل معاه، علشان يقدر يقدم الطلب اللي الموظفة بتطلبه منه، من غير ما يضطر يأجل الموعد، لأننا لازم نتحمل المسؤولية ونتجنب الأخطاء.",
+      "prompt_en": "I am trying to help my colleague, with whom I work, so that he can submit the application that the clerk asks for, without having to postpone the deadline, because we have to take responsibility and avoid mistakes.",
       "reference": {
         "sentence": "Ich versuche, meinem Kollegen zu helfen, mit dem ich arbeite, damit er den Antrag einreichen kann, um den ihn die Sachbearbeiterin bittet, ohne den Termin verschieben zu müssen, weil wir Verantwortung übernehmen und Fehler vermeiden müssen."
       },

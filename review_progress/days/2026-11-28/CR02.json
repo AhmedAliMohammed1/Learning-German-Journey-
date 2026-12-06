@@ -4,12 +4,12 @@
   "date": "2026-11-28",
   "mode": "isolated_recall",
   "status": "graded",
-  "instructions": "Arabic to German; infinitive and full Perfekt (auxiliary + participle). If unknown write مش فاكر. Score separately.",
+  "instructions": "Arabic to German; infinitive and full Perfekt (auxiliary + participle). If unknown write I don't remember. Score separately.",
   "prompts": [
     {
       "exercise_id": "2026-11-28-S01-CR02-E01",
       "item_id": 343,
-      "prompt_ar": "ينتبه لحاجة / ياخد باله منها (زي المرور)",
+      "prompt_en": "He's paying attention / take care (Like traffic)",
       "reference": {
         "infinitive": "achten",
         "perfekt": "hat geachtet"
@@ -45,7 +45,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR02-E02",
       "item_id": 309,
-      "prompt_ar": "يُسمّى / يكون اسمه",
+      "prompt_en": "It's called / His name.",
       "reference": {
         "infinitive": "heißen",
         "perfekt": "hat geheißen"
@@ -81,7 +81,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR02-E03",
       "item_id": 123,
-      "prompt_ar": "يوضّب الأمتعة أو يحط الحاجات في الشنطة",
+      "prompt_en": "Fixing baggage or dropping stuff in the bag.",
       "reference": {
         "infinitive": "einpacken",
         "perfekt": "hat eingepackt"
@@ -117,7 +117,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR02-E04",
       "item_id": 311,
-      "prompt_ar": "يثبّت أو يربط حاجة بإحكام (زي العجلة في السور)",
+      "prompt_en": "Stick or tie something tightly (Like the wheel in the fence)",
       "reference": {
         "infinitive": "festmachen",
         "perfekt": "hat festgemacht"
@@ -153,7 +153,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR02-E05",
       "item_id": 171,
-      "prompt_ar": "يقلّب خليط أو الشوربة",
+      "prompt_en": "He turns a mixture or a soup.",
       "reference": {
         "infinitive": "rühren",
         "perfekt": "hat gerührt"
@@ -189,7 +189,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR02-E06",
       "item_id": 361,
-      "prompt_ar": "يمارس الرياضة (الفعل المستخدم مع Sport)",
+      "prompt_en": "Playing sports (Act used with Sport)",
       "reference": {
         "infinitive": "treiben",
         "perfekt": "hat getrieben"
@@ -225,7 +225,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR02-E07",
       "item_id": 277,
-      "prompt_ar": "يستجيب / يكون له رد فعل على موقف",
+      "prompt_en": "Responding / He has a reaction to a situation.",
       "reference": {
         "infinitive": "reagieren",
         "perfekt": "hat reagiert"
@@ -236,7 +236,7 @@
       ],
       "kind": "first_pass",
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "results": {
@@ -261,7 +261,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR02-E08",
       "item_id": 23,
-      "prompt_ar": "يعرف شخص أو مكان معرفة شخصية",
+      "prompt_en": "He knows someone or a place of personal knowledge.",
       "reference": {
         "infinitive": "kennen",
         "perfekt": "hat gekannt"
@@ -296,7 +296,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR02-E09",
       "item_id": 12,
-      "prompt_ar": "يسمع",
+      "prompt_en": "hear",
       "reference": {
         "infinitive": "hören",
         "perfekt": "hat gehört"
@@ -331,7 +331,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR02-E10",
       "item_id": 362,
-      "prompt_ar": "يؤمّن أو يضمن متطلبات المعيشة",
+      "prompt_en": "Secure or secure living requirements.",
       "reference": {
         "infinitive": "sichern",
         "perfekt": "hat gesichert"
@@ -342,7 +342,7 @@
       ],
       "kind": "first_pass",
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "results": {

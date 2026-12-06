@@ -48,7 +48,7 @@ Startup summary must come from the latest saved state, never a frozen example. I
 
 > 1. Comprehensive review
 > 2. Review a specific topic
-> 3. Resumeّthe last session
+> 3. ResumeI'm sorry.the last session
 > 4. Start a new study day
 > 5. Show my progress
 > 6. Speaking — Translate sentences aloud

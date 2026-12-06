@@ -4,12 +4,12 @@
   "date": "2026-11-28",
   "mode": "isolated_recall",
   "status": "graded",
-  "instructions": "Arabic to German; provide infinitive and full Perfekt (auxiliary + participle); if unknown write مش فاكر. Score dimensions separately.",
+  "instructions": "Arabic to German; provide infinitive and full Perfekt (auxiliary + participle); if unknown write I don't remember. Score dimensions separately.",
   "prompts": [
     {
       "exercise_id": "2026-11-28-S01-CR01-E01",
       "item_id": 100,
-      "prompt_ar": "يطفئ / يغلق جهازًا أو النور",
+      "prompt_en": "switch off",
       "reference": {
         "infinitive": "ausschalten",
         "perfekt": "hat ausgeschaltet"
@@ -46,7 +46,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR01-E02",
       "item_id": 255,
-      "prompt_ar": "يمشي من مكان / يخرج",
+      "prompt_en": "go away",
       "reference": {
         "infinitive": "weggehen",
         "perfekt": "ist weggegangen"
@@ -83,7 +83,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR01-E03",
       "item_id": 14,
-      "prompt_ar": "يكتب",
+      "prompt_en": "write",
       "reference": {
         "infinitive": "schreiben",
         "perfekt": "hat geschrieben"
@@ -120,7 +120,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR01-E04",
       "item_id": 370,
-      "prompt_ar": "يكافح / يحارب / يقاوم شيئًا بشكل مباشر",
+      "prompt_en": "combat",
       "reference": {
         "infinitive": "bekämpfen (user form: Bekämpft)",
         "perfekt": "hat bekämpft"
@@ -130,7 +130,7 @@
         "perfekt_form_recall"
       ],
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "kind": "first_pass",
@@ -157,7 +157,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR01-E05",
       "item_id": 175,
-      "prompt_ar": "يكون طعمه / يعجب حد طعمه",
+      "prompt_en": "taste",
       "reference": {
         "infinitive": "schmecken",
         "perfekt": "hat geschmeckt"
@@ -194,7 +194,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR01-E06",
       "item_id": 340,
-      "prompt_ar": "يكبر / ينمو / يزداد / يتوسع",
+      "prompt_en": "grow",
       "reference": {
         "infinitive": "wachsen (user form: wächst)",
         "perfekt": "ist gewachsen"
@@ -204,7 +204,7 @@
         "perfekt_form_recall"
       ],
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "kind": "first_pass",
@@ -231,7 +231,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR01-E07",
       "item_id": 336,
-      "prompt_ar": "يشارك في نشاط / ينضم ويشارك",
+      "prompt_en": "join in",
       "reference": {
         "infinitive": "mitmachen",
         "perfekt": "hat mitgemacht"
@@ -268,7 +268,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR01-E08",
       "item_id": 63,
-      "prompt_ar": "يتصل هاتفيًا",
+      "prompt_en": "call by phone",
       "reference": {
         "infinitive": "anrufen",
         "perfekt": "hat angerufen"
@@ -305,7 +305,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR01-E09",
       "item_id": 32,
-      "prompt_ar": "يستطيع",
+      "prompt_en": "can or be able to",
       "reference": {
         "infinitive": "können",
         "perfekt": "hat gekonnt; with another infinitive: hat ... können"
@@ -342,7 +342,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR01-E10",
       "item_id": 116,
-      "prompt_ar": "تنتهي مدة صلاحية / ينتهي عقد",
+      "prompt_en": "expire",
       "reference": {
         "infinitive": "ablaufen",
         "perfekt": "ist abgelaufen"

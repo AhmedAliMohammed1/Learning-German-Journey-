@@ -14,7 +14,7 @@
   "prompts": [
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E01",
-      "prompt_ar": "من ساعة ما بصحى بدري، عندي وقت أكتر علشان أجهز نفسي للامتحان، ورغم كده لازم أستعجل كل صباح.",
+      "prompt_en": "Since I got up early, I have more time to prepare for the exam, but I still have to hurry every morning.",
       "reference": {
         "sentence": "Seitdem ich früh aufstehe, habe ich mehr Zeit, um mich auf die Prüfung vorzubereiten. Trotzdem muss ich mich jeden Morgen beeilen."
       },
@@ -40,7 +40,7 @@
         "subordinate_verb_order": "incorrect",
         "meaning": "partial"
       },
-      "note": "Seit is also valid as subordinating conjunction; error is finite separable verb placement and conjugation (Seit ich früh aufwache). Aufwachen is valid alternative to aufstehen for Arabic بصحى. Correct main V2 habe ich, purpose construction and vorzubereiten spelling, trotzdem muss ich mich jeden Morgen beeilen. Missing reflexive mich and auf in sich auf die Prüfung vorbereiten; die Prüfung vorbereiten is grammatical but means preparing the exam itself. No mastery inferred.",
+      "note": "Seit is also valid as subordinating conjunction; error is finite separable verb placement and conjugation (Seit ich früh aufwache). Aufwachen is valid alternative to aufstehen for Arabic Cheers. Correct main V2 habe ich, purpose construction and vorzubereiten spelling, trotzdem muss ich mich jeden Morgen beeilen. Missing reflexive mich and auf in sich auf die Prüfung vorbereiten; die Prüfung vorbereiten is grammatical but means preparing the exam itself. No mastery inferred.",
       "assessment_date": "2026-12-02",
       "hint_used": false,
       "result": "partial",
@@ -55,7 +55,7 @@
     },
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E02",
-      "prompt_ar": "أنا بفكر في الاقتراح اللي صاحبي بيتكلم عنه، ومش عارف إذا كان لازم أقارن الأسعار بنفسي ولا أطلب من أختي تساعدني في اختيار الشقة المناسبة.",
+      "prompt_en": "I am thinking about the proposal that my friend is talking about and I do not know if I should compare the prices myself or ask my sister to help me choose the right apartment.",
       "reference": {
         "sentence": "Ich denke über den Vorschlag nach, über den mein Freund spricht, und weiß nicht, ob ich die Preise selbst vergleichen oder meine Schwester bitten soll, mir bei der Auswahl der passenden Wohnung zu helfen."
       },
@@ -99,7 +99,7 @@
     },
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E03",
-      "prompt_ar": "بدل ما أستسلم، بحاول أتغلب على الصعوبات وأتعلم من أخطائي، لأن صاحبي بيشجعني إني أكمل، حتى لو الموضوع مش سهل.",
+      "prompt_en": "Instead of giving up, I try to overcome the difficulties and learn from my mistakes because my friend encourages me to keep going, even if it’s not easy.",
       "reference": {
         "sentence": "Anstatt aufzugeben, versuche ich, die Schwierigkeiten zu überwinden und aus meinen Fehlern zu lernen, weil mein Freund mich ermutigt, weiterzumachen, auch wenn es nicht einfach ist."
       },
@@ -141,7 +141,7 @@
     },
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E04",
-      "prompt_ar": "لو كنت مكانك، كنت هطلب من الجار اللي بثق فيه إنه يعتني بشقة أخويا، لحد ما أرجع، علشان أقدر أسافر من غير ما أقلق.",
+      "prompt_en": "In your place, I would ask the neighbor I trust to take care of my brother’s apartment until I come back so I can travel without worrying.",
       "reference": {
         "sentence": "An deiner Stelle würde ich den Nachbarn, dem ich vertraue, bitten, sich um die Wohnung meines Bruders zu kümmern, bis ich zurückkomme, damit ich reisen kann, ohne mir Sorgen zu machen."
       },
@@ -184,7 +184,7 @@
     },
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E05",
-      "prompt_ar": "أنا بوعد أختي إني هفتكر الموعد اللي لازم تشارك فيه، وهبعتلها المستندات قبل ما تخرج من البيت، علشان تقدر تراجعها وتقدم الطلب في الوقت المناسب من غير ما تضطر تأجل الموعد.",
+      "prompt_en": "I promise my sister that I will remember the date she has to attend and send her the documents before she leaves the house so that she can check them and submit the application in time without having to postpone the date.",
       "reference": {
         "sentence": "Ich verspreche meiner Schwester, dass ich mich an den Termin erinnere, an dem sie teilnehmen muss, und ihr die Unterlagen schicke, bevor sie das Haus verlässt, damit sie sie überprüfen und den Antrag rechtzeitig einreichen kann, ohne den Termin verschieben zu müssen."
       },

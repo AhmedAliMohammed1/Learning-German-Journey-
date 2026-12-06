@@ -2,7 +2,7 @@
 
 Day **open**, same session **2026-10-17-S01**, resumed sentence activity **2026-10-17-S01-A01** after learner requested verbs alone then sentences.
 
-**Exact next unanswered 2026-10-17-S01-E01 — Perfekt:** «امبارح أختي جابت لزميلها خطة العمل، وبعد كده وافقت على اقتراحه.» No German sentence model shown. bringen lemma was recently shown in isolated correction, so do not count next answer as fresh independent bringen recall; assess grammar/cases/full production separately.
+**Exact next unanswered 2026-10-17-S01-E01 — Perfekt:** «Yesterday my sister came to her colleague's work plan, and then she agreed to his proposal.» No German sentence model shown. bringen lemma was recently shown in isolated correction, so do not count next answer as fresh independent bringen recall; assess grammar/cases/full production separately.
 
 ### Latest observed evidence
 **All123 isolated answers graded** in 2026-10-17-S01-B01:106 correct target forms,8 spelling repairs,6 meaning distinctions,2 accepted context-dependent alternatives with general targets unconfirmed,1 missing reflexive. Raw answers and explanations preserved in progress.json and days/2026-10-17.md. sich entscheiden accepted without requiring für; mitnehmen (#23) and mitbringen (#111) accepted semantically without fabricated nehmen/bringen recall.

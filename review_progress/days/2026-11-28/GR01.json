@@ -18,7 +18,7 @@
   "prompts": [
     {
       "exercise_id": "2026-11-28-S01-GR01-E01",
-      "prompt_ar": "المدرس بيشوف راجل.",
+      "prompt_en": "The teacher sees a man.",
       "reference": {
         "sentence": "Der Lehrer sieht einen Mann.",
         "accept_natural_equivalents": true
@@ -69,7 +69,7 @@
     },
     {
       "exercise_id": "2026-11-28-S01-GR01-E02",
-      "prompt_ar": "أنا بساعد أخويا.",
+      "prompt_en": "I'm helping my brother.",
       "reference": {
         "sentence": "Ich helfe meinem Bruder.",
         "accept_natural_equivalents": true
@@ -111,7 +111,7 @@
     },
     {
       "exercise_id": "2026-11-28-S01-GR01-E03",
-      "prompt_ar": "هي بتديني مفتاح العربية.",
+      "prompt_en": "She gives me the car key.",
       "reference": {
         "sentence": "Sie gibt mir den Autoschlüssel.",
         "accept_natural_equivalents": true
@@ -156,7 +156,7 @@
     },
     {
       "exercise_id": "2026-11-28-S01-GR01-E04",
-      "prompt_ar": "الكتاب بتاع أبويا موجود على الترابيزة. (استخدم Genitiv للملكية)",
+      "prompt_en": "My father’s book is on the table.",
       "reference": {
         "sentence": "Das Buch meines Vaters liegt auf dem Tisch.",
         "accept_natural_equivalents": true
@@ -206,7 +206,7 @@
     },
     {
       "exercise_id": "2026-11-28-S01-GR01-E05",
-      "prompt_ar": "أنا بشتري هدية لنفسي.",
+      "prompt_en": "I'm going to buy a present.",
       "reference": {
         "sentence": "Ich kaufe mir ein Geschenk.",
         "accept_natural_equivalents": true

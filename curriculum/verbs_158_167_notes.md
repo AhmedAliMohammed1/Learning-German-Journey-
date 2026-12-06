@@ -2,74 +2,74 @@
 
 Teaching references only; all ten introduced/unassessed. No independent practice/mastery from these examples.
 
-**158. leihen —يسلّف حاجة / يستعير حسب التركيب**
+**158. leihen —Turns something up / Borrowed by composition**
 
 - Präsens: ich leihe; du leihst; er leiht.
 - Perfekt: hat geliehen.
-- Example: **Ich leihe meinem Bruder das Buch.** = أنا بسلّف أخويا الكتاب.
+- Example: **Ich leihe meinem Bruder das Buch.** = I'm handing my brother the book.
 - Usage: Dat person + Akk thing for lending; sich(Dat) etwas(Akk) leihen for borrowing; strong geliehen, no separable prefix.
 
-**159. zurückbringen —يرجّع حاجة بأنه يوصلها**
+**159. zurückbringen —bring back**
 
 - Präsens: ich bringe ... zurück; er bringt ... zurück.
 - Perfekt: hat zurückgebracht.
-- Example: **Ich bringe meiner Schwester das Buch zurück.** = أنا برجع لأختي الكتاب وبوصله لها.
+- Example: **Ich bringe meiner Schwester das Buch zurück.** = I'm back to my sister's book and his compass.
 - Usage: separable; Dat person + Akk thing; return by bringing, distinct from returning by sending.
 
-**160. zurückschicken —يرجّع حاجة بالبريد أو بإرسالها**
+**160. zurückschicken —send back**
 
 - Präsens: ich schicke ... zurück; er schickt ... zurück.
 - Perfekt: hat zurückgeschickt.
-- Example: **Ich schicke die Jacke zurück.** = أنا برجع الجاكيت عن طريق إرساله.
+- Example: **Ich schicke die Jacke zurück.** = I'm returning the jacket by sending it.
 - Usage: separable; Akk thing; optional Dat recipient; zurück + geschickt.
 
-**161. aufbewahren —يحتفظ بحاجة ويحافظ عليها لوقت لاحق**
+**161. aufbewahren —keep or store**
 
 - Präsens: ich bewahre ... auf; er bewahrt ... auf.
 - Perfekt: hat aufbewahrt.
-- Example: **Ich bewahre die Quittung auf.** = أنا بحتفظ بالإيصال.
+- Example: **Ich bewahre die Quittung auf.** = I keep the receipt.
 - Usage: separable auf-, inseparable be- base: aufbewahrt without extra ge; Akk thing.
 
-**162. erhalten —يتلقى / يستلم**
+**162. erhalten —Received / Received.**
 
 - Präsens: ich erhalte; du erhältst; er erhält.
 - Perfekt: hat erhalten.
-- Example: **Ich erhalte eine Bestätigung.** = أنا بتلقى تأكيد.
+- Example: **Ich erhalte eine Bestätigung.** = I'm being assured.
 - Usage: inseparable er-; no ge; Akk; receiving sense selected, synonym of known bekommen but a new verified lemma.
 
-**163. bestätigen —يؤكد**
+**163. bestätigen —confirm**
 
 - Präsens: ich bestätige; er bestätigt.
 - Perfekt: hat bestätigt.
-- Example: **Ich bestätige den Termin.** = أنا بأكد الموعد.
+- Example: **Ich bestätige den Termin.** = I'm on time.
 - Usage: inseparable be-; no ge; Akk; contrast noun die Bestätigung already registered.
 
-**164. benachrichtigen —يبلّغ / يخطر حد**
+**164. benachrichtigen —Report / Someone comes to mind.**
 
 - Präsens: ich benachrichtige; er benachrichtigt.
 - Perfekt: hat benachrichtigt.
-- Example: **Ich benachrichtige meinen Kollegen.** = أنا ببلّغ زميلي.
+- Example: **Ich benachrichtige meinen Kollegen.** = I'm informing my colleague.
 - Usage: inseparable be-; no ge; Akk person, optional über + Akk topic.
 
-**165. nachfragen —يستفسر / يسأل للتوضيح أو المتابعة**
+**165. nachfragen —Explain / Asking for clarification or follow-up.**
 
 - Präsens: ich frage ... nach; er fragt ... nach.
 - Perfekt: hat nachgefragt.
-- Example: **Ich frage beim Kundendienst nach.** = أنا بستفسر عند خدمة العملاء.
+- Example: **Ich frage beim Kundendienst nach.** = I'll be inquired when serving agents.
 - Usage: separable; bei + Dat person/office, nach + Dat topic when specified; beim = bei dem.
 
-**166. nachschauen —يراجع / يدوّر على معلومة عشان يتأكد**
+**166. nachschauen —Check / He's turning on a tip to make sure.**
 
 - Präsens: ich schaue ... nach; er schaut ... nach.
 - Perfekt: hat nachgeschaut.
-- Example: **Ich schaue in der Anleitung nach.** = أنا براجع في دليل التعليمات.
+- Example: **Ich schaue in der Anleitung nach.** = I'm reviewing the instruction manual.
 - Usage: separable; consult/check information; in + Dat for reference location.
 
-**167. sich kümmern um —يهتم بـ / يتولّى مسؤولية حاجة**
+**167. sich kümmern um —He cares about / He takes responsibility for something.**
 
 - Präsens: ich kümmere mich um; er kümmert sich um.
 - Perfekt: hat sich gekümmert.
-- Example: **Ich kümmere mich um das Problem.** = أنا بتولّى الاهتمام بالمشكلة.
+- Example: **Ich kümmere mich um das Problem.** = I'm taking care of the problem.
 - Usage: reflexive Akk mich/dich/sich etc; um + Akk target; regular gekümmert.
 
 ### Important distinctions
@@ -80,6 +80,6 @@ Teaching references only; all ten introduced/unassessed. No independent practice
 - nachfragen = ask/inquire; nachschauen = look/check information, e.g. in a manual. All ten selected senses form Perfekt with haben.
 - V183 der Kundendienst /die Kundendienste = customer service/department(s); service activity itself normally singular. beim=bei dem.
 
-First unanswered exercise2026-10-17-S04-E01 (Perfekt): «أختي استفسرت عند خدمة العملاء امبارح، وبعد كده بعتت رسالة لزميلها.» No exercise-specific German model shown.
+First unanswered exercise2026-10-17-S04-E01 (Perfekt): «My sister inquired at the customer service yesterday, and then I sold a message to her colleague.» No exercise-specific German model shown.
 
 Sources checked: [leihen](https://www.duden.de/rechtschreibung/leihen), [erhalten](https://www.duden.de/konjugation/erhalten), [benachrichtigen](https://www.duden.de/rechtschreibung/benachrichtigen), [sich kümmern](https://www.duden.de/rechtschreibung/kuemmern), [Kundendienst](https://www.duden.de/rechtschreibung/Kundendienst).

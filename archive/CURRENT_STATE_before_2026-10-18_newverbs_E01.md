@@ -2,7 +2,7 @@
 
 Day **open**, active **2026-10-18-S01**, continuing batch **158–167** and activity **2026-10-17-S04-A01** fromOct17. Oct17-S04 paused on calendar rollover; Oct17 day remains unclosed.
 
-**Exact next unanswered 2026-10-18-S01-E01 —Präsens:** «أخويا بيأكد الموعد، وبعد كده بيبلّغ زميله.» No full German model. New163 bestätigt/164 benachrichtigt; den Termin and **seinen Kollegen Akk** after benachrichtigen (contrast old schicken+Dat); danach V2, brother subject.
+**Exact next unanswered 2026-10-18-S01-E01 —Präsens:** «My brother confirms the date, and then he's reporting his colleague.» No full German model. New163 bestätigt/164 benachrichtigt; den Termin and **seinen Kollegen Akk** after benachrichtigen (contrast old schicken+Dat); danach V2, brother subject.
 
 **Latest actual answer** to original 2026-10-17-S04-E01, receivedOct18 in 2026-10-18-S01: `Meine Schwester hat gestern beim Kundendienst nachgefragt, danach hat sie ihrem Kollegen eine Nachricht geschickt`. Fully independent correct, no hint. Optional punctuation `Meine Schwester hat gestern beim Kundendienst nachgefragt. Danach hat sie ihrem Kollegen eine Nachricht geschickt.`. All Perfekt, recipient/case and V2/subject dimensions correct. Original ID and actual date preserved, not double counted.
 

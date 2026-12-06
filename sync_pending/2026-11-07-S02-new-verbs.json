@@ -10,70 +10,70 @@
     {
       "id": 261,
       "infinitive": "verbieten",
-      "meaning_ar": "يمنع",
+      "meaning_en": "Stop.",
       "present": "ich verbiete; er verbietet",
       "perfekt": "hat verboten"
     },
     {
       "id": 262,
       "infinitive": "überlegen",
-      "meaning_ar": "يفكّر كويس قبل ما يقرر",
+      "meaning_en": "consider",
       "present": "ich überlege",
       "perfekt": "hat überlegt"
     },
     {
       "id": 263,
       "infinitive": "zurückrufen",
-      "meaning_ar": "يردّ على مكالمة",
+      "meaning_en": "He's answering a call.",
       "present": "ich rufe zurück",
       "perfekt": "hat zurückgerufen"
     },
     {
       "id": 264,
       "infinitive": "vorhaben",
-      "meaning_ar": "ناوي يعمل حاجة",
+      "meaning_en": "Nawi's doing something.",
       "present": "ich habe vor",
       "perfekt": "hat vorgehabt"
     },
     {
       "id": 265,
       "infinitive": "auffallen",
-      "meaning_ar": "يلفت نظر حد",
+      "meaning_en": "It's a person's point.",
       "present": "es fällt mir auf",
       "perfekt": "ist aufgefallen"
     },
     {
       "id": 266,
       "infinitive": "ausgehen",
-      "meaning_ar": "يخرج يتفسح",
+      "meaning_en": "Get out.",
       "present": "ich gehe aus",
       "perfekt": "ist ausgegangen"
     },
     {
       "id": 267,
       "infinitive": "sich melden",
-      "meaning_ar": "يتواصل أو يرد",
+      "meaning_en": "Communicating or responding",
       "present": "ich melde mich",
       "perfekt": "hat sich gemeldet"
     },
     {
       "id": 268,
       "infinitive": "behalten",
-      "meaning_ar": "يحتفظ بحاجة",
+      "meaning_en": "He keeps needing.",
       "present": "ich behalte",
       "perfekt": "hat behalten"
     },
     {
       "id": 269,
       "infinitive": "einfallen",
-      "meaning_ar": "فكرة تيجي في باله",
+      "meaning_en": "Teji's idea is in his mind.",
       "present": "mir fällt etwas ein",
       "perfekt": "ist eingefallen"
     },
     {
       "id": 270,
       "infinitive": "sich konzentrieren",
-      "meaning_ar": "يركز",
+      "meaning_en": "Focus.",
       "present": "ich konzentriere mich",
       "perfekt": "hat sich konzentriert"
     }

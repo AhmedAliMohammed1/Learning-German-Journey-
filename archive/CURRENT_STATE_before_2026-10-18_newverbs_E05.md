@@ -2,7 +2,7 @@
 
 Day open, active **2026-10-18-S01**, same batch158–167/activity2026-10-17-S04-A01. Oct17 day unclosed/sourceS04 paused on rollover.
 
-**Exact next unanswered 2026-10-18-S01-E05 —Perfekt:** «أختي راجعت دليل التعليمات امبارح، ورجّعت الجاكيت بالبريد.» No German model. New166nachschauen/160zurückschicken with embedded und order; accept shared subject/auxiliary.
+**Exact next unanswered 2026-10-18-S01-E05 —Perfekt:** «My sister checked the instruction manual yesterday, and I rescheduled the jacket by mail.» No German model. New166nachschauen/160zurückschicken with embedded und order; accept shared subject/auxiliary.
 
 Latest18-S01-E04: hat erhalten, es and intended er correct; und hat er -> und er hat; aufbewahret -> aufbewahrt. New161/162 now practicing Perfekt,161 needs participle repair.158/159 practicing present,163/164 both tenses,165 Perfekt; remaining160/166/167 unassessed. M32 weak, M08/M34 improving with correct object/subject evidence; M28 stable unchanged. Counts167/183/42,1today; no mastery/audio/isolated-recall changes. Oct19 queues and all older pending retained.
 

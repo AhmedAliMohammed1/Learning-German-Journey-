@@ -2,7 +2,7 @@
 
 Day open, active **2026-10-18-S01**, same batch158–167/activity2026-10-17-S04-A01. Oct17 day unclosed/sourceS04 paused on rollover.
 
-**Exact next unanswered 2026-10-18-S01-E11 —Präsens:** «أنا بستفسر عند خدمة العملاء، وأختي بتحتفظ بالإيصال.» No German model.165 frage...nach/beim Kundendienst and161 bewahrt...auf/die Quittung unassessed in present; different subjects ich/sister.
+**Exact next unanswered 2026-10-18-S01-E11 —Präsens:** «I'll be inquired at the customer service, and my sister keeps the receipt.» No German model.165 frage...nach/beim Kundendienst and161 bewahrt...auf/die Quittung unassessed in present; different subjects ich/sister.
 
 Latest18-S01-E10: das Buch/heute, schaut...nach and und subject-first order correct. erhaltet -> erhält for meine Schwester; er -> sie to preserve sister; source frame in der Anleitung still missing.162/166 present now practicing with form/actor/frame dimensions separate. M34 improving with fresh actor error and streak reset, prior successes retained; M32 improving, M28 stable/M08 improving unchanged. Counts167/183/42,1today; all old pending/Oct19 queues/isolated/audio states retained, no mastery.
 

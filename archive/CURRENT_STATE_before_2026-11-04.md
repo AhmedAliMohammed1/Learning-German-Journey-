@@ -12,7 +12,7 @@ User requested all work saved and no more lessons today. The FINAL chosen set of
 
 # LATEST handoff — Nov02 S02 new verbs #231–240 introduced (4→2)
 
-Learner switched from Konjunktiv II E08 (paused) to ten important everyday NEW verbs, after auditing existing 230 rows: #231 ausleihen, #232 überprüfen, #233 zurückrufen, #234 abheben, #235 einzahlen, #236 verschlafen, #237 ausprobieren, #238 mitteilen, #239 wegbringen, #240 sich erkundigen nach. Presented Arabic meanings, Präsens, Perfekt, and real-life examples. Introduced only, **no learner attempts**. Now 240 introduced verbs/200 vocabulary. First new-verb exercise pending: «امبارح كنت عايز أسحب فلوس من البنك، بس اكتشفت إن رصيدي مش كفاية.» Previous E08, B15 and all older pending preserved. Day remains OPEN. Structured progress.json still needs reconciliation.
+Learner switched from Konjunktiv II E08 (paused) to ten important everyday NEW verbs, after auditing existing 230 rows: #231 ausleihen, #232 überprüfen, #233 zurückrufen, #234 abheben, #235 einzahlen, #236 verschlafen, #237 ausprobieren, #238 mitteilen, #239 wegbringen, #240 sich erkundigen nach. Presented Arabic meanings, Präsens, Perfekt, and real-life examples. Introduced only, **no learner attempts**. Now 240 introduced verbs/200 vocabulary. First new-verb exercise pending: «Yesterday I wanted to draw money from the bank, but I figured my balance wasn't enough.» Previous E08, B15 and all older pending preserved. Day remains OPEN. Structured progress.json still needs reconciliation.
 
 ---
 
@@ -48,19 +48,19 @@ Konjunktiv II E03: learner independently wrote `Ich würde nach München fahren,
 
 # Nov02 S02 E02 graded — hypothetical condition needs hätte
 
-Raw answer: `Ich würde gern ein neues Auto kaufen, wenn ich das genug Geld habe`. Natural correction: `Ich würde gern ein neues Auto kaufen, wenn ich genug Geld hätte.` Correct independent würde + kaufen, adjective `ein neues Auto`, and weil/wenn verb-final structure. Repairs: no `das` with `genug Geld`; use Konjunktiv II `hätte` for hypothetical possession. E03 unattempted: «أنا كنت هسافر ميونخ لو كان عندي وقت أكتر.» Keep B15 recall paused at 140/162. Full evidence in days/2026-11-02.md. Structured progress.json not yet reconciled.
+Raw answer: `Ich würde gern ein neues Auto kaufen, wenn ich das genug Geld habe`. Natural correction: `Ich würde gern ein neues Auto kaufen, wenn ich genug Geld hätte.` Correct independent würde + kaufen, adjective `ein neues Auto`, and weil/wenn verb-final structure. Repairs: no `das` with `genug Geld`; use Konjunktiv II `hätte` for hypothetical possession. E03 unattempted: «I was traveling Munich if I had more time.» Keep B15 recall paused at 140/162. Full evidence in days/2026-11-02.md. Structured progress.json not yet reconciled.
 
 ---
 
 # Nov02 S02 E01 graded: würde correct, weil subject omitted
 
-Learner: `Ich würde gern in Deutschland arbeiten, weil eine gute chance dort habe`. Correction: `Ich würde gern in Deutschland arbeiten, weil ich dort gute Chancen habe.` Next E02: «أنا كنت أحب أشتري عربية جديدة، لو كان معايا فلوس كفاية.» See days/2026-11-02.md. B15 paused at 140/162. Structured progress.json pending synchronization.
+Learner: `Ich würde gern in Deutschland arbeiten, weil eine gute chance dort habe`. Correction: `Ich würde gern in Deutschland arbeiten, weil ich dort gute Chancen habe.` Next E02: «I'd love to buy a new Arab, if I had enough money.» See days/2026-11-02.md. B15 paused at 140/162. Structured progress.json pending synchronization.
 
 ---
 
 # LATEST handoff — Nov02 S02: new grammar Konjunktiv II introduced; E01 pending
 
-After selecting main menu 4→1, learner received first new lesson on **Konjunktiv II: würde + Infinitiv**, audited absent from the grammar topic map. Examples and complete würde conjugation explained in Egyptian Arabic; topic only **introduced**, not practiced/mastered. New session 2026-11-02-S02; pending first sentence 2026-11-02-S02-E01: «أنا كنت أحب أشتغل في ألمانيا، لأن عندي فرص كويسة هناك.» Wait for independently typed full sentence before correcting or giving answer model. Old isolated recall B15 paused at 140/162 with 22 unseen; no day closure. 230 verbs/200 vocab/63 documented sessions. Large progress.json still stale and should be reconciled from dated logs.
+After selecting main menu 4→1, learner received first new lesson on **Konjunktiv II: würde + Infinitiv**, audited absent from the grammar topic map. Examples and complete würde conjugation explained in Egyptian Arabic; topic only **introduced**, not practiced/mastered. New session 2026-11-02-S02; pending first sentence 2026-11-02-S02-E01: «I used to like working in Germany, because I have a good chance there.» Wait for independently typed full sentence before correcting or giving answer model. Old isolated recall B15 paused at 140/162 with 22 unseen; no day closure. 230 verbs/200 vocab/63 documented sessions. Large progress.json still stale and should be reconciled from dated logs.
 
 ---
 
@@ -132,13 +132,13 @@ First-pass original pool **50/162 tested, 112 untested**: cumulatively **44 exac
 
 # LATEST handoff — Oct28 S02 A02 ACTIVE: broader everyday verbs221–230
 
-Learner corrected household-heavy selection, asking important broadly useful daily verbs never taught before. Full220/199 inventories and prior logs audited. New221–230: lassen, passieren, reichen, halten, erwarten, sich verabreden, reden, sich wünschen, genießen, sich interessieren für. Present/Perfekt/examples/usage taught; zero learner attempts. V200 die Meinung/die Meinungen. Counts230 introduced verbs/200 registered vocabulary/60 sessions. Same S02; A01 household lesson paused,E01 preserved; IDs211–220 retained. New A02 active, first pending 2026-10-28-S02-E02 Perfekt: «امبارح أختي اتفقت مع أخويا على مقابلة، وبعد كده اتكلمت معاه عن رأيه.». No full exercise model yet. Old recall40/162 paused and all historical pending retained. Preference saved in LEARNING_PROFILE.md/progress.json. Read newest day event.
+Learner corrected household-heavy selection, asking important broadly useful daily verbs never taught before. Full220/199 inventories and prior logs audited. New221–230: lassen, passieren, reichen, halten, erwarten, sich verabreden, reden, sich wünschen, genießen, sich interessieren für. Present/Perfekt/examples/usage taught; zero learner attempts. V200 die Meinung/die Meinungen. Counts230 introduced verbs/200 registered vocabulary/60 sessions. Same S02; A01 household lesson paused,E01 preserved; IDs211–220 retained. New A02 active, first pending 2026-10-28-S02-E02 Perfekt: «Yesterday my sister agreed with my brother to meet, and then I spoke to him about his opinion.». No full exercise model yet. Old recall40/162 paused and all historical pending retained. Preference saved in LEARNING_PROFILE.md/progress.json. Read newest day event.
 
 ---
 
 # LATEST handoff — Oct28 S02 ACTIVE: household verbs211–220
 
-Explicit menu4→2. Full210/198 inventories and prior teaching logs audited before introducing aufschließen, abschließen, einräumen, ausräumen, wegwerfen, aufheben, bügeln, wischen, abwaschen, abtrocknen, with Präsens/Perfekt/examples/usage. New V199 die Spülmaschine/die Spülmaschinen. Now220 introduced verbs/199 registered vocabulary/60 documented sessions, not mastery. Day OPEN, session 2026-10-28-S02, activity 2026-10-28-S02-A01. Next unanswered 2026-10-28-S02-E01 Perfekt: «أختي فضّت غسالة الأطباق امبارح، وبعد كده نشّفت الكوبايات.». No full exercise model shown; await independent answer. Previous S01 recall40/162 PAUSED,122 unseen, B05 and retries retained; every historical prompt preserved. Approx70%new/30%embedded review; no audio assessed. Read progress.json and latest day session.
+Explicit menu4→2. Full210/198 inventories and prior teaching logs audited before introducing aufschließen, abschließen, einräumen, ausräumen, wegwerfen, aufheben, bügeln, wischen, abwaschen, abtrocknen, with Präsens/Perfekt/examples/usage. New V199 die Spülmaschine/die Spülmaschinen. Now220 introduced verbs/199 registered vocabulary/60 documented sessions, not mastery. Day OPEN, session 2026-10-28-S02, activity 2026-10-28-S02-A01. Next unanswered 2026-10-28-S02-E01 Perfekt: «My sister broke the dishwasher last night, and then that's how she spread the coke.». No full exercise model shown; await independent answer. Previous S01 recall40/162 PAUSED,122 unseen, B05 and retries retained; every historical prompt preserved. Approx70%new/30%embedded review; no audio assessed. Read progress.json and latest day session.
 
 ---
 
@@ -180,13 +180,13 @@ Learner requested all uncertain verbs including new FIRST. Isolated Arabic→Ger
 
 # Current learner state — 2026-10-28 S01 ACTIVE
 
-Explicit selection 2 → 4: history-wide unresolved written sentence/grammar review, rotating early/middle/recent material and both Präsens and Perfekt. Day OPEN; session 2026-10-28-S01; activity 2026-10-28-S01-A01. **210 introduced verbs / 198 registered vocabulary / 59 documented sessions**, no mastery claim. New V198 die Ermäßigung / die Ermäßigungen, تخفيض / خصم, introduced with teacher example, no learner attempts. First pending 2026-10-28-S01-E01 (Perfekt): «أختي سلّفتني الكتاب امبارح، وبعد كده أنا رجّعته لها.». No answer/model shown. Focus leihen/explicit mir, return pronoun es ihr; later rotate cases, subordinate order, separable zu and recent reflexive/Dativ verbs. Prior Oct27 S02 PAUSED, day remains OPEN, E01 preserved along with all older work. No audio assessment. Local save; remote verification pending.
+Explicit selection 2 → 4: history-wide unresolved written sentence/grammar review, rotating early/middle/recent material and both Präsens and Perfekt. Day OPEN; session 2026-10-28-S01; activity 2026-10-28-S01-A01. **210 introduced verbs / 198 registered vocabulary / 59 documented sessions**, no mastery claim. New V198 die Ermäßigung / die Ermäßigungen, Reduction / A discount, introduced with teacher example, no learner attempts. First pending 2026-10-28-S01-E01 (Perfekt): «My sister gave me the book yesterday, and then that's how I brought it back.». No answer/model shown. Focus leihen/explicit mir, return pronoun es ihr; later rotate cases, subordinate order, separable zu and recent reflexive/Dativ verbs. Prior Oct27 S02 PAUSED, day remains OPEN, E01 preserved along with all older work. No audio assessment. Local save; remote verification pending.
 
 ---
 
 # Current learner state — 2026-10-27 S02 ACTIVE (10 new daily verbs)
 
-User chose menu 4 → 2 and explicitly requested 10 genuinely new, useful everyday verbs. Audited 200 registered verbs and 196 registered vocabulary entries for duplicates. New verbs #201–210: **dauern, passen, gehören, bedeuten, sich freuen, klappen, schaffen, aufpassen, anprobieren, sich fühlen**. Each has Präsens, Perfekt, usage/example and Egyptian Arabic meaning in `curriculum/verbs.md` and `days/2026-10-27.md`. New V197 **die Größe / die Größen**. Totals: **210 introduced verbs and 197 registered vocabulary**, not mastery. Day OPEN. New session **2026-10-27-S02**, activity **2026-10-27-S02-A01** ACTIVE. Next unanswered E01 (Perfekt, full German sentence): «أختي جرّبت الجاكيت امبارح، لكن للأسف الجاكيت ما كانش مناسب ليها.». No model German answer shown, so wait for independent learner attempt. Earlier S01 149 batch grading + umsteigen still saved; nine-item retest optional and all older prompts preserved. Next progression ~70% new verbs 30% old grammar.
+User chose menu 4 → 2 and explicitly requested 10 genuinely new, useful everyday verbs. Audited 200 registered verbs and 196 registered vocabulary entries for duplicates. New verbs #201–210: **dauern, passen, gehören, bedeuten, sich freuen, klappen, schaffen, aufpassen, anprobieren, sich fühlen**. Each has Präsens, Perfekt, usage/example and Egyptian Arabic meaning in `curriculum/verbs.md` and `days/2026-10-27.md`. New V197 **die Größe / die Größen**. Totals: **210 introduced verbs and 197 registered vocabulary**, not mastery. Day OPEN. New session **2026-10-27-S02**, activity **2026-10-27-S02-A01** ACTIVE. Next unanswered E01 (Perfekt, full German sentence): «My sister tried the jacket yesterday, but unfortunately the jacket wasn't good for her.». No model German answer shown, so wait for independent learner attempt. Earlier S01 149 batch grading + umsteigen still saved; nine-item retest optional and all older prompts preserved. Next progression ~70% new verbs 30% old grammar.
 
 ---
 

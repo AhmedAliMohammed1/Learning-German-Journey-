@@ -1,21 +1,21 @@
 # German Journey
 
-سجلّ مذاكرة الألماني وتمارين الترجمة والمراجعة بالمصري.
+German study record, translation and revision exercises.
 
-**آخر يوم مذاكرة ٤ نوفمبر ٢٠٢٦** · ٢٦٠ فعل اتشرحوا · ٢٠٢ مدخل مفردات · ٦٧ جلسة موثّقة
+**Last memory day, November 4, 20266.** · 260 did. Explain · 202 Entrance Entrance Entry · 67 documented meetings
 
-اقرأ [START_HERE.md](START_HERE.md) قبل ما تبدأ، وشوف [نقطة الاستكمال](CURRENT_STATE.md) و[سجلّ التقدّم](progress.json).
+Read [START_HERE.md](START_HERE.md) Before you start, tattoos [Completion point](CURRENT_STATE.md) And...[Progress log](progress.json).
 
-| اختيار | النشاط |
+| Selection | Activity |
 | --- | --- |
-| 1 | مراجعة شاملة |
-| 2 | مراجعة مركّزة |
-| 3 | استكمال الجلسة السابقة |
-| 4 | بداية يوم مذاكرة جديد |
-| 5 | عرض التقدّم |
-| 6 | التحدّث |
-| 7 | المحادثة |
-| 8 | القراءة |
-| 9 | الاستماع |
+| 1 | Comprehensive audit |
+| 2 | Focused audit |
+| 3 | Update of the previous meeting |
+| 4 | Starting a new day of study |
+| 5 | Presentation |
+| 6 | Talk |
+| 7 | Talk |
+| 8 | Reading |
+| 9 | Listen |
 
-[الأفعال](curriculum/verbs.md) · [المفردات](curriculum/vocabulary.md) · [القواعد](curriculum/grammar.md) · [الأيام](days/) · [فحص المستودع](REPOSITORY_HEALTH.md)
+[Acts](curriculum/verbs.md) · [Uniforms](curriculum/vocabulary.md) · [Rules](curriculum/grammar.md) · [Days](days/) · [Warehouse check](REPOSITORY_HEALTH.md)

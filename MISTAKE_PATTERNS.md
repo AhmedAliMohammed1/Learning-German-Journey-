@@ -11,7 +11,7 @@ The **live, canonical pattern statuses** are in `progress.json.mistake_patterns`
 
 - **Weak now:** **M32** (word order after `und`); **M34** (preserve intended subject in follow-up clause).
 - **Improving:** **M08** (`ihn/sie/es`) and **M28** (V2 after fronted phrase). **Stable:** **M13** Genitiv adjective ending.
-- **S02-E01:** learner `sei` is a written typo for `sie`, not proven wrong grammatical case. `dem Kollegen` is valid Dativ but `ihrem Kollegen` is necessary for `لزميلها`.
+- **S02-E01:** learner `sei` is a written typo for `sie`, not proven wrong grammatical case. `dem Kollegen` is valid Dativ but `ihrem Kollegen` is necessary for `For her colleague`.
 - See `CURRENT_STATE.md` for the exact current exercise and `days/2026-10-13.md` for actual responses.
 
 ---
@@ -525,13 +525,13 @@ S03-E13: fresh correct erlauben Perfekt and Dativ meiner Schwester. Feminine Mei
 ## 2026-10-13 final handoff after E02 — M08 evidence
 - Persisted Oct13 S01-E02 independent result into progress.json: correct 'hat erstellt', 'hat eingefügt', 'in die Datei', but missing direct Akk pronoun 'sie' for die Kopie in second clause. Counts as another fresh M08 pronoun omission, not failure of Perfekt or preposition.
 - E01 had 'in der Datei' instead of 'in die Datei' for insertion; E02 correct in die Datei is positive same-session repair, not delayed mastery. Further independent retests due under review queue.
-- Status: Oct13 S01 paused for new-chat transition, not day close. Next E03 exact Arabic: أختي بتختار المرفق، وبعد كده بتضيفه للرسالة. For that sentence test masculine accusative ihn (der Anhang) and Dativ der Nachricht, as well as separable verbs.
+- Status: Oct13 S01 paused for new-chat transition, not day close. Next E03 exact Arabic: My sister selects the attachment and then adds it to the message. For that sentence test masculine accusative ihn (der Anhang) and Dativ der Nachricht, as well as separable verbs.
 - Existing error pattern IDs M08 and directional two-way-preposition category retained. No invented pronunciation or oral evidence.
 
 ## 2026-10-13 S02-E01 — typo versus grammar
 - Raw: `Gestern hat meine Schwester die Bestätigung geprüft, danach hat sie sei dem Kollegen geschickt`. Natural: `Gestern hat meine Schwester die Bestätigung geprüft. Danach hat sie sie ihrem Kollegen geschickt.`.
 - **sei → sie** is plausibly a spelling/metathesis slip, not established incorrect feminine case/gender; no new M08 grammar-error count. Delayed fresh check remains appropriate.
-- **dem Kollegen** has correct Dativ and weak masculine -n; however intended **لزميلها** requires possessive **ihrem Kollegen**. Preserve this as a semantic/possessive issue, not a Dativ failure.
+- **dem Kollegen** has correct Dativ and weak masculine -n; however intended **For her colleague.** requires possessive **ihrem Kollegen**. Preserve this as a semantic/possessive issue, not a Dativ failure.
 - Correct independent Perfekt of prüfen/schicken and main V2; full sentence still needed correction.
 
 ## 2026-10-13 S02-E02–E04 final written checkpoint and pause
@@ -583,7 +583,7 @@ S03-E13: fresh correct erlauben Perfekt and Dativ meiner Schwester. Feminine Mei
 - `Das ist das Kind, das die Anleitung list` → `Das ist das Kind, das die Anleitung liest.`. Correct neuter das and clause-final position. list→liest is a written present-form repair, not a relative-pronoun error, failed infinitive recall or assessed pronunciation. Retest fresh liest context later, dueOct18. No new grammar-error pattern/status change from this single occurrence.
 
 ## 2026-10-17 S03-E05 —possessive meaning, correct case
-- `Nimm bitte den Reisepass mit!` → `Nimm bitte deinen Reisepass mit!` to retain «جواز سفرك». Den is correct masculine Akkusativ but lacks requested possession; do not record a false Akk/Dat or imperative error. nimm...mit independently correct. Existing M-pattern statuses unchanged; embed a later possessive-fidelity check.
+- `Nimm bitte den Reisepass mit!` → `Nimm bitte deinen Reisepass mit!` to retain «Your passport». Den is correct masculine Akkusativ but lacks requested possession; do not record a false Akk/Dat or imperative error. nimm...mit independently correct. Existing M-pattern statuses unchanged; embed a later possessive-fidelity check.
 
 ## 2026-10-17 S03-E06 —Dativ correct, plural imperative repair
 - `Hilft meinem Bruder bitte !` → `Helft meinem Bruder bitte!`. M02 fresh correct meinem Bruder after helfen; keep improving. Final bitte valid. ihr imperative Helft differs from third-singular hilft and du Hilf; no new case error or pronunciation inference.
@@ -639,7 +639,7 @@ S03-E13: fresh correct erlauben Perfekt and Dativ meiner Schwester. Feminine Mei
 - Source-frame repair repeated, target queue dueOct20. Correct verb forms/order/subject retained separately; no invented generalized case or gender failure.
 
 ## 2026-10-19-S01-E06 —participle repair, recipient/order unresolved
-- Both geliehen and zurückgebracht independently correct in fresh same-session transfer after E01 correction; not delayed retention for newly repaired geliehen. First clause omits explicit mir (سلّفني); bare das Buch geliehen can suggest borrowed rather than intended lent to me. Return es and ihm correctly selected, neutral unstressed order es ihm rather than ihm es. Place pronouns before heute naturally. danach habe ich is valid V2 and meaningful sequence; accept as alternative to und, no conjunction error. No model/hint for E06; prior E01 feedback known. No audio/global mastery.
+- Both geliehen and zurückgebracht independently correct in fresh same-session transfer after E01 correction; not delayed retention for newly repaired geliehen. First clause omits explicit mir (Turn me in); bare das Buch geliehen can suggest borrowed rather than intended lent to me. Return es and ihm correctly selected, neutral unstressed order es ihm rather than ihm es. Place pronouns before heute naturally. danach habe ich is valid V2 and meaningful sequence; accept as alternative to und, no conjunction error. No model/hint for E06; prior E01 feedback known. No audio/global mastery.
 - Preserve correct pronoun identities and verb forms separately from omitted mir and es ihm ordering. Recipient/order retestsOct20; no invented M08 gender failure.
 
 ## 2026-10-19-S02-E01 —correct new structure, lexical/case repair
@@ -647,7 +647,7 @@ S03-E13: fresh correct erlauben Perfekt and Dativ meiner Schwester. Feminine Mei
 - New grammar structure independently correct; M02 case error separate. Fresh separable E02 pending.
 
 ## 2026-10-19-S02-E02 answered 2026-10-20 —separable zu and noun gender
-- Correct ohne choice, omitted shared subject, comma and main läuft conjugation. zu mitnehmen -> mitzunehmen (separable mit+zu+nehmen); den Ladekabel -> das Ladekabel, neuter Akk. läuft valid walking reading of broad Arabic بيمشي; geht preferred intended leaving sense, not blanket lexical failure and not independent gehen evidence. New main dateOct20, original exercise ID preserved. No model/hint/audio.
+- Correct ohne choice, omitted shared subject, comma and main läuft conjugation. zu mitnehmen -> mitzunehmen (separable mit+zu+nehmen); den Ladekabel -> das Ladekabel, neuter Akk. läuft valid walking reading of broad Arabic Walking; geht preferred intended leaving sense, not blanket lexical failure and not independent gehen evidence. New main dateOct20, original exercise ID preserved. No model/hint/audio.
 - Previously correct Ladekabel uses retained. No false laufen conjugation or isolated mitnehmen recall failure. Grammar queueOct21; supported next variant flagged.
 
 ## 2026-10-20-S01-E01 —supported separable-zu success

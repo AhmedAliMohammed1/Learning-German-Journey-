@@ -8,7 +8,7 @@
   "prompts": [
     {
       "exercise_id": "2026-11-29-S01-GR03-E01",
-      "prompt_ar": "أنا عايز أتكلم مع الزميل اللي اشتغلت معاه امبارح.",
+      "prompt_en": "I want to talk to the colleague I worked with yesterday.",
       "reference": {
         "sentence": "Ich möchte mit dem Kollegen sprechen, mit dem ich gestern gearbeitet habe."
       },
@@ -43,7 +43,7 @@
     },
     {
       "exercise_id": "2026-11-29-S01-GR03-E02",
-      "prompt_ar": "المستندات اللي المدير طلبها مني مهمة جدًا.",
+      "prompt_en": "The documents that the boss asked me for are very important.",
       "reference": {
         "sentence": "Die Unterlagen, um die mich der Chef gebeten hat, sind sehr wichtig."
       },
@@ -78,7 +78,7 @@
     },
     {
       "exercise_id": "2026-11-29-S01-GR03-E03",
-      "prompt_ar": "أنا بحاول أفتكر الاجتماع اللي شاركت فيه الأسبوع اللي فات.",
+      "prompt_en": "I try to remember the meeting I attended last week.",
       "reference": {
         "sentence": "Ich versuche, mich an die Besprechung zu erinnern, an der ich letzte Woche teilgenommen habe."
       },
@@ -113,7 +113,7 @@
     },
     {
       "exercise_id": "2026-11-29-S01-GR03-E04",
-      "prompt_ar": "أنا قررت أراجع التقرير اللي اتكلمنا عنه امبارح وأحاول أصحح الأخطاء قبل ما أبعته للمدير، علشان أقدر أثبت له إني قادر أتحمل المسؤولية.",
+      "prompt_en": "I decided to review the report we talked about yesterday and try to correct the mistakes before sending it to the boss to prove that I can take responsibility.",
       "reference": {
         "sentence": "Ich habe mich entschieden, den Bericht, über den wir gestern gesprochen haben, zu überprüfen und zu versuchen, die Fehler zu korrigieren, bevor ich ihn dem Chef schicke, um ihm beweisen zu können, dass ich Verantwortung übernehmen kann."
       },
@@ -148,7 +148,7 @@
     },
     {
       "exercise_id": "2026-11-29-S01-GR03-E05",
-      "prompt_ar": "أنا اكتشفت إن صاحبي نسي يتصل بالموظفة اللي كان مستني رد منها، ولذلك قررت أساعده يجهز المستندات اللي محتاج يقدمها، علشان يقدر يحقق هدفه من غير ما يضطر يأجل الموعد.",
+      "prompt_en": "I noticed that my friend forgot to call the clerk from whom he was expecting a reply, so I decided to help him prepare the paperwork that he has to submit so that he can achieve his goal without having to postpone the deadline.",
       "reference": {
         "sentence": "Ich habe festgestellt, dass mein Freund vergessen hat, die Sachbearbeiterin anzurufen, von der er eine Antwort erwartet hat. Deshalb habe ich mich entschieden, ihm zu helfen, die Unterlagen vorzubereiten, die er einreichen muss, damit er sein Ziel erreichen kann, ohne den Termin verschieben zu müssen."
       },
@@ -183,7 +183,7 @@
       "audit_notes": [
         {
           "date": "2026-12-01",
-          "learner_clarification": "المستندات الي محتاج يقدمها مش الي لازم يقدمها",
+          "learner_clarification": "The documents that need to be submitted are not necessary.",
           "note": "Learner correctly distinguishes need from obligation. Semantic choice brauchen acknowledged; original infinitive placement remains incorrect. Natural alternatives include die er noch einreichen muss (contextual necessity), die er einzureichen hat (obligation), or die er für die Einreichung benötigt (different meaning: needs for submission). Affirmative brauchen + zu is restricted and bare die er einzureichen braucht is stylistically marked; do not require it. Preserve original assessment and clarify semantic nuance."
         }
       ]

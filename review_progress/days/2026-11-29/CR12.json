@@ -4,12 +4,12 @@
   "date": "2026-11-29",
   "mode": "isolated_recall",
   "status": "graded",
-  "instructions": "Arabic to German; for nouns include article and plural where applicable; other entries use canonical form. If unknown write مش فاكر.",
+  "instructions": "Arabic to German; for nouns include article and plural where applicable; other entries use canonical form. If unknown write I don't remember.",
   "prompts": [
     {
       "exercise_id": "2026-11-29-S01-CR12-E01",
       "item_id": "V358",
-      "prompt_ar": "الميرمية (عشبة عطرية للشاي)",
+      "prompt_en": "The mermaid (A fragrance for tea)",
       "reference": {
         "german": "der Salbei",
         "plural_or_reference": "normalerweise kein Plural; botanisch: die Salbeien"
@@ -20,7 +20,7 @@
       ],
       "status": "skipped",
       "kind": "first_pass",
-      "learner_answer_raw": "مش مهم",
+      "learner_answer_raw": "It doesn't matter.",
       "assessment_date": "2026-11-29",
       "hint_used": false,
       "results": {
@@ -46,7 +46,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR12-E02",
       "item_id": "V084",
-      "prompt_ar": "الكنيسة",
+      "prompt_en": "church",
       "reference": {
         "german": "die Kirche",
         "plural_or_reference": "die Kirchen"
@@ -85,7 +85,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR12-E03",
       "item_id": "V336",
-      "prompt_ar": "الذراع / الدراع",
+      "prompt_en": "arm",
       "reference": {
         "german": "der Arm",
         "plural_or_reference": "die Arme; Dativ Plural: den Armen"
@@ -124,7 +124,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR12-E04",
       "item_id": "V306",
-      "prompt_ar": "أستراليا",
+      "prompt_en": "Australia",
       "reference": {
         "german": "Australien",
         "plural_or_reference": "—"
@@ -157,7 +157,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR12-E05",
       "item_id": "V022",
-      "prompt_ar": "التفاحة",
+      "prompt_en": "apple",
       "reference": {
         "german": "der Apfel",
         "plural_or_reference": "die Äpfel"
@@ -196,7 +196,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR12-E06",
       "item_id": "V090",
-      "prompt_ar": "عام / متاح للجمهور (مثل موقف سيارات عام)",
+      "prompt_en": "public / Available publicly (Like a public parking lot)",
       "reference": {
         "german": "öffentlich",
         "plural_or_reference": "—"
@@ -229,7 +229,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR12-E07",
       "item_id": "V016",
-      "prompt_ar": "اللغة الألمانية",
+      "prompt_en": "German",
       "reference": {
         "german": "Deutsch",
         "plural_or_reference": "—"
@@ -262,7 +262,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR12-E08",
       "item_id": "V196",
-      "prompt_ar": "ضعيف",
+      "prompt_en": "weak",
       "reference": {
         "german": "schwach",
         "plural_or_reference": "—"
@@ -295,7 +295,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR12-E09",
       "item_id": "V032",
-      "prompt_ar": "كل يوم",
+      "prompt_en": "every day",
       "reference": {
         "german": "jeden Tag",
         "plural_or_reference": "—"
@@ -328,7 +328,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR12-E10",
       "item_id": "V303",
-      "prompt_ar": "مطربة / مغنية",
+      "prompt_en": "female singer",
       "reference": {
         "german": "die Sängerin",
         "plural_or_reference": "die Sängerinnen"
@@ -340,7 +340,7 @@
       ],
       "status": "graded",
       "kind": "first_pass",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-29",
       "hint_used": false,
       "results": {

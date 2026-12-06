@@ -1,24 +1,24 @@
-# Imperativ — شرح شامل بالمصري
+# Imperativ — A comprehensive explanation of Egypt
 
-اتقدّم يوم 2026-10-17 في نفس جلسة S03، نشاط A02، بطلب صريح من المتعلم. الشرح والأمثلة مرجع تعليمي، مش إجابات أو دليل إتقان. جمل الوصل S03-E04 محفوظة من غير إجابة.
+I'm getting ahead of myself 2026-10-17 At the same meeting S03Activity A02At the express request of the learner,. Explaining and examples are educational references, no answers or a provenance. The line S03-E04 Keeped unanswered.
 
-**Imperativ** هو صيغة الطلب المباشر: أمر، طلب، نصيحة أو تعليمات. الاختيار الأول هو مين اللي بتكلمه: du لشخص بينك وبينه تعامل غير رسمي، ihr لمجموعة غير رسمية، Sie لشخص أو مجموعة باحترام. نفس الصيغة للمذكر والمؤنث.
+**Imperativ** It's the direct demand formula: Order, request, advice or instructions. The first choice is Min who spoke: du For someone between you and him, unofficially, ihr Informal group, Sie To a person or group with respect. Same version as male and female.
 
-| المخاطَب | التكوين الأساسي | مثال |
+| The kidnappers | Basic composition | Example |
 | --- | --- | --- |
-| du | أصل الأمر، عادة من غير الضمير | Komm bitte morgen! — تعالى بكرة من فضلك |
-| ihr | تصريف ihr في الحاضر، من غير ihr | Kommt bitte morgen! — تعالوا بكرة من فضلكم |
-| Sie | صيغة الفعل المناسبة + Sie | Kommen Sie bitte morgen! — حضرتك/حضراتكم تعالوا بكرة |
+| du | The point is, normally, unscrupulous | Komm bitte morgen! — Come tomorrow, please |
+| ihr | Management ihr At present, who is not ihr | Kommt bitte morgen! — Come tomorrow, please |
+| Sie | Appropriate formulation of the act + Sie | Kommen Sie bitte morgen! — Your Honor./Your boys, come tomorrow |
 
-مع du/ihr الضمير غالبًا محذوف؛ ممكن يظهر بعد الفعل للتأكيد: Mach du das! مع Sie لازم تكتبه، بحرف S كبير. الفعل المصرف بيبدأ جملة الأمر عادة، وممكن bitte تسبقه. علامة ! شائعة، لكن النقطة ممكنة خصوصًا في الطلب الهادئ.
+With du/ihr Conscience is often deleted; it can appear after the act to confirm: Mach du das! With Sie You have to write it down, with a letter S Big. The bank act usually starts, and it's possible bitte Precede it. Mark ! Common, but the point is particularly possible in the quiet demand.
 
-**du والأفعال المنتظمة:** machen → Mach!؛ lernen → Lern!؛ kommen → Komm!؛ gehen → Geh! غالبًا ممكن النهاية -e: Mach/Mache، Geh/Gehe. الصيغة القصيرة شائعة في الكلام، ومن غير apostrophe. دي قاعدة صرف، مش حذف حرفين من أي تصريف du بشكل آلي.
+**du And regular acts:** machen → Mach!I'm sorry lernen → Lern!I'm sorry kommen → Komm!I'm sorry gehen → Geh! It's probably over -e: Mach/Mache- What? Geh/Gehe. The short version is common in words, and it's not apostrophe. That's a pure rule. No letters from any discharge du Automatic.
 
-**النهاية -e:** الصيغ الآمنة المعتادة مع -t/-d: Arbeite!، Warte!، Antworte! ومع فتح: Öffne!؛ بعض مجموعات السواكن محتاجة -e للنطق. في أفعال -eln/-ern شوف الصيغة نفسها: Wechsle!، Erinnere dich!، Speichere! لفعل wechseln توجد Wechsel! وWechsele! وWechsle!؛ ماتحسبش البدائل الصحيحة غلط.
+**The end -e:** The usual safe formulas with -t/-d: Arbeite!- What? Warte!- What? Antworte! And with the opening: Öffne!Some of the park groups need it -e To speak. In action -eln/-ern Smell the same: Wechsle!- What? Erinnere dich!- What? Speichere! To do wechseln There Wechsel! And...Wechsele! And...Wechsle!What you think is the right alternatives is wrong.
 
-**تغيير e إلى i/ie في du بيستمر في الأمر:**
+**Change e To i/ie In du Keep it going:**
 
-| الفعل المعروف | du أمر | ihr أمر | Sie طلب محترم |
+| The known act | du Order | ihr Order | Sie Respectful request |
 | --- | --- | --- | --- |
 | lesen | Lies! | Lest! | Lesen Sie! |
 | sehen | Sieh! | Seht! | Sehen Sie! |
@@ -30,59 +30,59 @@
 | treffen | Triff! | Trefft! | Treffen Sie! |
 | empfehlen | Empfiehl! | Empfehlt! | Empfehlen Sie! |
 
-بعد تغيير e→i/ie ما بنضيفش -e: Lies مش Liese، Hilf مش Hilfe. er liest = هو بيقرأ؛ Lies! = اقرأ. الحالتين مش نفس التصريف، وList مش الكتابة المقصودة لأي واحدة منهم.
+After a change e→i/ie What we add -e: Lies I'm not Liese- What? Hilf I'm not Hilfe. er liest = He reads; Lies! = Read. Either way, it's not the same discharge,List It's not meant for any of them.
 
-**الـUmlaut زي a→ä وau→äu ما بيتنقلش لأمر du:** du fährst → Fahr!، du schläfst → Schlaf!، du läufst → Lauf!، du trägst → Trag!، du fängst an → Fang an! لكن التغيير اللي أصلًا جزء من كتابة الفعل مش بنمسحه عشوائي: öffnen → Öffne!، lösen → Lös(e)!.
+**The...Umlaut Like a→ä And...au→äu What's going on with something du:** du fährst → Fahr!- What? du schläfst → Schlaf!- What? du läufst → Lauf!- What? du trägst → Trag!- What? du fängst an → Fang an! But the change that was originally part of the writing of the act is not randomly wiped out: öffnen → Öffne!- What? lösen → Lös(e)!.
 
-**ihr:** خد تصريف ihr نفسه واحذف الضمير: ihr arbeitet → Arbeitet!؛ ihr lest → Lest!؛ ihr helft → Helft!؛ ihr nehmt → Nehmt! مافيش إضافة -en ولا استخدام صيغة du بدل ihr.
+**ihr:** Take a discharge ihr Same. Delete the conscience: ihr arbeitet → Arbeitet!I'm sorry ihr lest → Lest!I'm sorry ihr helft → Helft!I'm sorry ihr nehmt → Nehmt! What's going on? -en Not to use a formula du Allowance ihr.
 
-**Sie:** Lesen Sie bitte die Anleitung. مع فعل عادي الصيغة بتشبه المصدر، لكن الفعل مصرف في التركيب والضمير لازم. Kommen Sie morgen? سؤال؛ Kommen Sie morgen! طلب. النبرة والسياق والترقيم بيفرقوا.
+**Sie:** Lesen Sie bitte die Anleitung. With a normal act, the formula is like a source, but the act is a bank in structure and conscience. Kommen Sie morgen? Question; Kommen Sie morgen! Request. The tone, the context, and the number, they split up.
 
-**sein وhaben:**
+**sein And...haben:**
 
-| الفعل | du | ihr | Sie |
+| Act | du | ihr | Sie |
 | --- | --- | --- | --- |
 | sein | Sei! | Seid! | Seien Sie! |
 | haben | Hab!/Habe! | Habt! | Haben Sie! |
 
-Sei bitte morgen zu Hause! = خليك في البيت بكرة من فضلك. Hab Geduld! = اصبر. Seid غير seid في الحاضر في الوظيفة، لكن الكتابة واحدة. في الطلب المحترم اختار Seien Sie، مش Sein Sie.
+Sei bitte morgen zu Hause! = Stay home tomorrow, please. Hab Geduld! = Hold on. Seid Unh-unh seid At present, in the job, but writing is one. In a respectable request, he chose Seien SieI'm not Sein Sie.
 
-**الأفعال المنفصلة:** الجزء المصرف في الأول والجزء المنفصل في الآخر: Ruf meinen Bruder an!؛ Räumt die Wohnung auf!؛ Schalten Sie das Licht aus!؛ Zieh die Jacke an! حتى لما الجملة تبدأ بأداة طلب bitte، انفصال الفعل بيستمر. الأفعال غير المنفصلة بتفضل كلمة واحدة: Erklär mir die Regel!؛ Bezahl die Rechnung!؛ Vergiss den Termin nicht!.
+**Separate acts:** The bank part's first and the separate part in the other: Ruf meinen Bruder an!I'm sorry Räumt die Wohnung auf!I'm sorry Schalten Sie das Licht aus!I'm sorry Zieh die Jacke an! Even for what sentence begins with a request device bitteThe break-up of the act continues. Unsegregated acts prefer one word: Erklär mir die Regel!I'm sorry Bezahl die Rechnung!I'm sorry Vergiss den Termin nicht!.
 
-**الأفعال الانعكاسية:** الضمير الانعكاسي ما بيتحذفش مع ضمير الفاعل:
+**Reflective acts:** Conscience is what's been deleted with the conscience of the perpetrator:
 
-| المخاطَب | مثال |
+| The kidnappers | Example |
 | --- | --- |
 | du | Setz dich! |
 | ihr | Setzt euch! |
 | Sie | Setzen Sie sich! |
 
-في الأمثلة دي dich/euch/sich في Akkusativ. لو الضمير Dativ بيتغير: Kauf dir einen Kaffee!؛ Kauft euch einen Kaffee!؛ Kaufen Sie sich einen Kaffee! يعني اشتري/اشتروا لنفسكم قهوة. حالة الضمير من تركيب الفعل والمفعول، مش من كونه أمر. Entschuldige dich bei deinem Kollegen! مثال على فعل انعكاسي وحرف جر معروفين.
+In these examples dich/euch/sich In Akkusativ. If it's a conscience Dativ Changes: Kauf dir einen Kaffee!I'm sorry Kauft euch einen Kaffee!I'm sorry Kaufen Sie sich einen Kaffee! I mean, buy./Buy yourself a coffee. Conscientious state of the installation of the act and its effect, not an order. Entschuldige dich bei deinem Kollegen! An example of a reversal act and a well-known gram.
 
-**النفي:** نفس صيغة الأمر ومعاها nicht، ومكانها حسب الجزء اللي بتنفيه: Komm nicht!؛ Lösch die Datei nicht!؛ Ruf mich nicht an! الجزء المنفصل هنا بعد nicht. مع اسم غير محدد ممكن kein: Kauf kein Auto! = ماتشتريش عربية. ماتحوّلش النهي تلقائيًا إلى nicht + المصدر، وماتحفظش إن nicht لازم آخر كلمة دائمًا.
+**Negative:** The same formula and the same nichtIt's where it's located, depending on the part you're denying: Komm nicht!I'm sorry Lösch die Datei nicht!I'm sorry Ruf mich nicht an! The separate part is here yet nicht. With an unspecified name possible kein: Kauf kein Auto! = What you buy is an Arab. The end is automatically transformed into nicht + The source, what are you keeping in mind? nicht Last word always needs to be.
 
-**الحالات وحروف الجر ما بتتغيرش بسبب الأمر:** Hilf deinem Bruder! = helfen + Dativ؛ Warte auf den Bus! = warten auf + Akk؛ Gib deiner Schwester das Buch! = شخص Dativ وشيء Akk؛ Gib es ihr! ضمير الشيء قبل ضمير الشخص في الترتيب المحايد. Setz dich auf den Stuhl! وجهة Akk، مقابل Sitz auf dem Stuhl! مكان ثابت Dativ.
+**Cases and trawlers don't change because of the order:** Hilf deinem Bruder! = helfen + DativI'm sorry Warte auf den Bus! = warten auf + AkkI'm sorry Gib deiner Schwester das Buch! = Someone Dativ And something AkkI'm sorry Gib es ihr! The conscience of the thing before the conscience of the person in the neutral order. Setz dich auf den Stuhl! A destination AkkFor, uh Sitz auf dem Stuhl! Steady place Dativ.
 
-**التلطيف ودرجة الرسمية:** bitte = من فضلك، وممكن أول الجملة أو وسطها: Bitte öffnen Sie die Tür. / Öffnen Sie bitte die Tür. / Öffnen Sie die Tür bitte. النبرة تفرق. mal في طلب زي Schick mir mal die Datei بتخلي الطلب عفوي، ومش معناها الحرفي مرة هنا. doch في Hilf mir doch! ممكن تشجّع أو تلح، ومش مهذبة تلقائيًا؛ السياق والنبرة مهمين. طلب ألطف بصيغة سؤال: Könnten Sie mir bitte helfen?، وهو تركيب سؤال مهذب، مش تصريف أمر للفعل können. بنستخدم الفعل الأساسي في الأمر بدل اختراع أمر عادي لـkönnen/müssen/dürfen.
+**Placing and formalization:** bitte = Please, and the first sentence or the middle of it: Bitte öffnen Sie die Tür. / Öffnen Sie bitte die Tür. / Öffnen Sie die Tür bitte. The tone splits. mal At a request like Schick mir mal die Datei Give up the request, spontaneously, and it's never literally meant to be here. doch In Hilf mir doch! It can be encouraged, salted, spontaneously polite; context and tone are important. Asking nicer in question: Könnten Sie mir bitte helfen?It's a polite question. It's not a matter of fact können. We use the basic act of it instead of inventing something normal for...können/müssen/dürfen.
 
-**wir = يلا نعمل:** Gehen wir! = يلا نمشي؛ Fangen wir an! = يلا نبدأ. الفعل قبل wir والضمير موجود. نحويًا ده اقتراح شامل للمتكلم والمخاطبين، ويتدرس مع الأمر العملي، لكن مش نفس تصريف du/ihr الصرفي. مفيش جدول أمر يومي عادي لـich/er/sie/es؛ للتوجيه بخصوص شخص تالت ممكن Mein Bruder soll kommen، وهي جملة modal وليست نفس صيغة الأمر.
+**wir = We don't work:** Gehen wir! = Let's not walk Fangen wir an! = Let's go. Act before wir And the conscience exists. This is a comprehensive proposal for speakers and speakers, and he's studying with the practical order, but it's not the same du/ihr Exchange. No regular daily order schedule.ich/er/sie/esFor guidance on a person who's next possible Mein Bruder soll kommenWhich is a sentence modal It's not the same.
 
-**تعليمات عامة بالمصدر:** Nicht einsteigen! = ممنوع الركوب، Bitte warten! = يُرجى الانتظار. ده مصدر مستخدم كتعليمات عامة، مش صيغة du العادية. لذلك صيغة Nicht + المصدر في لافتة ما تنفعش كقاعدة تكوين لكل أمر مباشر. غالبًا بنكوّن الأمر من الحاضر، وبيطلب فعل يحصل دلوقتي أو بعدين؛ فيه تراكيب نادرة متقدمة باسم Imperativ Perfekt للتأكيد على اكتمال فعل عند وقت لاحق، وتراكيب Passiv محدودة للسياقات الأدبية/التمني. دي ظواهر جانبية، مش أمر في الماضي بنسرد بيه حدث انتهى.
+**General instructions to the source:** Nicht einsteigen! = No ride, no ride Bitte warten! = Please wait. That's a source used as general instructions, not a formula du Regular. That's a formula Nicht + The source in a sign is refreshing as a rule of formation for each direct order. Mostly from the present, and by ordering an act that happens now or two, it has a rare and advanced passengership in the name of the future Imperativ Perfekt To confirm the completion of a job at a later time, and a telescope Passiv Limited literary contexts/Wish. These are side events, not in the past.
 
-**سياق فيه جملة فرعية:** Ruf mich an, wenn du zu Hause bist! الأمر Ruf ... an هو الجملة الرئيسية؛ bist في آخر الجملة الفرعية بسبب wenn. وجود جملة فرعية ما بيحوّلش فعل الأمر نفسه إلى آخر الجملة الرئيسية.
+**Context with sub-item:** Ruf mich an, wenn du zu Hause bist! It's Ruf ... an Is the main sentence; bist Last sentence because wenn. The existence of a sub-letter that would turn the same thing into the last sentence.
 
-**طريقة تكوين أي طلب:** حدّد du/ihr/Sie؛ اختار صيغة الفعل واستثناءه؛ شوف هل منفصل أو انعكاسي؛ ضيف المفاعيل بحالاتها المعتادة؛ حط النفي/bitte حسب المعنى. الأمثلة مرجع؛ التدريب يتدرج على الصور دي، والتقييم يتفصل لكل بُعد.
+**Method of formation of any request:** Someone du/ihr/SieHe chose the wording and the exception of the act; whether it was separate or reversal; the guest of the oppressors in their usual cases; the exile./bitte By definition. Examples are reference; training is included in these images; evaluation is detailed for each dimension.
 
-أول تطبيق، من غير نموذج ألماني للتمرين: **قول لصاحبك الواحد: «من فضلك خد جواز سفرك معاك.»** معرفه في السجل: 2026-10-17-S03-E05. لا إجابة حتى إصدار الشرح.
+First application, not a German model of practice: **Say to your one-man: «Please take your passport.»** ID'd in the record: 2026-10-17-S03-E05. No answer until the explanation is issued.
 
-مراجع التحقق:
+Verification auditor:
 - [IDS: Imperativ](https://grammis.ids-mannheim.de/terminologie/104)
 - [IDS: Formenbestand](https://grammis.ids-mannheim.de/systematische-grammatik/1275)
-- [IDS: e/i مقابل Umlaut](https://grammis.ids-mannheim.de/kontrastive-grammatik/3566)
-- [Goethe: Imperativ وموضع الفعل](https://www.goethe.de/ins/de/de/m/prf/grm.html)
-- [IDS: صيغ Sie وwir](https://grammis.ids-mannheim.de/systematische-grammatik/290)
+- [IDS: e/i For what? Umlaut](https://grammis.ids-mannheim.de/kontrastive-grammatik/3566)
+- [Goethe: Imperativ And the position of the act](https://www.goethe.de/ins/de/de/m/prf/grm.html)
+- [IDS: Forms Sie And...wir](https://grammis.ids-mannheim.de/systematische-grammatik/290)
 - [Duden: Bildung des Imperativs](https://www.duden.de/sprachwissen/sprachratgeber/Bildung-des-Imperativs)
 - [Duden: wechseln](https://www.duden.de/konjugation/wechseln)
 - [Duden: haben](https://www.duden.de/konjugation/haben_Hilfsverb)
-- [IDS: الأمر في الجملة المركبة](https://grammis.ids-mannheim.de/systematische-grammatik/389)
-- [IDS: الصيغ المتقدمة النادرة](https://grammis.ids-mannheim.de/systematische-grammatik/4560)
+- [IDS: It's in the composite sentence](https://grammis.ids-mannheim.de/systematische-grammatik/389)
+- [IDS: The rare advanced formulas](https://grammis.ids-mannheim.de/systematische-grammatik/4560)

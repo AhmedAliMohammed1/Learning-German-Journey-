@@ -16,6 +16,6 @@ Day OPEN, active **2026-10-23-S02**, activity **2026-10-23-S02-A01**. Explicit m
 
 **Latest E07:** `Meine Schwester hat sich gestern gebeeilt, danach hat sie sich zu Hause ausgeruht` → `Meine Schwester hat sich gestern beeilt, danach hat sie sich zu Hause ausgeruht.`.
 
-**Next unanswered 2026-10-23-S02-E08 —Perfekt:** «أخويا صحي بدري امبارح، وبعد كده صحّى أخته.» No model. Diagnostic2; at most3–5then progression.
+**Next unanswered 2026-10-23-S02-E08 —Perfekt:** «My brother was healthy yesterday, and then his sister woke up.» No model. Diagnostic2; at most3–5then progression.
 
 Previous Oct23-S01 während practice paused on explicit topic switch; original **2026-10-22-S02-E02** unanswered and deferred unchanged. Oct22/21 and all older open days stay open. All recall retries,132 Perfekt forms, sentence prompts and dated retests preserved. Latest teaching and plan in days/2026-10-23.md and progress.json.

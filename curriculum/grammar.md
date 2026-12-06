@@ -2,78 +2,78 @@
 
 ## Quick reference — Personalpronomen, Reflexivpronomen und die vier Fälle (2026-11-15)
 
-**المفتاح:** Nominativ = مين اللي بيعمل الفعل؟ (Subjekt)؛ Akkusativ = مين/إيه اللي وقع عليه الفعل مباشرة؟ (Wen/was?)؛ Dativ = لمين/لصالح مين؟ (Wem?)؛ Genitiv = بتاع مين؟ (Wessen?)، وكمان بعد حروف جر وأفعال معيّنة. **الفعل/حرف الجر هو اللي بيحدد الحالة أحيانًا، مش الترجمة العربية لوحدها.**
+**key:** Nominativ = Who does the act? (Subjekt)I'm sorry Akkusativ = Min./What's the direct impact of the act? (Wen/was?)I'm sorry Dativ = Amen./For Maine? (Wem?)I'm sorry Genitiv = Min? (Wessen?)And as far as the letters of action are concerned,. **Act/It's the one that determines the situation sometimes, the English translation is not alone.**
 
-### 1) Personalpronomen — الضمائر الشخصية في الأربع حالات
+### 1) Personalpronomen — Personal enclaves in four cases
 
-| Nominativ (فاعل) | Akkusativ (مفعول مباشر) | Dativ (مفعول غير مباشر) | Genitiv (نادر للضمائر الشخصية) | المعنى |
+| Nominativ (Activate) | Akkusativ (Direct effect) | Dativ (Indirect) | Genitiv (A rare personal enclosure) | Meaning |
 | --- | --- | --- | --- | --- |
-| **ich** | **mich** | **mir** | meiner | أنا / إياي / لي |
-| **du** | **dich** | **dir** | deiner | إنت / إياك / لك |
-| **er** | **ihn** | **ihm** | seiner | هو / إياه / له |
-| **sie** | **sie** | **ihr** | ihrer | هي / إياها / لها |
-| **es** | **es** | **ihm** | seiner | هو/هي لشيء محايد |
-| **wir** | **uns** | **uns** | unser | إحنا / لينا |
-| **ihr** | **euch** | **euch** | euer | إنتوا / ليكوا |
-| **sie** (جمع) | **sie** | **ihnen** | ihrer | هم / لهم |
-| **Sie** (حضرتك/حضراتكم) | **Sie** | **Ihnen** | Ihrer | حضرتك / لحضرتك |
+| **ich** | **mich** | **mir** | meiner | I / Hey / Me |
+| **du** | **dich** | **dir** | deiner | You / Don't / For you |
+| **er** | **ihn** | **ihm** | seiner | Him / That's it / For him |
+| **sie** | **sie** | **ihr** | ihrer | Hey / That's it / For her |
+| **es** | **es** | **ihm** | seiner | Him./It's neutral |
+| **wir** | **uns** | **uns** | unser | Us / Lena |
+| **ihr** | **euch** | **euch** | euer | Hey! / Lekow! |
+| **sie** (Collection) | **sie** | **ihnen** | ihrer | Hmm / For them |
+| **Sie** (Your Honor./Yours) | **Sie** | **Ihnen** | Ihrer | Your Honor / Your Honor |
 
-**مهم:** Genitiv في الجدول ده أشكال *الضمائر الشخصية المستقلة*، وهي نادرة في الكلام العادي: مثل \`Wir gedenken seiner.\` = إحنا بنحيي ذكراه. ده **مش نفس جدول ضمائر الملكية** \`mein/dein/sein\`. للتعبير عن الملكية العادية بنقول \`mein Buch\` أو \`das Buch meines Bruders\`، ومش \`meiner Buch\`.
+**important:** Genitiv In the table, these are forms *Independent personal enclaves*And it's rare in ordinary words: Like \`Wir gedenken seiner.\` = We salute his memory. This **It's not the same table as the royal curves.** \`mein/dein/sein\`. To express ordinary property, we say \`mein Buch\` Or \`das Buch meines Bruders\`And snuffy \`meiner Buch\`.
 
-أمثلة للحالات:
-- \`Ich sehe **dich**.\` = أنا شايفك (**Akkusativ**؛ \`sehen\` بياخد Akk.).
-- \`Du hilfst **mir**.\` = إنت بتساعدني (**Dativ**؛ \`helfen\` بياخد Dat.).
-- \`Ich gebe **dir** **das Buch**.\` = أنا بديك الكتاب (**dir** Dativ، **das Buch** Akkusativ).
-- \`Er kennt **mich**.\` = هو يعرفني (Akk.).
-- \`Er antwortet **mir**.\` = هو بيرد عليّا (Dat.).
+Examples of cases:
+- \`Ich sehe **dich**.\` = I'm your tea (**Akkusativ**I'm sorry \`sehen\` Here Akk.).
+- \`Du hilfst **mir**.\` = You're helping me (**Dativ**I'm sorry \`helfen\` Here Dat.).
+- \`Ich gebe **dir** **das Buch**.\` = I got the book (**dir** Dativ- What? **das Buch** Akkusativ).
+- \`Er kennt **mich**.\` = He knows me (Akk.).
+- \`Er antwortet **mir**.\` = He's Bird Ali (Dat.).
 
-### 2) Reflexivpronomen — الضمائر الانعكاسية: mich ولا mir؟
+### 2) Reflexivpronomen — Reflective enclaves: mich No mir- What?
 
-| الفاعل | Reflexiv Akkusativ | Reflexiv Dativ |
+| The guy | Reflexiv Akkusativ | Reflexiv Dativ |
 | --- | --- | --- |
 | ich | **mich** | **mir** |
 | du | **dich** | **dir** |
 | er | **sich** | **sich** |
-| sie (هي) | **sich** | **sich** |
+| sie (Hey) | **sich** | **sich** |
 | es | **sich** | **sich** |
 | wir | **uns** | **uns** |
 | ihr | **euch** | **euch** |
-| sie (هم) | **sich** | **sich** |
-| Sie (حضرتك) | **sich** | **sich** |
+| sie (Hmm) | **sich** | **sich** |
+| Sie (Your Honor) | **sich** | **sich** |
 
-**ملاحظات:** \`sich\` مش مخصوص لـich؛ مع ich بنقول **mich أو mir** حسب الـKasus. مفيش جدول شائع منفصل لـ **Reflexiv Genitiv** في الاستعمال العادي. نفس \`mich/mir\` ممكن يكون ضمير شخصي عادي أو انعكاسي؛ بنعرف من رجوعه للفاعل.
+**Observations:** \`sich\` It's not special.ichWith ich Say, **mich Or mir** Depends.Kasus. There's a common separate schedule for **Reflexiv Genitiv** In normal use. Same \`mich/mir\` Could be a normal personal conscience or a reflection, we know who's coming back to the reactor.
 
-- **Reflexiv Akkusativ**: \`Ich wasche **mich**.\` = أنا بغسل نفسي؛ \`Du erinnerst **dich** an den Termin.\` = إنت بتفتكر المعاد؛ \`Er freut **sich**.\` = هو مبسوط.
-- **Reflexiv Dativ**: \`Ich wasche **mir** die Hände.\` = أنا بغسل إيدي؛ \`Du kaufst **dir** ein Buch.\` = إنت بتشتري لنفسك كتاب؛ \`Er zieht **sich** die Jacke an.\` = هو بيلبس الجاكيت لنفسه (في الجملة دي \`sich\` = Dativ).
-- **القاعدة العملية للمبتدئين:** لما يكون فيه عضو جسم/حاجة تانية واخدة الـAkkusativ، الضمير الانعكاسي غالبًا بيكون **Dativ**: \`Ich putze mir die Zähne.\` (\`die Zähne\` Akk., \`mir\` Dat.). لكن لازم تحفظ **الفعل مع حالته**؛ مش قاعدة تنفع لكل الأفعال.
-- **مقارنة مباشرة:** \`Ich wasche mich.\` = بغسل نفسي؛ \`Ich wasche mir das Gesicht.\` = بغسل وشي. \`Ich ziehe mich an.\` = بلبس هدومي؛ \`Ich ziehe mir eine Jacke an.\` = بلبس جاكيت.
-- **Reflexiv + حرف جر:** \`Ich interessiere mich **für** Deutsch.\` = أنا مهتم بالألماني (für + Akk.)؛ \`Ich beschäftige mich **mit** Deutsch.\` = أنا منشغل بالألماني (mit + Dat.). الحالة اللي بعد حرف الجر حاجة، وحالة الضمير الانعكاسي حاجة تانية.
+- **Reflexiv Akkusativ**: \`Ich wasche **mich**.\` = I'm washing myself \`Du erinnerst **dich** an den Termin.\` = You're missing the return \`Er freut **sich**.\` = He's on the line.
+- **Reflexiv Dativ**: \`Ich wasche **mir** die Hände.\` = I'm washing Eddie \`Du kaufst **dir** ein Buch.\` = You buy yourself a book \`Er zieht **sich** die Jacke an.\` = He's wearing a jacket for himself (In that sentence \`sich\` = Dativ).
+- **Operational base for starters:** Why is it a body member?/Something else and take the...AkkusativConscience is often **Dativ**: \`Ich putze mir die Zähne.\` (\`die Zähne\` Akk., \`mir\` Dat.). But you have to keep it **Act with his condition.**There's no rule for all acts.
+- **Direct comparison:** \`Ich wasche mich.\` = By washing myself; \`Ich wasche mir das Gesicht.\` = Wash and snitch. \`Ich ziehe mich an.\` = With a hydrated wear; \`Ich ziehe mir eine Jacke an.\` = I'm wearing a jacket.
+- **Reflexiv + A jar:** \`Ich interessiere mich **für** Deutsch.\` = I'm interested in German (für + Akk.)I'm sorry \`Ich beschäftige mich **mit** Deutsch.\` = I'm busy in German (mit + Dat.). The situation after the trajectory is something, and the state of the impeccable conscience is something else.
 
-### 3) Bestimmter Artikel — أدوات التعريف (der/die/das)
+### 3) Bestimmter Artikel — Definition tools (der/die/das)
 
-| Kasus | Maskulin (مذكر) | Feminin (مؤنث) | Neutrum (محايد) | Plural (جمع) |
+| Kasus | Maskulin (Male) | Feminin (Female) | Neutrum (neutral) | Plural (Collection) |
 | --- | --- | --- | --- | --- |
 | **Nominativ** | **der** Mann | **die** Frau | **das** Kind | **die** Kinder |
 | **Akkusativ** | **den** Mann | **die** Frau | **das** Kind | **die** Kinder |
 | **Dativ** | **dem** Mann | **der** Frau | **dem** Kind | **den** Kindern |
 | **Genitiv** | **des** Mannes | **der** Frau | **des** Kindes | **der** Kinder |
 
-**احفظ:** المذكر في Akk يتغيّر **der → den**؛ وفي Dativ: **dem/der/dem/den**؛ وفي Genitiv: **des/der/des/der**. في Dativ Plural غالبًا نضيف **-n** للاسم نفسه لو ينفع: \`mit den Kindern\`؛ لكن \`mit den Autos\` من غير -n إضافية. في Genitiv مفرد مذكر/محايد غالبًا الاسم بياخد \`-s/-es\`: \`des Mannes\`, \`des Kindes\`.
+**Keep it:** Memorial in Akk It changes **der → den**And Dativ: **dem/der/dem/den**And Genitiv: **des/der/des/der**. In Dativ Plural We probably add **-n** Same name if it works: \`mit den Kindern\`But \`mit den Autos\` Unlike -n Additional. In Genitiv Male/Very neutral. Name's probably taken \`-s/-es\`: \`des Mannes\`, \`des Kindes\`.
 
-### 4) Unbestimmter Artikel — أدوات النكرة (ein/eine)
+### 4) Unbestimmter Artikel — Denial tools (ein/eine)
 
 | Kasus | Maskulin | Feminin | Neutrum | Plural |
 | --- | --- | --- | --- | --- |
-| **Nominativ** | **ein** Mann | **eine** Frau | **ein** Kind | — (مفيش جمع لـein) |
+| **Nominativ** | **ein** Mann | **eine** Frau | **ein** Kind | — (A collector.ein) |
 | **Akkusativ** | **einen** Mann | **eine** Frau | **ein** Kind | — |
 | **Dativ** | **einem** Mann | **einer** Frau | **einem** Kind | — |
 | **Genitiv** | **eines** Mannes | **einer** Frau | **eines** Kindes | — |
 
-\`Ich sehe **einen Mann**.\` = أنا شايف راجل؛ \`Ich helfe **einer Frau**.\` = أنا بساعد ست؛ \`Das Auto **eines Mannes**.\` = عربية راجل.
+\`Ich sehe **einen Mann**.\` = I'm Shave Rajel \`Ich helfe **einer Frau**.\` = I'm helping six \`Das Auto **eines Mannes**.\` = A man's Arab.
 
 ### 5) Negativartikel und Possessivartikel — kein + mein/dein...
 
-**نفس النهايات الأساسية** لـ \`kein-\` وكلمات الملكية قبل الاسم: \`mein-\`, \`dein-\`, \`sein-\`, \`ihr-\`, \`sein-\`, \`unser-\`, \`euer-\`, \`ihr-\`, \`Ihr-\`.
+**Same basic ends.** For me \`kein-\` And titles before name: \`mein-\`, \`dein-\`, \`sein-\`, \`ihr-\`, \`sein-\`, \`unser-\`, \`euer-\`, \`ihr-\`, \`Ihr-\`.
 
 | Kasus | Maskulin | Feminin | Neutrum | Plural |
 | --- | --- | --- | --- | --- |
@@ -82,31 +82,31 @@
 | **Dativ** | **keinem / meinem** Mann | **keiner / meiner** Frau | **keinem / meinem** Kind | **keinen / meinen** Kindern |
 | **Genitiv** | **keines / meines** Mannes | **keiner / meiner** Frau | **keines / meines** Kindes | **keiner / meiner** Kinder |
 
-**ضمائر الملكية تبع مين؟** \`ich → mein\`; \`du → dein\`; \`er → sein\`; \`sie (هي) → ihr\`; \`es → sein\`; \`wir → unser\`; \`ihr → euer\`; \`sie (هم) → ihr\`; \`Sie (حضرتك) → Ihr\`. النهاية بتتغير **حسب جنس وعدد وحالة الشيء المملوك**، مش حسب جنس صاحبه. مثال \`mein Bruder\` / \`meine Schwester\` / \`meinem Bruder\`. مع \`euer\` بنشوف غالبًا \`eure\`, \`euren\`, \`eurem\`, \`eurer\`.
+**The royal curtains follow Min?** \`ich → mein\`; \`du → dein\`; \`er → sein\`; \`sie (Hey) → ihr\`; \`es → sein\`; \`wir → unser\`; \`ihr → euer\`; \`sie (Hmm) → ihr\`; \`Sie (Your Honor) → Ihr\`. The end is changing **By sex, number and status of the property.**Not according to his sex. Example \`mein Bruder\` / \`meine Schwester\` / \`meinem Bruder\`. With \`euer\` Mostly \`eure\`, \`euren\`, \`eurem\`, \`eurer\`.
 
-### 5b) Possessivpronomen — ضمائر الملكية (كاملة: قبل الاسم وبدون اسم)
+### 5b) Possessivpronomen — The royal curves (Completely: Before the name and without a name)
 
-**فيه فرق مهم بين نوعين:**
-1. **Possessivartikel / Possessivbegleiter**: بييجي **قبل اسم**: `Das ist **mein Buch**.` = ده كتابي.
-2. **Selbstständiges Possessivpronomen**: بييجي **لوحده بدل الاسم**: `Das ist **meins**.` = ده بتاعي. الاسم `Buch` اتشال لأننا عارفينه من السياق.
+**It's a big difference between two types:**
+1. **Possessivartikel / Possessivbegleiter**: Come on **Before a name.**: `Das ist **mein Buch**.` = This is my book.
+2. **Selbstständiges Possessivpronomen**: Come on **Alone, instead of name.**: `Das ist **meins**.` = This is mine. name `Buch` Challenge, because we know him from context.
 
-#### A) صاحب الحاجة مين؟ — جميع ضمائر الملكية الأساسية
+#### A) Whose need is Min? — All basic property curves.
 
-| Personalpronomen | الجذر قبل الاسم (Possessivartikel) | المعنى | مثال |
+| Personalpronomen | The root before the name (Possessivartikel) | Meaning | Example |
 | --- | --- | --- | --- |
-| **ich** | **mein-** | بتاعي | `mein Bruder` = أخويا |
-| **du** | **dein-** | بتاعك | `dein Bruder` = أخوك |
-| **er** | **sein-** | بتاعه | `sein Bruder` = أخوه |
-| **sie** (هي) | **ihr-** | بتاعها | `ihr Bruder` = أخوها |
-| **es** | **sein-** | بتاعه (محايد) | `sein Name` = اسمه |
-| **wir** | **unser-** | بتاعنا | `unser Bruder` = أخونا |
-| **ihr** | **euer-** | بتاعكم | `euer Bruder` = أخوكم |
-| **sie** (هم) | **ihr-** | بتاعهم | `ihr Bruder` = أخوهم |
-| **Sie** (حضرتك/حضراتكم) | **Ihr-** | بتاع حضرتك | `Ihr Bruder` = أخو حضرتك |
+| **ich** | **mein-** | My own | `mein Bruder` = Brother |
+| **du** | **dein-** | Spare you | `dein Bruder` = Your brother |
+| **er** | **sein-** | Spare him | `sein Bruder` = His brother |
+| **sie** (Hey) | **ihr-** | Spare it | `ihr Bruder` = Her brother |
+| **es** | **sein-** | Spare him (neutral) | `sein Name` = His name |
+| **wir** | **unser-** | We're taking care | `unser Bruder` = Our brother |
+| **ihr** | **euer-** | Spare you | `euer Bruder` = Your brother |
+| **sie** (Hmm) | **ihr-** | Spare them | `ihr Bruder` = Their brother |
+| **Sie** (Your Honor./Yours) | **Ihr-** | Enjoy your honor | `Ihr Bruder` = Your honor's brother |
 
-**قاعدة:** الجذر بيتحدد حسب **صاحب الحاجة**، لكن النهاية بتتحدد حسب **جنس الشيء المملوك وعدده وحالته الإعرابية**. مع `euer-` بيقع حرف e الداخلي غالبًا لما نضيف نهاية: `euer Vater` لكن `eure Mutter`, `euren Vater`, `eurem Vater`.
+**Rule:** The root is determined **Needle**But the end is just determined **The sex, number, and state of expression.**. With `euer-` Bug a letter e Inside is probably not an end: `euer Vater` But `eure Mutter`, `euren Vater`, `eurem Vater`.
 
-#### B) Possessivartikel — قبل الاسم: تصريف mein- (ونفس النهايات لباقي الجذور)
+#### B) Possessivartikel — Before the name: Management mein- (Same ends for the rest of the roots)
 
 | Kasus | Maskulin (Bruder) | Feminin (Schwester) | Neutrum (Kind) | Plural (Freunde) |
 | --- | --- | --- | --- | --- |
@@ -115,72 +115,72 @@
 | **Dativ** | **meinem** Bruder | **meiner** Schwester | **meinem** Kind | **meinen** Freunden |
 | **Genitiv** | **meines** Bruders | **meiner** Schwester | **meines** Kindes | **meiner** Freunde |
 
-بدّل `mein-` بـ `dein-/sein-/ihr-/unser-/euer-/Ihr-` وطبّق نفس نهايات الحالة. أمثلة:
-- `Ich sehe **deinen Bruder**.` = أنا شايف أخوك (Akk. mask.).
-- `Ich helfe **meiner Schwester**.` = أنا بساعد أختي (Dat. fem.).
-- `Er spricht mit **unseren Freunden**.` = هو بيتكلم مع أصحابنا (Dat. plural).
-- `Das ist das Auto **meines Vaters**.` = دي عربية أبويا (Gen. mask.).
+Switch `mein-` B `dein-/sein-/ihr-/unser-/euer-/Ihr-` He applied the same ends of the case. Examples:
+- `Ich sehe **deinen Bruder**.` = I'm your brother's tea (Akk. mask.).
+- `Ich helfe **meiner Schwester**.` = I'm helping my sister (Dat. fem.).
+- `Er spricht mit **unseren Freunden**.` = He's talking to our friends (Dat. plural).
+- `Das ist das Auto **meines Vaters**.` = This is my father's Arab (Gen. mask.).
 
-#### C) Selbstständige Possessivpronomen — من غير اسم: meiner / meine / meins
+#### C) Selbstständige Possessivpronomen — Not a name: meiner / meine / meins
 
 | Kasus | Maskulin | Feminin | Neutrum | Plural |
 | --- | --- | --- | --- | --- |
-| **Nominativ** | **meiner** | **meine** | **meins** (أو meines) | **meine** |
-| **Akkusativ** | **meinen** | **meine** | **meins** (أو meines) | **meine** |
+| **Nominativ** | **meiner** | **meine** | **meins** (Or meines) | **meine** |
+| **Akkusativ** | **meinen** | **meine** | **meins** (Or meines) | **meine** |
 | **Dativ** | **meinem** | **meiner** | **meinem** | **meinen** |
-| **Genitiv** (نادر هنا) | **meines** | **meiner** | **meines** | **meiner** |
+| **Genitiv** (It's rare here) | **meines** | **meiner** | **meines** | **meiner** |
 
-**نفس طريقة التصريف مع باقي أصحاب الحاجة:**
+**The same way to go with the rest of the needy:**
 
-| صاحب الحاجة | مذكر (Nominativ) | مؤنث (Nominativ) | محايد (Nominativ) | جمع (Nominativ) |
+| Needle | Male (Nominativ) | Female (Nominativ) | neutral (Nominativ) | Collection (Nominativ) |
 | --- | --- | --- | --- | --- |
 | ich | meiner | meine | meins / meines | meine |
 | du | deiner | deine | deins / deines | deine |
 | er / es | seiner | seine | seins / seines | seine |
-| sie (هي) | ihrer | ihre | ihres / ihrs | ihre |
+| sie (Hey) | ihrer | ihre | ihres / ihrs | ihre |
 | wir | unserer | unsere | unseres / unsers | unsere |
 | ihr | eurer | eure | eures / euers | eure |
-| sie (هم) | ihrer | ihre | ihres / ihrs | ihre |
+| sie (Hmm) | ihrer | ihre | ihres / ihrs | ihre |
 | Sie | Ihrer | Ihre | Ihres / Ihrs | Ihre |
 
-**مهم:** بعض صيغ المحايد المختصرة في الجدول عامّية/أقل رسمية من الصيغة الكاملة (`meins`, `deins` مألوفتين جدًا)، وفي الألماني الطبيعي صيغ زي `ihres`, `unseres`, `eures` أوضح وآمنة في الكتابة. استخدم نفس نهايات الجدول الشامل لحالات Akk/Dat/Gen؛ مش محتاج تحفظ جدول 9×16 منفصل.
+**important:** Some of the abbreviated formulas in the table are general./Less formal than complete (`meins`, `deins` Very familiar)And in the natural German, it was shaped like `ihres`, `unseres`, `eures` Clear and safe in writing. Used the same ends of the comprehensive table of cases Akk/Dat/GenYou don't need a schedule reservation 9×16 Separate.
 
-أمثلة توضّح الفرق:
-- `Ist das **dein** Buch?` — `Nein, das ist **meins**.` = ده كتابك؟ لأ، ده بتاعي. (**mein** قبل اسم؛ **meins** لوحدها)
-- `Mein Bruder ist hier. **Deiner** ist zu Hause.` = أخويا هنا، وأخوك في البيت. (مذكر Nominativ)
-- `Ich nehme **meinen** Stift, du nimmst **deinen**.` = أنا هاخد قلمي وإنت قلمك. (مذكر Akkusativ)
-- `Ich fahre mit **meinem** Auto, du mit **deinem**.` = أنا هروح بعربيتي، وإنت بعربيتك. (محايد Dativ بعد mit)
-- `Das ist **meine** Tasche, nicht **deine**.` = دي شنطتي مش شنطتك. (مؤنث Nominativ)
-- `Das sind **unsere** Bücher, nicht **eure**.` = دي كتبنا مش كتبكم. (جمع Nominativ)
+Examples of variances:
+- `Ist das **dein** Buch?` — `Nein, das ist **meins**.` = That's your book?. (**mein** Before a name; **meins** Alone)
+- `Mein Bruder ist hier. **Deiner** ist zu Hause.` = My brother is here, and your brother is home. (Male Nominativ)
+- `Ich nehme **meinen** Stift, du nimmst **deinen**.` = I'm taking my pen and your pen. (Male Akkusativ)
+- `Ich fahre mit **meinem** Auto, du mit **deinem**.` = I'm going with my wagon, and you're on your wagon. (neutral Dativ Later mit)
+- `Das ist **meine** Tasche, nicht **deine**.` = That's my trunk. Your trunk's on. (Female Nominativ)
+- `Das sind **unsere** Bücher, nicht **eure**.` = These are our books. Not your books. (Collection Nominativ)
 
-**فرق لازم تحفظه:** `meiner` في جدول Genitiv القديم للـ**Personalpronomen** مع `ich` مختلف عن `meiner` هنا كـ**Possessivpronomen**؛ نفس الكتابة ممكن يكون ليها وظيفة مختلفة حسب الجملة.
+**A difference that needs to be kept:** `meiner` On a schedule Genitiv The old one.**Personalpronomen** With `ich` Different than `meiner` Here as a...**Possessivpronomen**The same writing could have a different job by sentence.
 
 ---
 
-### 6) Was bestimmt den Kasus? — أختار Akk/Dativ/Genitiv إمتى؟
+### 6) Was bestimmt den Kasus? — I choose Akk/Dativ/Genitiv When?
 
-| الحالة | الاستخدام أو حرف الجر | مثال |
+| Status | Use or type of offence | Example |
 | --- | --- | --- |
-| **Nominativ** | الفاعل؛ وبعد \`sein\` للخبر الاسمي | \`**Der Mann** ist Lehrer.\` |
-| **Akkusativ** | مفعول مباشر؛ \`sehen, haben, kaufen, kennen\`؛ \`für, ohne, durch, gegen, um\` | \`Ich sehe **den Mann**.\` / \`für **mich**\` |
-| **Dativ** | مفعول بعد \`helfen, danken, antworten, gefallen\`؛ \`mit, nach, bei, seit, von, zu, aus\` | \`Ich helfe **dem Mann**.\` / \`mit **mir**\` |
-| **Genitiv** | الملكية أو تبعية؛ \`wegen, trotz, während, statt\` غالبًا في القياسي المكتوب | \`Das Auto **des Mannes**.\` / \`wegen **des Wetters**\` |
+| **Nominativ** | The perpetrator; and after \`sein\` For the record | \`**Der Mann** ist Lehrer.\` |
+| **Akkusativ** | Direct effect; \`sehen, haben, kaufen, kennen\`I'm sorry \`für, ohne, durch, gegen, um\` | \`Ich sehe **den Mann**.\` / \`für **mich**\` |
+| **Dativ** | It's after \`helfen, danken, antworten, gefallen\`I'm sorry \`mit, nach, bei, seit, von, zu, aus\` | \`Ich helfe **dem Mann**.\` / \`mit **mir**\` |
+| **Genitiv** | Ownership or subsidy; \`wegen, trotz, während, statt\` Mostly in the written record | \`Das Auto **des Mannes**.\` / \`wegen **des Wetters**\` |
 
-**Wechselpräpositionen** (\`in, an, auf, unter, über, vor, hinter, neben, zwischen\`): **Wo?** مكان ثابت → Dativ: \`Das Buch liegt **auf dem Tisch**.\`؛ **Wohin?** انتقال لمكان/هدف → Akkusativ: \`Ich lege das Buch **auf den Tisch**.\` مش أي حركة لوحدها معناها Akk؛ المهم هل فيه انتقال لوجهة جديدة.
+**Wechselpräpositionen** (\`in, an, auf, unter, über, vor, hinter, neben, zwischen\`): **Wo?** Steady place → Dativ: \`Das Buch liegt **auf dem Tisch**.\`I'm sorry **Wohin?** A relocation./Goal! → Akkusativ: \`Ich lege das Buch **auf den Tisch**.\` There's no movement on its own AkkThe point is, is it a new move?.
 
-### 7) Mini-Vergleich — نفس المعنى مع تغيّر الضمير
+### 7) Mini-Vergleich — Same meaning with change of conscience.
 
-| سؤال | مثال | السبب |
+| Question | Example | Reason |
 | --- | --- | --- |
-| مين؟ **Wer?** | \`**Ich** wasche das Auto.\` | ich = Nominativ |
-| مين/إيه؟ **Wen/was?** | \`Er sieht **mich**.\` | mich = Akkusativ |
-| لمين؟ **Wem?** | \`Er hilft **mir**.\` | mir = Dativ |
-| انعكاسي Akk | \`Ich wasche **mich**.\` | بنغسل نفسنا |
-| انعكاسي Dat | \`Ich wasche **mir** die Hände.\` | \`die Hände\` = Akk |
-| ملكية قبل اسم | \`Das ist **mein** Buch.\` | Possessivartikel، مش \`meiner\` الشخصي النادر |
-| ملكية Genitiv | \`Das ist das Buch **meines Bruders**.\` | Genitiv على الاسم |
+| Min? **Wer?** | \`**Ich** wasche das Auto.\` | ich = Nominativ |
+| Min./What? **Wen/was?** | \`Er sieht **mich**.\` | mich = Akkusativ |
+| - For what? **Wem?** | \`Er hilft **mir**.\` | mir = Dativ |
+| My reflection Akk | \`Ich wasche **mich**.\` | We wash ourselves |
+| My reflection Dat | \`Ich wasche **mir** die Hände.\` | \`die Hände\` = Akk |
+| Ownership before name | \`Das ist **mein** Buch.\` | PossessivartikelI'm not \`meiner\` The rare personal |
+| Ownership Genitiv | \`Das ist das Buch **meines Bruders**.\` | Genitiv On the name |
 
-**للتمرين:** غيّر الفاعل في \`Ich wasche mir die Hände\` إلى \`du / er / wir / ihr / Sie\`، وبعدها جرّب نفس الجملة بدون \`die Hände\`: \`Ich wasche mich\`. اعتبر الجداول مرجعًا جديدًا للحفظ والمراجعة، مش دليل إن الحالات كلها اتقنتها بالفعل.
+**To practice:** Changed the guy in \`Ich wasche mir die Hände\` To \`du / er / wir / ihr / Sie\`And then try the same sentence without \`die Hände\`: \`Ich wasche mich\`. The tables were considered a new reference for preservation and review, not proof that all cases had already been perfected.
 
 ---
 
@@ -222,7 +222,7 @@ Backfilled from prior conversation using the learner's supplied history, 2026-10
 
 ## Cases and pronouns
 
-Nominativ = الفاعل؛ Akkusativ غالبًا المفعول المباشر؛ Dativ حسب الفعل أو حرف الجر وغالبًا بنسأل **Wem?**. مين بياخد إيه يتحدد من تركيب الجملة، مش الترجمة لوحدها.
+Nominativ = The perpetrator; Akkusativ Often direct effect; Dativ By the act or the letter of the jar, we often ask **Wem?**. Min Yank, what does it say about the whole sentence?.
 
 | Nominativ | Akkusativ | Dativ |
 | --- | --- | --- |
@@ -241,7 +241,7 @@ Reflexive basics introduced:
 - Ich wasche mir die Hände.
 - Ich putze mir die Zähne.
 
-في الجملتين الأخيرتين الجزء من الجسم مفعول Akk، والضمير mir في الداتيف.
+In the last two sentences, the part of the body works AkkAnd conscience mir In the dot.
 
 ## Verb patterns already studied
 
@@ -273,7 +273,7 @@ Reflexive basics introduced:
 | um ... zu + Infinitiv | Ich gehe zum Supermarkt, um Milch zu holen. |
 | modal verb + final infinitive | Ich kann dir helfen. |
 
-bringen = توصل حاجة لحد أو لمكان. holen = تروح تجيب الحاجة وترجع بيها. Both were already studied.
+bringen = Something came up or somewhere. holen = He's picking up the need and getting her back. Both were already studied.
 
 ## Position and case contrasts
 
@@ -282,7 +282,7 @@ bringen = توصل حاجة لحد أو لمكان. holen = تروح تجيب ا
 - sitzen / setzen: **Das Kind sitzt auf dem Stuhl.** / **Ich setze das Kind auf den Stuhl.**
 - stellen upright: **Ich stelle die Flasche auf den Tisch.**
 
-مع حروف الجر اللي بتقبل الحالتين، المكان الثابت بياخد Dativ، والوجهة اللي الحاجة بتتحط فيها بياخد Akkusativ. مش مجرد وجود حركة في الجملة هو اللي يحدد الحالة.
+With the tractors that accept both situations, the place that's fixed is on DativAnd the face that needs to go down, take it Akkusativ. It's not just that there's a move in the sentence that determines the situation.
 
 ## Prepositions and destinations
 
@@ -296,7 +296,7 @@ bringen = توصل حاجة لحد أو لمكان. holen = تروح تجيب ا
 - Ich fahre nach München.
 - Ich fliege nach Deutschland.
 
-**zur Arbeit** = للشغل؛ **nach der Arbeit** = بعد الشغل. nach is not always a destination marker.
+**zur Arbeit** = For the job; **nach der Arbeit** = After work. nach is not always a destination marker.
 
 ## Word order already practiced
 
@@ -352,17 +352,17 @@ um ... zu here expresses purpose with the same subject. daran substitutes the an
 
 ## New active topic — Perfekt (introduced 2026-10-07)
 
-**Perfekt** هو الماضي الأكثر استخدامًا في الكلام اليومي في الألماني.
+**Perfekt** It's the most used past in German daily talk.
 
-التركيب الأساسي:
-- **haben / sein** في مكان الفعل المصرف.
-- **Partizip II** في آخر الجملة.
+Basic structure:
+- **haben / sein** In the realm of the bank.
+- **Partizip II** At the end of the sentence.
 
 Examples:
-- **Ich habe gestern gearbeitet.** = أنا اشتغلت امبارح.
-- **Ich habe meinen Bruder angerufen.** = أنا اتصلت بأخويا.
-- **Ich bin nach München gefahren.** = أنا رحت ميونخ.
-- **Mein Bruder ist um acht Uhr angekommen.** = أخويا وصل الساعة تمانية.
+- **Ich habe gestern gearbeitet.** = I worked yesterday.
+- **Ich habe meinen Bruder angerufen.** = I called a brother.
+- **Ich bin nach München gefahren.** = I'm happy, Munich.
+- **Mein Bruder ist um acht Uhr angekommen.** = My brother's here. It's a long time.
 
 ### Initial Partizip II patterns
 
@@ -400,7 +400,7 @@ This is a new main grammar topic. Do not infer mastery from the explanation; fir
 
 ## Active topic — Genitiv (practicing)
 
-Genitiv بيعبّر عن ملكية أو علاقة. السؤال **Wessen?**
+Genitiv Sell property or relationship. Question **Wessen?**
 
 Masculine/neuter: **der/das → des**, and the noun often takes **-s / -es**.
 Feminine/plural: **die → der**.
@@ -428,7 +428,7 @@ Some weak masculine nouns take -(e)n instead; do not blindly add s to every noun
 
 ### in der Nähe + Genitiv
 
-**der Nähe** نفسها Dativ بعد in؛ الاسم اللي بعدها في التركيب ده بياخد **Genitiv**.
+**der Nähe** Same Dativ Later inThe name next in the installation. That's it **Genitiv**.
 
 Already introduced/practiced constructions:
 - in der Nähe des Bahnhofs
@@ -459,7 +459,7 @@ After in der Nähe:
 - in der Nähe des Büros des Chefs
 - in der Nähe des Eingangs des Gebäudes
 
-كل اسم بياخد الحالة المطلوبة من علاقته في الجملة؛ سلسلة الملكية ماتتلغيش لما العبارة كلها تدخل بعد in der Nähe.
+Every name takes the condition of his relationship in the sentence; the chain of ownership is cheating for what the whole phrase is yet to enter in der Nähe.
 
 ### Genitiv adjective ending — still practicing
 
@@ -600,15 +600,15 @@ Latest state on 2026-10-03: the learner requested cumulative verbs **1–60 + Ge
 
 ## Active main topic — dass (introduced 2026-10-09)
 
-**dass = إن / أن**. الفعل المصرف في آخر الجملة التابعة:
+**dass = N / That...**. The bank act at the end of the subsection:
 - Ich weiß, dass mein Bruder in Berlin arbeitet.
 - Ich hoffe, dass mein Bruder morgen kommen kann.
 - Ich weiß, dass meine Schwester gestern das Hotel gebucht hat.
 
-مع Perfekt: **Partizip II + haben/sein المصرف** في الآخر. مع modal في Präsens: **Infinitiv + modal المصرف** في الآخر.
-**weil = لأن**؛ **dass = إن**. جملة weil لازم تحتوي فعلًا مصرفًا أيضًا: weil sie in der Nähe der Hochschule **ist**.
+With Perfekt: **Partizip II + haben/sein Bank** On the other. With modal In Präsens: **Infinitiv + modal Bank** On the other.
+**weil = Because...**I'm sorry **dass = N...**. A sentence weil It really needs to have a bank, too: weil sie in der Nähe der Hochschule **ist**.
 
-New supplemental verb: **hoffen — ich hoffe — hat gehofft**. Learner-produced **sich erinnern — ich erinnere mich — hat sich erinnert** is acceptable with **(daran), dass ...** when فاكر means remembering. For an opinion/assumption, **Ich denke/glaube, dass ...** expresses a different intended meaning.
+New supplemental verb: **hoffen — ich hoffe — hat gehofft**. Learner-produced **sich erinnern — ich erinnere mich — hat sich erinnert** is acceptable with **(daran), dass ...** when Faker means remembering. For an opinion/assumption, **Ich denke/glaube, dass ...** expresses a different intended meaning.
 
 Evidence: 2026-10-09-S02 E01–E06 all put the finite verb correctly at the end of dass. Only E01/E03 are fully complete translations; E02/E04 omit gestern, E05 omits weil's ist, and E06 omits zu Hause and changes the caller to ich. Keep dass practicing; no delayed retention check yet.
 
@@ -641,11 +641,11 @@ Continuation: S02 E07–E08; E07 original past wording conflicts with Präsens l
 - Continue targeted transfer E09/E10; new topic practicing, not strong.
 
 ## New grammar — obwohl (2026-10-11)
-- **obwohl** = رغم إن / مع إن، وبتدخل جملة فرعية فيها الفعل المصرف في الآخر.
-- لو جملة obwohl في البداية، الفعل المصرف في الجملة الرئيسية بييجي مباشرة بعد الفاصلة: **Obwohl ich müde bin, lerne ich Deutsch.**
-- لو جملة obwohl بعد الجملة الرئيسية: **Ich lerne Deutsch, obwohl ich müde bin.**
-- الفرق العملي: **weil** بتشرح السبب، أما **obwohl** فبتعرض تعارض أو حاجة عكس المتوقع.
-- اتقدمت كموضوع رئيسي جديد في جلسة **2026-10-11-S02**؛ بعد أول ثلاث محاولات: محاولتان مستقلتان صحيحتان، ومحاولة احتاجت تصحيح حرف الجر.
+- **obwohl** = Although / Although, with a subsection in which the bank acts in the other,.
+- If it's a obwohl At first, the bank's in the main sentence comes right after the break: **Obwohl ich müde bin, lerne ich Deutsch.**
+- If it's a obwohl After the main sentence: **Ich lerne Deutsch, obwohl ich müde bin.**
+- Functional difference: **weil** Explains why **obwohl** With a conflict or a reversal of what is expected.
+- I applied as a new major theme in a session **2026-10-11-S02**After the first three attempts,: Two valid independent attempts, and one that needed to correct the trajectory.
 
 
 ## 2026-10-11 targeted retest evidence
@@ -671,12 +671,12 @@ S03-E10 independently correct obwohl clause-final habe and main-clause V2 verbes
 - deshalb + V2 and danach + V2 independent successes in E06/E07. Date/time omissions and word choice remain separate from word order. Originals and precise corrections in days/2026-10-12.md.
 
 ## New grammar lesson — bevor (2026-10-12)
-- Genuine new main grammar topic, not previously present in curriculum. bevor = قبل ما (a subordinate clause showing one action happens before another). Distinguish from vor + Dativ noun: vor der Arbeit = before work, bevor ich arbeite = before I work.
+- Genuine new main grammar topic, not previously present in curriculum. bevor = before (a subordinate clause showing one action happens before another). Distinguish from vor + Dativ noun: vor der Arbeit = before work, bevor ich arbeite = before I work.
 - Word order: finite verb at end of bevor clause. Example: Ich prüfe die Datei, bevor ich sie speichere.
 - Fronted clause: Bevor ich die Datei speichere, prüfe ich sie. Main finite verb follows the comma (V2).
 - Perfekt: Ich habe die Datei geprüft, bevor ich sie gespeichert habe. Auxiliary at the very end of the subordinate clause.
 - New V169 die Kopie / die Kopien (= copy / copies) introduced with example: Ich drucke eine Kopie. Not yet independently assessed; no new verb taught.
-- First unanswered prompt 2026-10-12-S03-E01: قبل ما أختي تبعت الملف للمدير، هي بتطبع نسخة. Desired full German sentence in Präsens, no model shown. Previous pending S02-E08 and other historical exercise IDs retained.
+- First unanswered prompt 2026-10-12-S03-E01: Before my sister sends the file to the manager, she prints a copy. Desired full German sentence in Präsens, no model shown. Previous pending S02-E08 and other historical exercise IDs retained.
 - Introduced is not mastered: 0 independent bevor attempts recorded at lesson start. Apply the prior case/pronoun and V2 repair targets in later fresh review, without presenting old grammar as new.
 
 ## S03-E01 and E02 — first independent bevor usage
@@ -694,7 +694,7 @@ S03-E10 independently correct obwohl clause-final habe and main-clause V2 verbes
 - S03-E01: word order and recipient correct; subordinate Perfekt geschickt hat was used instead of required Präsens schickt. E02: independently correct fronted bevor + Präsens, vergleicht er and pronoun sie. E03: independently correct full Perfekt and pronoun sie.
 - S03-E04 learner: 'Gestern, Bevor meine Schwester dem Kollege die Kopie geschickt hat, hat sie sie gedruckt'. Correct form: 'Gestern, bevor meine Schwester ihrem Kollegen die Kopie geschickt hat, hat sie sie gedruckt.' Independent correct Perfekt with word order; lowercase bevor, her-colleague possessive Dativ ihrem, weak noun Kollegen repaired.
 - S03-E05 independently fully correct: 'Bevor mein Bruder seinem Kollegen das Bild schickt, speichert er es.' Success on weak masculine Dativ seinem Kollegen and neuter object es, though earlier errors remain relevant for spaced review.
-- Unanswered exercise S03-E06 retains exact prompt «أخويا راجع المستندات امبارح قبل ما يبعتها لزميله.» Use before + Perfekt, plural Unterlagen -> sie, Dativ recipient. Preserve all other pending review items. Skill mode here is written, not speaking or listening.
+- Unanswered exercise S03-E06 retains exact prompt «My brother checked the documents yesterday before sending them to his colleague.» Use before + Perfekt, plural Unterlagen -> sie, Dativ recipient. Preserve all other pending review items. Skill mode here is written, not speaking or listening.
 
 ## 2026-10-13 E01/E02 — directional case and missing object
 - S01-E01 learner original: Mein Bruder fügt das Bild in der Datei ein, danach speichert er sie. Corrected 'in die Datei' because insertion into a destination takes in + Akk, while 'in der Datei' describes static place in Dativ. Present separable fügt ... ein, V2 and feminine sie otherwise independently correct.
@@ -704,23 +704,23 @@ S03-E10 independently correct obwohl clause-final habe and main-clause V2 verbes
 
 ## 2026-10-13 S02-E01 — written Perfekt, Dativ and pronoun
 - Independent: `Gestern hat meine Schwester die Bestätigung geprüft, danach hat sie sei dem Kollegen geschickt`. Correction: `Gestern hat meine Schwester die Bestätigung geprüft. Danach hat sie sie ihrem Kollegen geschickt.`.
-- Correct Perfekt and V2 after danach. `dem Kollegen` is grammatical Dativ, but Arabic **لزميلها** calls for **ihrem Kollegen**. The form `sei` instead of `sie` is a written-order typo, not enough evidence of a pronoun gender/case misunderstanding.
+- Correct Perfekt and V2 after danach. `dem Kollegen` is grammatical Dativ, but English **For her colleague.** calls for **ihrem Kollegen**. The form `sei` instead of `sie` is a written-order typo, not enough evidence of a pronoun gender/case misunderstanding.
 - Next unanswered S02-E02 covers aktualisieren/entfernen Perfekt and den Fehler/Akk, aus der Datei/Dat; S01-E03 remains paused.
 
 ## 2026-10-13 S02-E02–E04 — latest Perfekt + object/case evidence (paused)
 
 - **E02:** Correct `hat aktualisiert`, `den Fehler` (Akk), `aus der Datei` (Dat), and `danach hat er` (V2). Repair `Gester` → `Gestern`; `die Programm` → **`das Programm`** (Neutrum, also Akk). The user's `hat gelöscht` is a valid deletion/removal alternative; #147 `entfernen` was not independently produced until E03.
-- **E03:** Correct `hat entfernt`, `den Anhang`, `hat geschickt`, and Dativ noun `dem Kollegen`. `von der Nachricht` is grammatically possible; `aus der Nachricht` is more natural for removing an attachment. The Arabic refers to the **same** message: `die Nachricht`, not indefinite `eine Nachricht`. Her colleague = `ihrem Kollegen`.
+- **E03:** Correct `hat entfernt`, `den Anhang`, `hat geschickt`, and Dativ noun `dem Kollegen`. `von der Nachricht` is grammatically possible; `aus der Nachricht` is more natural for removing an attachment. The English refers to the **same** message: `die Nachricht`, not indefinite `eine Nachricht`. Her colleague = `ihrem Kollegen`.
 - **E04:** Correct independent `hat ausgewählt` and `die Datei`; incorrect split Perfekt construction `hat sie hinzu die Nachricht gefügt`. The needed form is **`Danach hat sie sie der Nachricht hinzugefügt.`**: separable Partizip II together, feminine direct-object `sie` and destination Dativ `der Nachricht`. #146 `hinzufügen` remains practicing with no independent correct Perfekt yet.
 - User requested a break after E04. Next **unanswered** `2026-10-13-S02-E05` will test `verschieben` Perfekt and recipient Dativ; not pre-answered. S01-E03 remains deferred. Day open, S02 paused; no audio assessment.
 
 ## New grammar — damit (2026-10-14)
-- damit = علشان / لكي: purpose or intended goal. A complete subordinate clause has its own subject and final finite verb.
-- Ich erkläre die Regel, damit meine Schwester sie versteht. = أنا بشرح القاعدة علشان أختي تفهمها.
-- Damit mein Bruder den Schlüssel findet, lege ich ihn auf den Tisch. = علشان أخويا يلاقي المفتاح، أنا بحطه على الترابيزة. Fronted subordinate clause is followed by main finite verb.
+- damit = For you / For you: purpose or intended goal. A complete subordinate clause has its own subject and final finite verb.
+- Ich erkläre die Regel, damit meine Schwester sie versteht. = I'm explaining the rule so my sister understands it.
+- Damit mein Bruder den Schlüssel findet, lege ich ihn auf den Tisch. = So that my brother meets the key, I'm on the table. Fronted subordinate clause is followed by main finite verb.
 - Modal: Ich schicke meiner Schwester eine Nachricht, damit sie kommen kann. Infinitive kommen precedes final modal kann.
 - Same-subject alternative: Ich lerne Deutsch, um in Deutschland zu arbeiten. With different subjects, use damit plus a full clause; damit also permits the same subject.
-- New V172 die Anleitung / die Anleitungen: دليل التعليمات / إرشادات الاستخدام. Reference: Ich lese die Anleitung.
+- New V172 die Anleitung / die Anleitungen: Guide to instructions / Use guidance. Reference: Ich lese die Anleitung.
 - Current status introduced, 0 learner attempts. First E01 tests a different subject, Dativ recipient and installieren kann; no German exercise model disclosed.
 
 ## Damit E01 checkpoint — 2026-10-14
@@ -745,57 +745,57 @@ S03-E10 independently correct obwohl clause-final habe and main-clause V2 verbes
 - Correct independent hat sich ... beschwert / entschuldigt forms; use über + Akk issue, bei + Dat apology recipient. Natural sich before gestern; bei ihrem Kollegen with weak masculine -n. Full original/correction preserved in day/JSON.
 
 ## New main grammar — ob (2026-10-17 S02)
-- ob introduces an indirect yes/no question (= هل / إذا كان لما تكون مش عارف الإجابة), as distinct from conditional wenn (= لو، شرط).
+- ob introduces an indirect yes/no question (= Did you / If it weren't for you, I don't know the answer), as distinct from conditional wenn (= Lou, a condition).
 - Direct: **Kommt mein Bruder heute?** Indirect: **Ich weiß nicht, ob mein Bruder heute kommt.** Ob clause has subject then remaining parts, finite verb final; comma before ob.
 - Perfekt reference: **Ich weiß nicht, ob er die Datei gespeichert hat.** Participle before the final finite auxiliary hat. Present with a modal similarly ends infinitive + finite modal.
-- Contrast example reusing known wenn: **Wenn mein Bruder kommt, rufe ich dich an.** = لو أخويا جه، هتصل بيك. Condition is not an indirect yes/no question.
-- New V178 **die Auskunft / die Auskünfte** = معلومة / إفادة من شخص أو جهة. Reference **Ich brauche eine Auskunft.**
+- Contrast example reusing known wenn: **Wenn mein Bruder kommt, rufe ich dich an.** = If my brother J, he'll call you. Condition is not an indirect yes/no question.
+- New V178 **die Auskunft / die Auskünfte** = Information / A statement from a person or a side. Reference **Ich brauche eine Auskunft.**
 - Source2026-10-17-S02, zero learner attempts at introduction; introduced, not mastered. New topic absent from prior topic inventory/day main-lesson headings. Known indirect wo is earlier related material, not prior teaching of ob yes/no questions.
-- Exact pending2026-10-17-S02-E01 (Präsens): «أختي مش عارفة إذا كان زميلها محتاج معلومة.» No German model for the exercise shown. Known wissen/brauchen and Kollege reused. OlderS01 sentence,123 recall grading,17 repairs/122 Perfekt forms and reading remain preserved.
+- Exact pending2026-10-17-S02-E01 (Präsens): «My sister doesn't know if her colleague needs information.» No German model for the exercise shown. Known wissen/brauchen and Kollege reused. OlderS01 sentence,123 recall grading,17 repairs/122 Perfekt forms and reading remain preserved.
 
 ## Ob S02-E01 —first real answer (2026-10-17)
 - Learner: `Mein Schwester weißt nicht , ob ihrem Kollegen die Auskunft braucht`. Correct: `Meine Schwester weiß nicht, ob ihr Kollege eine Auskunft braucht.`.
 - Independent correct ob selection and final braucht; Auskunft lexical identity/feminine gender correct. Whole sentence needs Meine Schwester, sie weiß, Nominativ ihr Kollege (not Dativ ihrem Kollegen), indefinite eine Auskunft. Comma has no preceding space.
 - One attempt,0 independent full translations;1 correct ob structure. Topic practicing, not mastered. Subjects intended remain sister/colleague; case errors do not prove M34 subject-switch. No audio assessment.
-- Fresh next 2026-10-17-S02-E02 Präsens: «أخويا مش عارف إذا كانت أخته بتشتغل النهارده.». No German model. V178 reuse later, then Perfekt; old pending retained.
+- Fresh next 2026-10-17-S02-E02 Präsens: «Brother, I don't know if his sister's working today.». No German model. V178 reuse later, then Perfekt; old pending retained.
 
 ## New main grammar — relative clauses, Nominativ only (2026-10-17 S03)
-- Relativsätze = جمل الوصل: a clause describing a preceding noun (اللي...). Comma before relative clause, finite verb at end.
+- Relativsätze = The line: a clause describing a preceding noun (What?...). Comma before relative clause, finite verb at end.
 - Here relative pronoun is the subject of its own clause: Nominativ der (masculine), die (feminine), das (neuter), die (plural). Gender/number refer back to the antecedent; case follows its role inside the relative clause. This table is not a rule for every relative case. Akk/Dat relatives are deferred.
 - Examples: **Das ist der Mann, der Deutsch lernt.**; **Das ist die Frau, die im Krankenhaus arbeitet.**; **Das ist das Kind, das im Park spielt.** Relative pronoun itself acts as subject; no extra er/sie/es needed.
-- NewV179 **der Drucker / die Drucker** = الطابعة. Reference **Ich kaufe einen Drucker.**
+- NewV179 **der Drucker / die Drucker** = printer. Reference **Ich kaufe einen Drucker.**
 - Introduced as genuinely new main topic after checking all prior grammar topic records and dated lesson headings. Related verb-final knowledge reused, not relabeled as new. Zero learner attempts; no mastery.
-- First pending2026-10-17-S03-E01 Präsens: «دي الطابعة اللي موجودة على المكتب.» Accept ist/steht for location; assess relative structure separately from location Dativ. No German exercise model shown. Paused obE02, prior S01 and reading prompts preserved.
+- First pending2026-10-17-S03-E01 Präsens: «That's the printer on the desk.» Accept ist/steht for location; assess relative structure separately from location Dativ. No German exercise model shown. Paused obE02, prior S01 and reading prompts preserved.
 
 ## Relative S03-E01 —first real answer (2026-10-17)
 - Learner raw: `Das ist der Drucker, der auf dem Tisch liegt `. Preferred ordinary-position/desk wording: `Das ist der Drucker, der auf dem Schreibtisch steht.`.
 - Independently correct der relative subject/gender, final liegt (also correctly conjugated), comma, der Drucker and static auf dem Tisch. Grammatically valid; normal printer position uses steht more naturally, whereas liegt implies a lying orientation. General Tisch accepted; Schreibtisch is more specific to desk. Do not classify these as relative-grammar/case failures or fabricate stehen production.
 - Topic practicing:1 attempt,1 independent relative-grammar success; no overall mastery. Drucker article/lemma practicing, plural not assessed; M27 stationary Dativ correct.
-- Exact pending 2026-10-17-S03-E02, Präsens: «دي الست اللي بتساعد أخويا.». Fresh feminine antecedent and helfen+Dativ, no exercise model shown. Delayed relative retest dueOct18.
+- Exact pending 2026-10-17-S03-E02, Präsens: «That's the six that helps my brother.». Fresh feminine antecedent and helfen+Dativ, no exercise model shown. Delayed relative retest dueOct18.
 
 ## Relative S03-E02 —independent full success (2026-10-17)
 - Learner raw `Das ist die Frau, die meinem Bruder hilft ` → `Das ist die Frau, die meinem Bruder hilft.` (only punctuation added). Feminine die Frau/die, final hilft and meinem Bruder Dativ independently correct.
 -2 real relative attempts,2 correct relative structures; E01 carries separate printer-position naturalness note, E02 fully correct. Still practicing; no plural/delayed mastery claim. M02 fresh Dativ success, remains improving.
-- Next exact 2026-10-17-S03-E03, Präsens: «ده الطفل اللي بيقرأ دليل التعليمات.». Neuter das plus known liest/Anleitung; no model shown. Existing delayed relative retest remains dueOct18, not incremented by same-session success.
+- Next exact 2026-10-17-S03-E03, Präsens: «This kid who reads the instruction manual.». Neuter das plus known liest/Anleitung; no model shown. Existing delayed relative retest remains dueOct18, not incremented by same-session success.
 
 ## Relative S03-E03 —neuter structure correct, liest repair (2026-10-17)
 - Learner `Das ist das Kind, das die Anleitung list` → `Das ist das Kind, das die Anleitung liest.`. Neuter relative das, direct object die Anleitung and final verb position independently correct. Written third singular **liest**, not **list**; ich lese / er liest. No audio inference.
 -3 attempts,3 independent relative-structure successes; independent_correct is scoped to target structure. E02 fully correct whole translation; E03 requires written verb repair. Keep practicing; no broad regression or mastery.
-- Next 2026-10-17-S03-E04, Präsens: «دي الطابعات اللي موجودة في الورشة.». Reuse new Drucker plural, known Werkstatt; no model. Relative and liest retests dueOct18; older work retained.
+- Next 2026-10-17-S03-E04, Präsens: «These printers are in the workshop.». Reuse new Drucker plural, known Werkstatt; no model. Relative and liest retests dueOct18; older work retained.
 
 ## New main grammar — Imperativ (2026-10-17 S03-A02)
-- Explicit request for الأمر and comprehensive rules «من الالف ل الياء». Full Egyptian Arabic reference explanation and primary source links stored in [imperativ.md](imperativ.md). Covers purpose/addressees, regular du/e, e→i/ie and Umlaut distinction, ihr/Sie, sein/haben, separable/inseparable/reflexive verbs, negation, cases, politeness particles, wir, indirect alternatives, punctuation, clause structure and accurate notes on rare forms.
+- Explicit request for It's and comprehensive rules «From Alf to El». Full English reference explanation and primary source links stored in [imperativ.md](imperativ.md). Covers purpose/addressees, regular du/e, e→i/ie and Umlaut distinction, ihr/Sie, sein/haben, separable/inseparable/reflexive verbs, negation, cases, politeness particles, wir, indirect alternatives, punctuation, clause structure and accurate notes on rare forms.
 - SameS03 session, no additional session; relative activity paused with exact E04 retained. Explain all practical rules before gradual practice. No new numbered verbs; every example uses registered known verbs.3 practical register particles V180bitte/V181mal/V182doch introduced with meanings/examples after complete inventory audit; no independent recall.
-- Zero Imperativ attempts at introduction. First exact pending 2026-10-17-S03-E05: «قول لصاحبك الواحد: «من فضلك خد جواز سفرك معاك.»». Requested du, no full German model. No audio assessed; no delayed Imperativ retest before observed practice.
+- Zero Imperativ attempts at introduction. First exact pending 2026-10-17-S03-E05: «Say to your one-man: «Please take your passport.»». Requested du, no full German model. No audio assessed; no delayed Imperativ retest before observed practice.
 
 ## Imperativ S03-E05 —du structure correct (2026-10-17)
 - Learner `Nimm bitte den Reisepass mit!`; prompt-faithful correction `Nimm bitte deinen Reisepass mit!`. nimm, final mit, bitte position and masculine Akkusativ den correct. den Reisepass = the passport, requested deinen Reisepass = your passport. Semantic possessive omission is not a case/verb-form error.
 -1 actual attempt,1 independent Imperativ structure success,0 exact full translations. Topic practicing, not mastered. bitte first real contextual use now practicing; all other dimensions retain evidence.
-- Next 2026-10-17-S03-E06, informal plural ihr: «اطلب من أصحابك: «من فضلكم ساعدوا أخويا.»». No full model; test helft/Dativ. Delayed Imperativ retest dueOct18; older prompts preserved.
+- Next 2026-10-17-S03-E06, informal plural ihr: «Ask your friends: «Please help my brother.»». No full model; test helft/Dativ. Delayed Imperativ retest dueOct18; older prompts preserved.
 
 ## Imperativ S03-E06 —plural form repair (2026-10-17)
 - Learner `Hilft meinem Bruder bitte !` → `Helft meinem Bruder bitte!`. ihr helft gives Helft!, while er/sie/es hilft is indicative; du imperative Hilf! distinct. Dativ meinem Bruder and final bitte independently correct. Only minor punctuation spacing besides verb form.
--2 attempts,1 independent command-form success,0 exact full translations; no broad case regression. New form-transfer 2026-10-17-S03-E07 ihr: «اطلب من أصحابك: «من فضلكم اقفلوا الباب.»». No model. Existing delayed retest dueOct18 updated.
+-2 attempts,1 independent command-form success,0 exact full translations; no broad case regression. New form-transfer 2026-10-17-S03-E07 ihr: «Ask your friends: «Please lock the door.»». No model. Existing delayed retest dueOct18 updated.
 
 ## 2026-10-18 continuation —Perfekt/case/V2 success
 - Source2026-10-17-S04-E01: `Meine Schwester hat gestern beim Kundendienst nachgefragt, danach hat sie ihrem Kollegen eine Nachricht geschickt` independently fully correct. nachgefragt and geschickt, beim Kundendienst, ihrem Kollegen/Dat, eine Nachricht/Akk, sister→sie and danach V2 correct. Comma joining main clauses acceptable; optional two-sentence punctuation not an error.
@@ -808,7 +808,7 @@ S03-E10 independently correct obwohl clause-final habe and main-clause V2 verbes
 - `Gestern hat meine  Schwester ihren Kollegen benachrichtigt, danach hat sie den Termin bestätigt ` fully correct. ihren Kollegen Akk, hat benachrichtigt/hat bestätigt and both V2/explicit subject correct. Optional sentence split not a comma correction. No topic mastery promotion. Next new158/159 present pending.
 
 ## 2026-10-18 S01-E03 —Dat recipient and separable present
-- `Ich leihe meiner Schwester das Buch, und sie bringt es morgen zurück.` grammatical. Correct leihen Dat+Akk, sie/es, brings…zurück and future-reference morgen. Explicit لي requires mir: `Ich leihe meiner Schwester das Buch, und sie bringt es mir morgen zurück.`. No new grammar/mastery; next new162/161 Perfekt.
+- `Ich leihe meiner Schwester das Buch, und sie bringt es morgen zurück.` grammatical. Correct leihen Dat+Akk, sie/es, brings…zurück and future-reference morgen. Explicit Me requires mir: `Ich leihe meiner Schwester das Buch, und sie bringt es mir morgen zurück.`. No new grammar/mastery; next new162/161 Perfekt.
 
 ## 2026-10-18 S01-E04 —und and aufbewahrt
 - `Mein Bruder hat das Buch gestern erhalten, und hat er es aufbewahret ` -> `Mein Bruder hat das Buch gestern erhalten und er hat es aufbewahrt.`. Correct erhalten/es/er. und is outside clause position count, unlike danach: und er hat versus danach hat er. Shared subject+auxiliary und es aufbewahrt also valid. aufbewahren=auf+bewahren; be- base blocks extra ge, regular -t gives aufbewahrt without extra e. No mastery promotion; E05 transfers und into new166/160.
@@ -820,10 +820,10 @@ S03-E10 independently correct obwohl clause-final habe and main-clause V2 verbes
 - `Ich kümmere mich das Problem, und meine Schwester benachrichtige ihren Kollegen` -> `Ich kümmere mich um das Problem und meine Schwester benachrichtigt ihren Kollegen.`. Correct kümmere mich; full frame requires um+Akk. meine Schwester=sie -> benachrichtigt (ich benachrichtige). ihren Kollegen and und order correct. No new grammar mastery; next short due ihr command with159 while original pending preserved.
 
 ## 2026-10-18 S01-E07 —dated ihr command transfer
-- `Schickt das Buch morgen bitte zurück! ` is grammatical ihr command; add mir for explicit لي. Own-verb completion `Schickt mir das Buch morgen bitte zurück!`; bringing contrast `Bringt mir das Buch morgen bitte zurück!`. Command formation correct; missing recipient information separate. Imperativ stays practicing; original old question not completed by this new answer.
+- `Schickt das Buch morgen bitte zurück! ` is grammatical ihr command; add mir for explicit Me. Own-verb completion `Schickt mir das Buch morgen bitte zurück!`; bringing contrast `Bringt mir das Buch morgen bitte zurück!`. Command formation correct; missing recipient information separate. Imperativ stays practicing; original old question not completed by this new answer.
 
 ## 2026-10-18 S01-E08 —irregular participles and recipients
-- `Meine Schwester hat gestern das Buch geleihen, und ich habe es ihr heute zurückbringt` -> `Meine Schwester hat mir gestern das Buch geliehen und ich habe es ihr heute zurückgebracht.`. leihen -> hat geliehen; zurückbringen -> hat zurückgebracht (base bringen -> gebracht, separable zurück prefix). hat/habe and es ihr/und actor shift correct. mir needed in first clause for سلّفتني. No new grammar mastery; next167 Perfekt/161 varied transfer.
+- `Meine Schwester hat gestern das Buch geleihen, und ich habe es ihr heute zurückbringt` -> `Meine Schwester hat mir gestern das Buch geliehen und ich habe es ihr heute zurückgebracht.`. leihen -> hat geliehen; zurückbringen -> hat zurückgebracht (base bringen -> gebracht, separable zurück prefix). hat/habe and es ihr/und actor shift correct. mir needed in first clause for You turned me in. No new grammar mastery; next167 Perfekt/161 varied transfer.
 
 ## 2026-10-18 S01-E09 —reflexive Perfekt and retained success
 - `Mein Bruder hat gestern sich das Problem kümmert, und er hat die Quittung aufbewahrt` -> `Mein Bruder hat sich gestern um das Problem gekümmert und er hat die Quittung aufbewahrt.`. sich kümmern um -> hat sich um ... gekümmert; um+Akk retained across tenses. Correct hat/sich and independently correct aufbewahrt/und order separate from missing um and participle. Neutral sich-before-gestern model not treated as independent mandatory-order failure. No new mastery.
@@ -848,29 +848,29 @@ S03-E10 independently correct obwohl clause-final habe and main-clause V2 verbes
 - Source-frame repair repeated, target queue dueOct20. Correct verb forms/order/subject retained separately; no invented generalized case or gender failure.
 
 ## 2026-10-19-S01-E06 —participle repair, recipient/order unresolved
-- Both geliehen and zurückgebracht independently correct in fresh same-session transfer after E01 correction; not delayed retention for newly repaired geliehen. First clause omits explicit mir (سلّفني); bare das Buch geliehen can suggest borrowed rather than intended lent to me. Return es and ihm correctly selected, neutral unstressed order es ihm rather than ihm es. Place pronouns before heute naturally. danach habe ich is valid V2 and meaningful sequence; accept as alternative to und, no conjunction error. No model/hint for E06; prior E01 feedback known. No audio/global mastery.
+- Both geliehen and zurückgebracht independently correct in fresh same-session transfer after E01 correction; not delayed retention for newly repaired geliehen. First clause omits explicit mir (Turn me in); bare das Buch geliehen can suggest borrowed rather than intended lent to me. Return es and ihm correctly selected, neutral unstressed order es ihm rather than ihm es. Place pronouns before heute naturally. danach habe ich is valid V2 and meaningful sequence; accept as alternative to und, no conjunction error. No model/hint for E06; prior E01 feedback known. No audio/global mastery.
 - Preserve correct pronoun identities and verb forms separately from omitted mir and es ihm ordering. Recipient/order retestsOct20; no invented M08 gender failure.
 
-## ohne … zu / ohne dass — من غير ما
+## ohne … zu / ohne dass — without doing something
 - New main topic after full grammar/day search; no earlier lesson found. V185 ohne introduced as preposition/connector, no new verbs. All167 verbs/184 vocabulary audited.
-- Same doer: main clause, ohne + complements + zu + infinitive. No second subject, comma required. Ich schicke die Datei, ohne sie zu prüfen. = ببعت الملف من غير ما أراجعه. Ich gehe, ohne den Kaffee zu trinken. = بمشي من غير ما أشرب القهوة.
+- Same doer: main clause, ohne + complements + zu + infinitive. No second subject, comma required. Ich schicke die Datei, ohne sie zu prüfen. = I sold the file without checking it out. Ich gehe, ohne den Kaffee zu trinken. = Walking without drinking coffee.
 - Separable: prefix+zu+stem in one word: auszuschalten, zurückzubringen; Ich gehe, ohne das Licht auszuschalten. Inseparable and -ieren: zu benutzen, zu bestätigen, zu reparieren. Reflexive pronoun retained and matches implied doer: Ich gehe, ohne mich zu entschuldigen.
 - Fronting: Ohne die Anleitung zu lesen, benutze ich den Drucker. Entire infinitive group first, then finite main verb. Do not repeat ich in the ohne-zu group.
-- Different doers: ohne dass + subject + rest + final finite verb. Ich benutze das Auto, ohne dass mein Bruder es weiß. = بستخدم العربية من غير ما أخويا يعرف ده. Same doer may also use ohne dass: Ich schicke die Datei, ohne dass ich sie prüfe; ohne zu usually more compact. Different-doer prohibition applies to ordinary active construction; passive/implicit-subject advanced variants outside current practice.
+- Different doers: ohne dass + subject + rest + final finite verb. Ich benutze das Auto, ohne dass mein Bruder es weiß. = You'll use English without my brother knowing that. Same doer may also use ohne dass: Ich schicke die Datei, ohne dass ich sie prüfe; ohne zu usually more compact. Different-doer prohibition applies to ordinary active construction; passive/implicit-subject advanced variants outside current practice.
 - Perfekt main clause: Ich habe die Datei geschickt, ohne sie zu prüfen. No need to convert zu prüfen to a conjugated past form merely because main clause is past. Finite Perfekt with ohne dass: Ich habe das Auto benutzt, ohne dass mein Bruder es gewusst hat. Final participle+auxiliary. Independent tense choice follows intended meaning.
 - Advanced anterior infinitive reference only: Ich habe den Mietvertrag unterschrieben, ohne ihn gelesen zu haben. Earlier reading did not occur; PartizipII + zu haben/zu sein expresses anteriority, no mandatory anterior-form demand in ordinary introductory exercises.
-- Modal reference: Ich höre die Nachricht, ohne sie verstehen zu können. = بسمع الرسالة من غير ما أقدر أفهمها. Lexical infinitive then zu + modal infinitive; no double zu. Not assessed.
-- ohne already means absence; do not add nicht automatically: ohne zu fragen. Contrast weil ich nicht frage = لأني مش بسأل, um zu fragen = علشان أسأل. Special logical double negation outside beginner practice, not declared universally impossible.
+- Modal reference: Ich höre die Nachricht, ohne sie verstehen zu können. = Hearing the message without being able to understand it. Lexical infinitive then zu + modal infinitive; no double zu. Not assessed.
+- ohne already means absence; do not add nicht automatically: ohne zu fragen. Contrast weil ich nicht frage = Because I'm not asking, um zu fragen = To ask. Special logical double negation outside beginner practice, not declared universally impossible.
 - Noun construction: ohne + Akkusativ, no verb and normally no comma for bare noun phrase. ohne meinen Bruder, ohne das Ladekabel; Ich gehe ohne meinen Bruder. Register ohne V185, article/plural not applicable.
 - Case inside the infinitive group comes from its verb/preposition, not globally from ohne: ohne meinem Bruder zu helfen (helfen+Dat), ohne meinen Bruder zu fragen (fragen+Akk). Contrast noun-only ohne meinen Bruder.
-- Practical main patterns taught; rare passive/complex modal-perfect variants excluded from current scope. Examples are instruction, zero learner attempts. Use incremental complete Arabic-to-German sentences and later delayed retests only after actual practice.
+- Practical main patterns taught; rare passive/complex modal-perfect variants excluded from current scope. Examples are instruction, zero learner attempts. Use incremental complete English-to-German sentences and later delayed retests only after actual practice.
 
 ## 2026-10-19-S02-E01 —correct new structure, lexical/case repair
 - ohne...zu same-subject structure, comma, no repeated subject, final infinitive position, schickt...zurück and den Drucker correct. nachrichtigen -> benachrichtigen (whole inseparable verb; zu stays before it). Ihrem -> ihren: intended her lower-case ihr-, governed masculine Akk after benachrichtigen. Kollegen ending already correct. Distinguish correct new grammar structure from verb identity/case/capitalization repairs. No model/hint for exercise, no audio.
 - New grammar structure independently correct; M02 case error separate. Fresh separable E02 pending.
 
 ## 2026-10-19-S02-E02 answered 2026-10-20 —separable zu and noun gender
-- Correct ohne choice, omitted shared subject, comma and main läuft conjugation. zu mitnehmen -> mitzunehmen (separable mit+zu+nehmen); den Ladekabel -> das Ladekabel, neuter Akk. läuft valid walking reading of broad Arabic بيمشي; geht preferred intended leaving sense, not blanket lexical failure and not independent gehen evidence. New main dateOct20, original exercise ID preserved. No model/hint/audio.
+- Correct ohne choice, omitted shared subject, comma and main läuft conjugation. zu mitnehmen -> mitzunehmen (separable mit+zu+nehmen); den Ladekabel -> das Ladekabel, neuter Akk. läuft valid walking reading of broad English Walking; geht preferred intended leaving sense, not blanket lexical failure and not independent gehen evidence. New main dateOct20, original exercise ID preserved. No model/hint/audio.
 - Previously correct Ladekabel uses retained. No false laufen conjugation or isolated mitnehmen recall failure. Grammar queueOct21; supported next variant flagged.
 
 ## 2026-10-20-S01-E01 —supported separable-zu success
@@ -913,15 +913,15 @@ Conjunction structure:
 - Simple time contrast: **während** two ongoing actions versus **als** single past event, **wenn** repeated time or condition; not an absolute ban on past events with während.
 - Contrast sense can overlap with **aber** but während introduces a subordinate clause and uses verb-final order; **aber** coordinates normal main-clause order.
 
-Exercise pending **2026-10-22-S02-E01** Arabic-to-German full sentence (Präsens): «بينما أختي بتحضّر الأكل، أنا براجع الرسالة.» No German model before answer. Existing verbs: vorbereiten, prüfen; no new vocabulary items. Track first attempt separately from teaching examples.
+Exercise pending **2026-10-22-S02-E01** English-to-German full sentence (Präsens): «My sister grows to eat. I'm going through the letter.» No German model before answer. Existing verbs: vorbereiten, prüfen; no new vocabulary items. Track first attempt separately from teaching examples.
 
 
 
 ## Topic — seitdem (new 2026-10-23)
-**Meaning:** seitdem = since / from the time that (من ساعة ما). A past starting point linked to a continuing state or change. Newly taught as main topic, 0 independent learner attempts.
+**Meaning:** seitdem = since / from the time that (From an hour). A past starting point linked to a continuing state or change. Newly taught as main topic, 0 independent learner attempts.
 - **Conjunction** introduces subordinate clause with conjugated verb at end: `Seitdem ich in Deutschland wohne, lerne ich Deutsch.` The fronted subordinate clause is position one; `lerne ich` follows comma in main V2.
 - **Postposed clause:** `Ich lerne Deutsch, seitdem ich hier wohne.` Clause-final `wohne`.
-- **Präsens** with ongoing state begun in past: `Seitdem ich hier arbeite, lerne ich viel.` Do not automatically convert everything to Perfekt when Arabic says 'بقالي'.
+- **Präsens** with ongoing state begun in past: `Seitdem ich hier arbeite, lerne ich viel.` Do not automatically convert everything to Perfekt when English says 'Say it.'.
 - **Perfekt:** `Seitdem ich nach Deutschland gekommen bin, lerne ich Deutsch.` In subordinate clause Partizip II `gekommen` before final finite auxiliary `bin`.
 - **Modalverb:** `Seitdem ich hier wohne, muss ich mehr Deutsch sprechen.` In main clause `muss` V2 and infinitive `sprechen` final.
 - **Separable verb** within subordinate clause: `Seitdem ich früh aufstehe, habe ich mehr Zeit.` Unlike standalone main clauses, `aufstehe` remains attached at clause end.
@@ -929,12 +929,12 @@ Exercise pending **2026-10-22-S02-E01** Arabic-to-German full sentence (Präsens
 - **Independent time adverb seitdem = since then:** `Ich bin vor einem Jahr umgezogen. Seitdem wohne ich hier.` Since it is a fronted time adverb in a main clause, finite verb comes immediately next.
 - **seit + Dativ**, with a noun/duration: `seit einem Jahr`, `seit zwei Jahren`; **seitdem + full clause**. **vor + Dativ**: `vor einem Jahr` = one year ago, not ongoing duration. `Ich wohne seit einem Jahr hier` vs `Ich bin vor einem Jahr umgezogen`.
 - **während** expresses overlapping action (while/during), **seitdem** marks starting point and what followed.
-- New V188: `die Gewohnheit`, plural `die Gewohnheiten` (عادة); teacher-supplied example `Das ist eine gute Gewohnheit.` No production yet.
-- First unanswered E01 (Präsens, no German exercise model): «أخويا بيصحى بدري كل يوم، من ساعة ما بقى بيشتغل في ميونخ.»
+- New V188: `die Gewohnheit`, plural `die Gewohnheiten` (Usually); teacher-supplied example `Das ist eine gute Gewohnheit.` No production yet.
+- First unanswered E01 (Präsens, no German exercise model): «My brother wakes up with Drey every day, from an hour he's been working in Munich.»
 
 ## New grammar topic — Konjunktiv II (würde + Infinitiv), Nov02 S02
 
-Introduced simple conditional/hypothetical and polite wish expression using conjugated würde and a sentence-final main verb infinitive. Conjugation: ich würde, du würdest, er/sie/es würde, wir würden, ihr würdet, sie/Sie würden. Reference examples: Ich würde ein Auto kaufen. Ich würde gern in München arbeiten. Ich würde gern einen Kaffee bestellen. An deiner Stelle würde ich mehr Deutsch lernen. Wir würden morgen nach Berlin fahren. Distinguish hypothetical from present Indicative; do not infer mastery from teacher examples. Related weil clause already introduced. First **unanswered** Arabic→German independent sentence E01: «أنا كنت أحب أشتغل في ألمانيا، لأن عندي فرص كويسة هناك.» Do not show complete German answer before learner response. No assessment recorded yet.
+Introduced simple conditional/hypothetical and polite wish expression using conjugated würde and a sentence-final main verb infinitive. Conjugation: ich würde, du würdest, er/sie/es würde, wir würden, ihr würdet, sie/Sie würden. Reference examples: Ich würde ein Auto kaufen. Ich würde gern in München arbeiten. Ich würde gern einen Kaffee bestellen. An deiner Stelle würde ich mehr Deutsch lernen. Wir würden morgen nach Berlin fahren. Distinguish hypothetical from present Indicative; do not infer mastery from teacher examples. Related weil clause already introduced. First **unanswered** English→German independent sentence E01: «I used to like working in Germany, because I have a good chance there.» Do not show complete German answer before learner response. No assessment recorded yet.
 
 ## Futur I — 2026-11-04
 
@@ -950,7 +950,7 @@ See [rule sheet and targeted retest plan](../review_progress/GR02_RULES_AND_RETE
 
 ## Passiv — comprehensive A–Z lesson (2026-12-06)
 
-Status: taught, practice pending; not mastered. Learner explicitly requested registration and future training. A 16-page Arabic/German reference PDF (German_Passiv_A-Z_Arabic.pdf) was delivered in chat; PDF binary is not stored here. No learner quiz answers or independent passive exercises assessed in this lesson.
+Status: taught, practice pending; not mastered. Learner explicitly requested registration and future training. A 16-page English/German reference PDF (German_Passiv_A-Z_Arabic.pdf) was delivered in chat; PDF binary is not stored here. No learner quiz answers or independent passive exercises assessed in this lesson.
 
 - Vorgangspassiv: werden + Partizip II; Präsens wird repariert, Präteritum wurde repariert, Perfekt ist repariert worden, Plusquamperfekt war repariert worden, Futur I wird repariert werden, Futur II wird repariert worden sein. Distinguish worden (passive auxiliary) from geworden (become).
 - Akkusativ object becomes Nominativ; Dativ, governed Genitiv and prepositional complements retain their case. Agent optional von + Dat; cause/intermediary durch + Akk; instrument mit + Dat. Unpersönliches Passiv: Es wird gearbeitet / Heute wird gearbeitet / Den Kindern wird geholfen (singular auxiliary); distinguish placeholder es from true grammatical subject.
@@ -960,7 +960,7 @@ Status: taught, practice pending; not mastered. Learner explicitly requested reg
 - Limitations: possession/state verbs and weather predicates generally resist passive in their ordinary meanings; many activity verbs allow impersonal passive; reflexive passive is restricted, with exceptional impersonal constructions.
 - Konjunktiv II: würde repariert werden, wäre repariert worden, hätte repariert werden können. Konjunktiv I reported speech: werde repariert, sei repariert worden, müsse repariert werden. Bekommen-Passiv: Der Schüler bekommt die Regel erklärt (recipient becomes subject, Akkusativ object remains).
 - Alternatives: man + Aktiv; sich lassen + Infinitiv; sein + zu + Infinitiv; suitable -bar/-lich adjectives; gehören + Partizip II; Gerundiv (die zu überprüfenden Dokumente). Teach nuance and restrictions rather than automatic equivalence.
-- Future exercise sequence: 1) Präsens conversion and cases; 2) six tenses; 3) modals and subordinate order; 4) action vs state, impersonal and alternatives; 5) complex Arabic-to-German sentences integrating relative clauses, links and conditional. No scores until real answers. Preserve CR21 and prior review coverage.
+- Future exercise sequence: 1) Präsens conversion and cases; 2) six tenses; 3) modals and subordinate order; 4) action vs state, impersonal and alternatives; 5) complex English-to-German sentences integrating relative clauses, links and conditional. No scores until real answers. Preserve CR21 and prior review coverage.
 
 ## Relativsätze — follow-up requested (2026-12-06)
 
@@ -968,7 +968,7 @@ Earlier Nominativ lesson (2026-10-17) and later mixed Akkusativ/Dativ/prepositio
 
 ## Relativsätze — comprehensive A–Z lesson (2026-12-06)
 
-Status: taught, practice pending; not mastered. Learner requested comprehensive explanation following Passiv. A 22-page Arabic/German PDF reference (German_Relativsaetze_A-Z_Arabic.pdf) was prepared for delivery in chat; PDF binary is not stored in repository. 15 translation exercises with solutions are teaching/reference material, not independent learner evidence.
+Status: taught, practice pending; not mastered. Learner requested comprehensive explanation following Passiv. A 22-page English/German PDF reference (German_Relativsaetze_A-Z_Arabic.pdf) was prepared for delivery in chat; PDF binary is not stored in repository. 15 translation exercises with solutions are teaching/reference material, not independent learner evidence.
 
 - Relative pronoun gender/number from antecedent; case from its role inside relative clause. Table M/F/N/Pl: Nom der/die/das/die; Akk den/die/das/die; Dat dem/der/dem/denen; Gen dessen/deren/dessen/deren. Example Ich helfe dem Mann, der Deutsch lernt vs Der Mann, dem ich helfe, lernt Deutsch.
 - Subject vs direct object vs governed Dativ (helfen, vertrauen, antworten) and recipient; do not repeat object/subject pronoun in ordinary noun-relative clauses. Genitive possession: dessen Auto, deren Bruder; case and strong adjective ending of possessed noun independently determined, e.g. mit dessen neuem Auto. Genitive-governing verbs rare: der Opfer, deren wir gedenken (in context: die Opfer, deren wir gedenken).
@@ -977,7 +977,7 @@ Status: taught, practice pending; not mastered. Learner requested comprehensive 
 - dass introduces content, not a relative description; das may be article, relative or demonstrative pronoun. Commas around embedded relative; finite verb normally at end; separable verb reunites. Coordination, nested clauses, extraposition with clear antecedent; special formal personal-pronoun constructions Ich, der ich hier arbeite.
 - Six tenses, modal verbs, Ersatzinfinitiv exception (der hier hat arbeiten müssen), Konjunktiv II (dem ich hätte helfen können), Passiv event and state (der überprüft wird, die überprüft worden sind, dem geholfen wird), Passiv modal (der hätte überprüft werden müssen).
 - Alternatives welcher/welche/welches with Nom/Akk/Dat forms; Gen normally dessen/deren. Partizipialattribute: die dort arbeitende Frau, der gestern geschriebene Bericht, die angekommenen Gäste; adjective inflection. Restrictive and supplementary relatives both use commas in German.
-- Future practice: one Arabic-to-German sentence at a time; basic four cases, prepositions, possession, free relatives and integrated complex sentences with Passiv, subordinate connectors and modal/conditional structures. Track actual errors and independent attempts; do not count PDF examples or solutions as attempts. Preserve pending CR21 and prior review coverage.
+- Future practice: one English-to-German sentence at a time; basic four cases, prepositions, possession, free relatives and integrated complex sentences with Passiv, subordinate connectors and modal/conditional structures. Track actual errors and independent attempts; do not count PDF examples or solutions as attempts. Preserve pending CR21 and prior review coverage.
 
 ## Pronominaladverbien: wo(r)- and da(r)- (2026-12-06)
 
@@ -985,4 +985,4 @@ Status: taught, practice pending; not mastered. Learner requested comprehensive 
 - Insert `r` if the preposition begins with a vowel: `worauf/darauf`, `woran/daran`, `worüber/darüber`. Use `womit/damit`, `wofür/dafür`, `wovon/davon` before a consonant. The verb or expression still governs the preposition.
 - For people, use the preposition with the appropriate pronoun: `Auf wen wartest du? Ich warte auf ihn.` The chosen preposition determines the case.
 - A `da(r)-` form can anticipate a clause: `Ich denke daran, den Termin zu verschieben.` / `Ich denke daran, dass der Termin morgen ist.` In `Damit wir pünktlich ankommen, fahren wir früher`, `damit` is a purpose conjunction.
-- Learner completed five independent Arabic-to-German translations in [GR07](../review_progress/days/2026-12-06/GR07.json) on December 6. Correct target use: `worauf`, `mit wem` and `daran … zu`. Retest `darüber` and `damit` for things, and preserve the requested subject in questions. Retest due December 7.
+- Learner completed five independent English-to-German translations in [GR07](../review_progress/days/2026-12-06/GR07.json) on December 6. Correct target use: `worauf`, `mit wem` and `daran … zu`. Retest `darüber` and `damit` for things, and preserve the requested subject in questions. Retest due December 7.

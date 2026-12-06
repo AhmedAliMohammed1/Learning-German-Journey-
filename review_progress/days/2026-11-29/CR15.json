@@ -9,7 +9,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E01",
       "item_id": 282,
-      "prompt_ar": "يمسح بإيده بحنان على حيوان",
+      "prompt_en": "He's been wiped with his hands on an animal.",
       "reference": {
         "infinitive": "streicheln",
         "perfekt": "hat gestreichelt"
@@ -46,7 +46,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E02",
       "item_id": "V178",
-      "prompt_ar": "إفادة أو معلومة من جهة أو موظف",
+      "prompt_en": "A statement or information from one or another",
       "reference": {
         "german": "die Auskunft",
         "plural_or_reference": "die Auskünfte"
@@ -86,7 +86,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E03",
       "item_id": 136,
-      "prompt_ar": "يفصل حاجة عن حاجة تانية",
+      "prompt_en": "Something separates from something else.",
       "reference": {
         "infinitive": "trennen",
         "perfekt": "hat getrennt"
@@ -123,7 +123,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E04",
       "item_id": "V220",
-      "prompt_ar": "خصوصًا / بشكل خاص",
+      "prompt_en": "Especially / Especially.",
       "reference": {
         "german": "besonders",
         "plural_or_reference": "—"
@@ -157,7 +157,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E05",
       "item_id": 226,
-      "prompt_ar": "يتفق مع حد على مقابلة في وقت معين",
+      "prompt_en": "He agrees with someone on an interview at a certain time.",
       "reference": {
         "infinitive": "sich verabreden",
         "perfekt": "hat sich verabredet"
@@ -194,7 +194,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E06",
       "item_id": "V303",
-      "prompt_ar": "مطربة / مغنية",
+      "prompt_en": "female singer",
       "reference": {
         "german": "die Sängerin",
         "plural_or_reference": "die Sängerinnen"
@@ -234,7 +234,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E07",
       "item_id": 355,
-      "prompt_ar": "يعيش تجربة أو يمر بموقف بنفسه",
+      "prompt_en": "Lives an experiment or goes through the same situation.",
       "reference": {
         "infinitive": "erleben",
         "perfekt": "hat erlebt"
@@ -271,7 +271,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E08",
       "item_id": "V502",
-      "prompt_ar": "اختراق أو إنجاز كبير ونقلة نوعية (مثل إنجاز علمي)",
+      "prompt_en": "Intrusion or significant achievement and qualitative transfer (Like a scientific achievement)",
       "reference": {
         "german": "der Durchbruch",
         "plural_or_reference": "die Durchbrüche"
@@ -311,7 +311,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E09",
       "item_id": 132,
-      "prompt_ar": "يثبت برنامج على الكمبيوتر",
+      "prompt_en": "Confirms a computer program.",
       "reference": {
         "infinitive": "installieren",
         "perfekt": "hat installiert"
@@ -348,7 +348,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E10",
       "item_id": "V487",
-      "prompt_ar": "الحزام / سير التثبيت (مثل حزام الأمان)",
+      "prompt_en": "The belt / Consistency (Like a seat belt)",
       "reference": {
         "german": "der Gurt",
         "plural_or_reference": "die Gurte"
@@ -388,7 +388,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E11",
       "item_id": 276,
-      "prompt_ar": "يفعل / يعمل حاجة (زي: ماذا يمكنني أن أفعل؟)",
+      "prompt_en": "He does / Doing something (Like: What can I do?)",
       "reference": {
         "infinitive": "tun",
         "perfekt": "hat getan"
@@ -425,7 +425,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E12",
       "item_id": "V182",
-      "prompt_ar": "أداة للتشجيع أو الإلحاح أو الاعتراض حسب السياق (زي: تعالى بقى!)",
+      "prompt_en": "A tool for encouragement, urgency or objection by context (Like: Come stay!)",
       "reference": {
         "german": "doch",
         "plural_or_reference": "—"
@@ -459,7 +459,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E13",
       "item_id": 55,
-      "prompt_ar": "يفتح باب أو شباك",
+      "prompt_en": "Open a door or window.",
       "reference": {
         "infinitive": "öffnen",
         "perfekt": "hat geöffnet"
@@ -496,7 +496,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E14",
       "item_id": "V470",
-      "prompt_ar": "التالي / الآتي (مثل الأسئلة التالية)",
+      "prompt_en": "Next / Coming (Like the next questions)",
       "reference": {
         "german": "folgend",
         "plural_or_reference": "adjective inflection: folgende / folgender / folgendes / folgenden; e.g. die folgenden Fragen"
@@ -530,7 +530,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E15",
       "item_id": "V306",
-      "prompt_ar": "أستراليا",
+      "prompt_en": "Australia",
       "reference": {
         "german": "Australien",
         "plural_or_reference": "—"
@@ -541,7 +541,7 @@
       "status": "skipped",
       "kind": "retest",
       "source_exercise_id": "2026-11-29-S01-CR12-E04",
-      "learner_answer_raw": "فكك منها",
+      "learner_answer_raw": "Untie her.",
       "assessment_date": "2026-11-29",
       "hint_used": false,
       "results": {
@@ -565,7 +565,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E16",
       "item_id": "V016",
-      "prompt_ar": "اللغة الألمانية",
+      "prompt_en": "German",
       "reference": {
         "german": "Deutsch",
         "plural_or_reference": "—"
@@ -599,7 +599,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E17",
       "item_id": "V032",
-      "prompt_ar": "كل يوم",
+      "prompt_en": "every day",
       "reference": {
         "german": "jeden Tag",
         "plural_or_reference": "—"
@@ -633,7 +633,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E18",
       "item_id": "V365",
-      "prompt_ar": "النجاح / الإنجاز",
+      "prompt_en": "success",
       "reference": {
         "german": "der Erfolg",
         "plural_or_reference": "die Erfolge"
@@ -673,7 +673,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR15-E19",
       "item_id": "V035",
-      "prompt_ar": "محطة القطار",
+      "prompt_en": "train station",
       "reference": {
         "german": "der Bahnhof",
         "plural_or_reference": "die Bahnhöfe"

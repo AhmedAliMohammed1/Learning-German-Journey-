@@ -2,7 +2,7 @@
 
 Day **open**, active **2026-10-18-S01**, continuing batch **158–167** and activity **2026-10-17-S04-A01** fromOct17. Oct17-S04 paused on calendar rollover; Oct17 day remains unclosed.
 
-**Exact next unanswered 2026-10-18-S01-E02 —Perfekt:** «أختي بلّغت زميلها امبارح، وبعد كده أكدت الموعد.» No exercise-specific German model. Female subject, Akk ihren Kollegen and explicit follow-up subject; new163/164 already introduced.
+**Exact next unanswered 2026-10-18-S01-E02 —Perfekt:** «My sister swallowed her partner yesterday, and then I confirmed the date.» No exercise-specific German model. Female subject, Akk ihren Kollegen and explicit follow-up subject; new163/164 already introduced.
 
 **Previous fully correct answer** to original 2026-10-17-S04-E01, receivedOct18 in 2026-10-18-S01: `Meine Schwester hat gestern beim Kundendienst nachgefragt, danach hat sie ihrem Kollegen eine Nachricht geschickt`. Fully independent correct, no hint. Optional punctuation `Meine Schwester hat gestern beim Kundendienst nachgefragt. Danach hat sie ihrem Kollegen eine Nachricht geschickt.`. All Perfekt, recipient/case and V2/subject dimensions correct. Original ID and actual date preserved, not double counted.
 

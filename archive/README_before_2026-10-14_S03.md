@@ -11,7 +11,7 @@ Latest state **14 October 2026**: learner requested pause, save/upload everythin
 | Latest answered | 2026-10-14-S02-E09 |
 | Next unanswered | 2026-10-14-S02-E10 |
 
-On explicit continuation, Perfekt prompt: **أخويا قبل الاقتراح امبارح، وبعد كده اعتذر لزميله عن التأخير.**. Do not show German model before answer.
+On explicit continuation, Perfekt prompt: **My brother accepted the suggestion yesterday and then apologized to his colleague for being late.**. Do not show German model before answer.
 
 New batch 148–157 practicing; nine S02 responses/corrections saved. Correct forms/cases are separate from full sentence outcomes. Main remaining targets: irregular participles, besprechen den Vorschlag mit ihm, Dativ singular and reflexive preposition frames. All previous pending exercises retained, including S01-E06 and Oct13 S02-E05/S01-E03. No day closure or oral assessment inferred.
 

@@ -9,7 +9,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR19-E01",
       "item_id": "V094",
-      "prompt_ar": "القرب (زي: محطة القطار قريبة من هنا)",
+      "prompt_en": "proximity or vicinity (Like: The train station's close to here)",
       "reference": {
         "german": "die Nähe",
         "plural_or_reference": "—",
@@ -47,7 +47,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR19-E02",
       "item_id": "V350",
-      "prompt_ar": "العين",
+      "prompt_en": "eye",
       "reference": {
         "german": "das Auge",
         "plural_or_reference": "die Augen",
@@ -88,7 +88,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR19-E03",
       "item_id": "V442",
-      "prompt_ar": "مؤلف موسيقي / ملحّن",
+      "prompt_en": "Music writer / Salt.",
       "reference": {
         "german": "der Komponist / die Komponistin",
         "plural_or_reference": "die Komponisten / die Komponistinnen (Komponisten auch Akk./Dat./Gen. Singular maskulin)",
@@ -129,7 +129,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR19-E04",
       "item_id": "V150",
-      "prompt_ar": "في البيت (مش إلى البيت)",
+      "prompt_en": "at home (I'm not home)",
       "reference": {
         "german": "zu Hause",
         "plural_or_reference": "—",
@@ -164,7 +164,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR19-E05",
       "item_id": "V571",
-      "prompt_ar": "بالصدفة / بشكل غير مقصود",
+      "prompt_en": "By accident / Unintentionally.",
       "reference": {
         "german": "zufällig",
         "plural_or_reference": "Adjektiv/Adverb; zufälliger; am zufälligsten (selten); related noun der Zufall V565",
@@ -199,7 +199,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR19-E06",
       "item_id": "V390",
-      "prompt_ar": "مادة غذائية / نوع من الأكل",
+      "prompt_en": "Food / Some kind of food.",
       "reference": {
         "german": "das Nahrungsmittel",
         "plural_or_reference": "die Nahrungsmittel",
@@ -240,7 +240,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR19-E07",
       "item_id": "V002",
-      "prompt_ar": "الموبايل / الهاتف المحمول",
+      "prompt_en": "Mobile / Mobile phone.",
       "reference": {
         "german": "das Handy",
         "plural_or_reference": "die Handys",

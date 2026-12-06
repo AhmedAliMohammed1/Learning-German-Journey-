@@ -11,7 +11,7 @@
     {
       "exercise_id": "2026-11-07-S01-E31",
       "verb_id": 119,
-      "prompt_ar": "يحوّل فلوس عن طريق البنك",
+      "prompt_en": "Transfers money through the bank.",
       "answer": "überweisen",
       "target": "überweisen",
       "outcome": "independent_correct",
@@ -20,7 +20,7 @@
     {
       "exercise_id": "2026-11-07-S01-E32",
       "verb_id": 99,
-      "prompt_ar": "يشغّل جهاز أو النور",
+      "prompt_en": "Playing a device or light.",
       "answer": "einschalten",
       "target": "einschalten",
       "outcome": "independent_correct",
@@ -29,7 +29,7 @@
     {
       "exercise_id": "2026-11-07-S01-E33",
       "verb_id": 190,
-      "prompt_ar": "يتعطّل أو يبوظ، زي عربية",
+      "prompt_en": "He's stalling or popping, like a Arab.",
       "answer": "kaputtgehen",
       "target": "kaputtgehen",
       "outcome": "independent_correct",
@@ -38,7 +38,7 @@
     {
       "exercise_id": "2026-11-07-S01-E34",
       "verb_id": 29,
-      "prompt_ar": "يحتاج حاجة",
+      "prompt_en": "He needs something.",
       "answer": "brauchen",
       "target": "brauchen",
       "outcome": "independent_correct",
@@ -47,7 +47,7 @@
     {
       "exercise_id": "2026-11-07-S01-E35",
       "verb_id": 164,
-      "prompt_ar": "يبلّغ حد أو يخطره بحاجة",
+      "prompt_en": "Tell someone or notify him needs.",
       "answer": "benachrichtigen",
       "target": "benachrichtigen",
       "outcome": "independent_correct",
@@ -56,7 +56,7 @@
     {
       "exercise_id": "2026-11-07-S01-E36",
       "verb_id": 76,
-      "prompt_ar": "يستأجر حاجة، زي شقة أو عربية",
+      "prompt_en": "He rents something, like an apartment or an Arab.",
       "answer": "mieten",
       "target": "mieten",
       "outcome": "independent_correct",
@@ -65,7 +65,7 @@
     {
       "exercise_id": "2026-11-07-S01-E37",
       "verb_id": 54,
-      "prompt_ar": "يُقعّد حد على كرسي أو يضعه في وضع الجلوس",
+      "prompt_en": "He puts someone in a chair or puts him in a seat.",
       "answer": "setzen",
       "target": "setzen",
       "outcome": "independent_correct",
@@ -74,7 +74,7 @@
     {
       "exercise_id": "2026-11-07-S01-E38",
       "verb_id": 143,
-      "prompt_ar": "يحدّث برنامج أو بيانات",
+      "prompt_en": "Talking a show or a yawn.",
       "answer": "aktualisieren",
       "target": "aktualisieren",
       "outcome": "independent_correct",
@@ -83,7 +83,7 @@
     {
       "exercise_id": "2026-11-07-S01-E39",
       "verb_id": 8,
-      "prompt_ar": "يسكن في مكان",
+      "prompt_en": "He lives in a place.",
       "answer": "wohnen",
       "target": "wohnen",
       "outcome": "independent_correct",
@@ -92,7 +92,7 @@
     {
       "exercise_id": "2026-11-07-S01-E40",
       "verb_id": 246,
-      "prompt_ar": "يخلّص أكله كله",
+      "prompt_en": "Get rid of all of it.",
       "answer": "aufessen",
       "target": "aufessen",
       "outcome": "independent_correct",

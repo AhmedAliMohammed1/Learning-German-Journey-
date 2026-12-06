@@ -4,12 +4,12 @@
   "date": "2026-11-29",
   "mode": "isolated_recall",
   "status": "graded",
-  "instructions": "Arabic to German; for nouns include article and plural where applicable; other entries use canonical form. If unknown write مش فاكر.",
+  "instructions": "Arabic to German; for nouns include article and plural where applicable; other entries use canonical form. If unknown write I don't remember.",
   "prompts": [
     {
       "exercise_id": "2026-11-29-S01-CR13-E01",
       "item_id": "V062",
-      "prompt_ar": "المساعدة",
+      "prompt_en": "help",
       "reference": {
         "german": "die Hilfe",
         "plural_or_reference": "die Hilfen"
@@ -48,7 +48,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR13-E02",
       "item_id": "V035",
-      "prompt_ar": "محطة القطار",
+      "prompt_en": "train station",
       "reference": {
         "german": "der Bahnhof",
         "plural_or_reference": "die Bahnhöfe"
@@ -87,7 +87,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR13-E03",
       "item_id": "V379",
-      "prompt_ar": "الحيوان",
+      "prompt_en": "Animal.",
       "reference": {
         "german": "das Tier",
         "plural_or_reference": "die Tiere"
@@ -126,7 +126,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR13-E04",
       "item_id": "V070",
-      "prompt_ar": "لاحقًا / بعدين",
+      "prompt_en": "later / After.",
       "reference": {
         "german": "später",
         "plural_or_reference": "—"
@@ -159,7 +159,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR13-E05",
       "item_id": "V220",
-      "prompt_ar": "خصوصًا / بشكل خاص",
+      "prompt_en": "Especially / Especially.",
       "reference": {
         "german": "besonders",
         "plural_or_reference": "—"
@@ -192,7 +192,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR13-E06",
       "item_id": "V470",
-      "prompt_ar": "التالي / الآتي (مثل الأسئلة التالية)",
+      "prompt_en": "Next / Coming (Like the next questions)",
       "reference": {
         "german": "folgend",
         "plural_or_reference": "adjective inflection: folgende / folgender / folgendes / folgenden; e.g. die folgenden Fragen"
@@ -225,7 +225,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR13-E07",
       "item_id": "V015",
-      "prompt_ar": "الشركة",
+      "prompt_en": "company",
       "reference": {
         "german": "die Firma",
         "plural_or_reference": "die Firmen"
@@ -264,7 +264,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR13-E08",
       "item_id": "V487",
-      "prompt_ar": "الحزام / سير التثبيت (مثل حزام الأمان)",
+      "prompt_en": "The belt / Consistency (Like a seat belt)",
       "reference": {
         "german": "der Gurt",
         "plural_or_reference": "die Gurte"
@@ -303,7 +303,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR13-E09",
       "item_id": "V319",
-      "prompt_ar": "مهم",
+      "prompt_en": "important",
       "reference": {
         "german": "wichtig",
         "plural_or_reference": "—"
@@ -336,7 +336,7 @@
     {
       "exercise_id": "2026-11-29-S01-CR13-E10",
       "item_id": "V080",
-      "prompt_ar": "الوالدان / الأب والأم",
+      "prompt_en": "parents / Father and mother.",
       "reference": {
         "german": "die Eltern",
         "plural_or_reference": "plural only in this meaning"

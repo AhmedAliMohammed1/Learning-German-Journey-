@@ -3,13 +3,13 @@
 Day open; active session **2026-10-14-S02**, menu 4 → new verbs 2. Batch **148–157** introduced with Präsens and Perfekt references; E01 answered: new-verb/purpose forms independently correct, helfe → Hilfe noun correction; not full correct, no mastery claim.
 
 Next unanswered **2026-10-14-S02-E10**, Perfekt:
-> أخويا قبل الاقتراح امبارح، وبعد كده اعتذر لزميله عن التأخير.
+> My brother accepted the suggestion yesterday and then apologized to his colleague for being late.
 
-New words: V173 der Vorschlag / die Vorschläge = اقتراح; V174 das Problem / die Probleme = مشكلة. V173 practicing after correct den Vorschlag; V174 practicing after correct das Problem.
+New words: V173 der Vorschlag / die Vorschläge = suggestion; V174 das Problem / die Probleme = problem. V173 practicing after correct den Vorschlag; V174 practicing after correct das Problem.
 
 Counts: **157 verbs / 174 vocabulary / 33 documented sessions**. Practice approximately 70% new material, 30% embedded history, both tenses. Current weak M32/M34; M08 improving. Use actual recorded evidence, not counts for mastery.
 
-S01 remains paused: E01/E02/E04 fully correct independently; E03 missing es after support; E05 schlaft needs schläft. Unanswered **2026-10-14-S01-E06**: «علشان أخويا يقدر يقرأ دليل التعليمات، أختي طبعت نسخة امبارح.» Damit and schlafen retests due 2026-10-15. Old Oct13 S02-E05/S01-E03 and all other history retained. Oct13 remains open.
+S01 remains paused: E01/E02/E04 fully correct independently; E03 missing es after support; E05 schlaft needs schläft. Unanswered **2026-10-14-S01-E06**: «My sister printed a copy yesterday so my brother could read the instruction manual.» Damit and schlafen retests due 2026-10-15. Old Oct13 S02-E05/S01-E03 and all other history retained. Oct13 remains open.
 
 No new audio assessment. Local save complete; remote sync pending. Previous summary preserved at archive/CURRENT_STATE_before_2026-10-14_S02.md.
 

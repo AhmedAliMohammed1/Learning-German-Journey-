@@ -2,7 +2,7 @@
 
 Day open; active **2026-10-18-S01**, ongoing batch158–167/activity2026-10-17-S04-A01. Oct17 day unclosed, sourceS04 paused on rollover. **167 verbs /183 vocabulary /42 sessions;1 today.**
 
-**Exact next unanswered 2026-10-18-S01-E03 —Präsens:** «أنا بسلّف أختي الكتاب، وهي بترجّعه لي بكرة.» No German exercise model. New158leihen/159zurückbringen with Dat recipient/Akk book, separable present, book pronoun and sister subject.
+**Exact next unanswered 2026-10-18-S01-E03 —Präsens:** «I'm handing over my sister's book, and she's bringing it back to me tomorrow.» No German exercise model. New158leihen/159zurückbringen with Dat recipient/Akk book, separable present, book pronoun and sister subject.
 
 **Latest E02 raw:** `Gestern hat meine  Schwester ihren Kollegen benachrichtigt, danach hat sie den Termin bestätigt `
 

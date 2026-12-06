@@ -1,68 +1,68 @@
 # German Learning Journey 🇩🇪
 
-> **Latest saved state — 13 October 2026:** مذاكرتنا **متوقفة مؤقتًا** بطلب المتعلم، واليوم لسه **مفتوح**، مش متقفل. آخر جلسة **2026-10-13-S02** (مراجعة آخر الحاجات)، وآخر سؤال اتجاوب هو **E04**. الجلسة متوقفة عند **E05** اللي لسه من غير إجابة.
+> **Latest saved state — 13 October 2026:** Our tickets **Temporary stop.** at the learner's request, and the day is still **Open.**I'm not locked. Last session **2026-10-13-S02** (Checking the last of the things), and the last question answered was **E04**. The hearing's on hold **E05** which is still unanswered.
 
-## لوحة التقدم الحالية
+## Current progress sheet
 
-| العنصر | العدد / الحالة |
+| Component | Number / Status |
 | --- | --- |
-| إجمالي الأفعال المتعلَّمة (introduced) | **147** — **مش** معنى كده إنها كلها مُتقنة |
-| إجمالي الكلمات المسجلة | **171** — برضه مش عدد المُتقن |
-| الجلسات ذات IDs موثقة | **31** — بعضها سجله تاريخي جزئي |
-| آخر يوم دراسة | **2026-10-13** — **open, paused** |
-| الجلسة المتوقفة | **2026-10-13-S02** |
-| آخر إجابة مكتملة | **2026-10-13-S02-E04** |
-| السؤال القادم غير المجاب عنه | **2026-10-13-S02-E05** |
+| Total verbs studied (introduced) | **147** — **I'm not.** mean that all of them have been mastered |
+| Total registered vocabulary entries | **171** — His satisfaction is not the perfect number |
+| Meetings IDs Documented | **31** — Some entries have only partial historical records |
+| Last day of study | **2026-10-13** — **open, paused** |
+| Stop session | **2026-10-13-S02** |
+| Last full answer | **2026-10-13-S02-E04** |
+| Next unanswered question | **2026-10-13-S02-E05** |
 
-### هنكمل منين؟
+### They're full of who?
 
-**[Perfekt]** امبارح أخويا أجّل الموعد ليوم الجمعة، وبعد كده بعت رسالة لأخته.
+**[Perfekt]** Yesterday my brother postponed the appointment until Friday and then sent his sister a message.
 
-المطلوب تدريب `verschieben` في Perfekt، و`den Termin` و`seiner Schwester` Dativ. **لسه مفيش إجابة على السؤال ده؛ متعرضش الترجمة قبل محاولة المتعلم.**
+Training required `verschieben` In PerfektAnd`den Termin` And`seiner Schwester` Dativ. **The learner has not answered this question yet. Wait for their attempt before showing the translation.**
 
-وفي تمرين قديم متوقف محفوظ برضه: **2026-10-13-S01-E03** — أختي بتختار المرفق، وبعد كده بتضيفه للرسالة. باقي التمارين المؤجلة والاختبارات محفوظة في `progress.json` من غير اعتبارها متحلّة.
+An earlier paused exercise is also saved: **2026-10-13-S01-E03** — My sister selects the attachment and then adds it to the message. The other deferred exercises and tests are saved in `progress.json` and remain unsolved.
 
-### ملخص آخر 4 أسئلة
+### Other summary 4 Questions
 
-S02-E01 حتى E04 اتجاوبوا واتصححوا. الآتي أهم نقط المراجعة:
-- `hat ausgewählt`، `hat aktualisiert`، `hat entfernt`، وترتيب `danach hat sie/er` صح.
-- `hinzufügen` في Perfekt = **hat hinzugefügt**؛ لازم ضمير المفعول `sie` عن `die Datei` وDativ `der Nachricht`.
-- `das Programm` محايد، و`ihrem Kollegen` = لزميلها. `die Nachricht` = نفس الرسالة المذكورة.
-- `gelöscht` ممكن يكون بديل صحيح لـ`entfernt` حسب المعنى، لكن مش دليل على حفظ فعل `entfernen` إلا لما يُستخدم.
+S02-E01 Even E04 Respond and correct. The main review points follow:
+- `hat ausgewählt`- What? `hat aktualisiert`- What? `hat entfernt`And arrange `danach hat sie/er` Right.
+- `hinzufügen` In Perfekt = **hat hinzugefügt**Conscientiousness must be in effect `sie` About `die Datei` And...Dativ `der Nachricht`.
+- `das Programm` Neutral,`ihrem Kollegen` = For her colleague. `die Nachricht` = the same message mentioned earlier.
+- `gelöscht` may be a valid alternative to`entfernt` depending on the meaning, but does not demonstrate recall of the verb `entfernen` Except for what's used.
 
-**التركيز على الأخطاء:** M32/M34 محتاجين تدريب، والضمائر وحالات Dativ/Akkusativ تتكرر في سياق أفعال جديدة. لا نستنتج مستواك الشفهي من الكتابة.
+**Focus on mistakes:** M32/M34 need more practice, along with pronouns and cases Dativ/Akkusativ recur in the context of new verbs. Written work does not establish spoken proficiency.
 
-## ابدأ أي شات جديد
+## Start anything new.
 
 `Continue my German Journey from AhmedAliMohammed1/Learning-German-Journey-. Read START_HERE.md first.`
 
-ابدأ من [START_HERE.md](START_HERE.md)، واقرأ [CURRENT_STATE.md](CURRENT_STATE.md) و[progress.json](progress.json) وآخر ملف يوم. **الصيانة والتوقف المؤقت مش جلسة مذاكرة جديدة.**
+Start who [START_HERE.md](START_HERE.md)And read [CURRENT_STATE.md](CURRENT_STATE.md) And...[progress.json](progress.json) And the last one. **Maintenance and pauses do not start a new study session.**
 
-القائمة الرئيسية: 1. مراجعة شاملة، 2. مراجعة جزء معين، 3. نكمل آخر جلسة، 4. يوم جديد (قاعدة/أفعال)، 5. أعرض تقدمي، 6. التحدث، 7. المحادثة، 8. القراءة، 9. السماعي.
+Main list: 1. Comprehensive audit, 2. Review of a particular part, 3. We're completing the last session 4. New day (Rule./Acts)- What? 5. I'm offering my progress 6. Talking, 7. Conversation, 8. Reading, 9. Hearing.
 
-## هيكل المستودع
+## Warehouse structure
 
-| الملف | محتواه |
+| file | Contained |
 | --- | --- |
-| [START_HERE.md](START_HERE.md) | البروتوكول والقائمة وتوزيع جلسات المذاكرة |
-| [CURRENT_STATE.md](CURRENT_STATE.md) | **ملخص الحالة الحية** ونقطة الاستكمال |
-| [progress.json](progress.json) | السجل المنظم الموثوق: الأفعال والكلمات والأخطاء ونتائج التمارين |
-| [LEARNING_PROFILE.md](LEARNING_PROFILE.md) | تفضيلات المتعلم |
-| [AGENTS.md](AGENTS.md) | تعليمات الوكلاء |
-| [curriculum/verbs.md](curriculum/verbs.md) | 147 فعل في جدول واحد، Präsens / Perfekt / الاستخدام |
-| [curriculum/vocabulary.md](curriculum/vocabulary.md) | 171 كلمة/تعبير، الأداة والجمع والحالة |
-| [curriculum/grammar.md](curriculum/grammar.md) | القواعد المدروسة وأمثلة الممارسة |
-| [MISTAKE_PATTERNS.md](MISTAKE_PATTERNS.md) | أدلة أخطاء قديمة وحالية؛ الحالة الموثوقة في JSON |
-| [days/](days/) | سجل يوم واحد لكل تاريخ برلين |
-| [templates/DAY_TEMPLATE.md](templates/DAY_TEMPLATE.md) | نموذج يوم جديد |
-| [REPOSITORY_HEALTH.md](REPOSITORY_HEALTH.md) | فحوصات الاتساق وحدود السجل القديم |
-| [archive/](archive/) | نسخ التقارير التاريخية السابقة محفوظة بدون فقدان |
+| [START_HERE.md](START_HERE.md) | The protocol, menu and study session structure |
+| [CURRENT_STATE.md](CURRENT_STATE.md) | **Summary of the living situation** And the completion point |
+| [progress.json](progress.json) | The authoritative structured record: Verbs, vocabulary, mistakes and exercise results |
+| [LEARNING_PROFILE.md](LEARNING_PROFILE.md) | Learning preferences |
+| [AGENTS.md](AGENTS.md) | Agents' instructions |
+| [curriculum/verbs.md](curriculum/verbs.md) | 147 He did on one schedule, Präsens / Perfekt / Use |
+| [curriculum/vocabulary.md](curriculum/vocabulary.md) | 171 Word./expression, article, plural and status |
+| [curriculum/grammar.md](curriculum/grammar.md) | Grammar studied and examples used in practice |
+| [MISTAKE_PATTERNS.md](MISTAKE_PATTERNS.md) | Earlier and current evidence of mistakes. Check the recorded status in JSON |
+| [days/](days/) | One daily record for each calendar date in Berlin |
+| [templates/DAY_TEMPLATE.md](templates/DAY_TEMPLATE.md) | New day model |
+| [REPOSITORY_HEALTH.md](REPOSITORY_HEALTH.md) | Consistency checks and limitations of older records |
+| [archive/](archive/) | Previous reports are preserved in the archive |
 
-## القواعد المهمة
+## Important rules
 
-- أفعال جديدة: نراجع جدول الأفعال والكلمات بالكامل علشان نتأكد إنها جديدة فعلًا. كل فعل جديد يُضاف في نفس القائمة المفتوحة، مع Präsens + Perfekt.
-- في تدريب الجمل: السؤال **عربي → ألماني**، سؤال واحد كل مرة، والمتعلم يكتب الجملة كاملة. نصحّح بعد الإجابة وبالمصري.
-- عند التوقف: احفظ السؤال القادم بإجابته `null` وحالة `pending`، واحفظ الإجابات الأصلية كما اتكتبت والتصحيحات؛ ما تقفلش اليوم إلا لو المتعلم طلب كده بوضوح.
-- حالة `introduced` أو `practicing` **مش** مساوية لـ`mastered`. تمرين كتابي ناجح لا يعني إتقان النطق أو الاستماع.
+- New acts: Check the full verb and vocabulary tables to confirm that the items are new. Add every new verb to the same open-ended list, with Präsens + Perfekt.
+- in sentence practice: Question **Arab → German.**, one question at a time. The learner writes the whole sentence. Give feedback after the learner answers.
+- When you stop: Save the next question with its answer `null` And a situation `pending`, and keep the original answers and corrections. Only close the day when the learner explicitly asks.
+- Case `introduced` Or `practicing` **I'm not.** Equally`mastered`. A successful written exercise does not establish pronunciation or listening ability.
 
-النسخ القديمة الطويلة من README وCURRENT_STATE موجودة في [archive](archive/) للرجوع التاريخي فقط، مش نقطة الاستكمال الحالية.
+Earlier, longer versions of README And...CURRENT_STATE It's in me [archive](archive/) for historical reference. See the current checkpoint to resume.

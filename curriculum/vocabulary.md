@@ -4,707 +4,707 @@
 
 ## Unified vocabulary inventory
 
-| ID | German (article for nouns) | Plural / reference form | Egyptian Arabic | Example (German) | Example translation (Egyptian Arabic) | Type | Status |
+| ID | German (article for nouns) | Plural / reference form | English | Example (German) | Example translation (English) | Type | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| V001 | die Antwort | die Antworten | الإجابة | Ich habe eine Antwort bekommen. | أنا جالي رد. | noun | introduced |
-| V002 | das Handy | die Handys | الهاتف | Mein Handy ist kaputt. | موبايلي بايظ. | noun | introduced |
-| V003 | die Nachricht | die Nachrichten | الرسالة | Ich schreibe dir eine Nachricht. | أنا بكتبلك رسالة. | noun | introduced |
-| V004 | der Bruder | die Brüder | الأخ | Mein Bruder wohnt in Berlin. | أخويا ساكن في برلين. | noun | introduced |
-| V005 | die Schwester | die Schwestern | الأخت | Meine Schwester lernt Deutsch. | أختي بتتعلم ألماني. | noun | introduced |
-| V006 | die Mutter | die Mütter | الأم | Meine Mutter kocht heute. | أمي بتطبخ النهارده. | noun | introduced |
-| V007 | der Vater | die Väter | الأب | Mein Vater arbeitet im Krankenhaus. | أبويا بيشتغل في المستشفى. | noun | introduced |
-| V008 | der Lehrer | die Lehrer | المدرس | Der Lehrer erklärt die Regel. | المدرس بيشرح القاعدة. | noun | introduced |
-| V009 | das Buch | die Bücher | الكتاب | Ich lese ein Buch. | أنا بقرأ كتاب. | noun | practicing |
-| V010 | das Bild | die Bilder | الصورة | Das Bild hängt an der Wand. | الصورة معلقة على الحيطة. | noun | introduced |
-| V011 | das Geschenk | die Geschenke | الهدية | Das Geschenk ist für dich. | الهدية دي ليك. | noun | introduced |
-| V012 | der Autoschlüssel | die Autoschlüssel | مفتاح السيارة | Ich finde meinen Autoschlüssel nicht. | مش لاقي مفتاح عربيتي. | noun | introduced |
-| V013 | der Schlüssel | die Schlüssel | المفتاح | Wo ist mein Schlüssel? | مفتاحي فين؟ | noun | introduced |
-| V014 | der Zug | die Züge | القطار | Der Zug kommt um acht Uhr. | القطر جاي الساعة تمانية. | noun | introduced |
-| V015 | die Firma | die Firmen | الشركة | Die Firma sucht neue Mitarbeiter. | الشركة بتدور على موظفين جدد. | noun | introduced |
-| V016 | Deutsch | — | الألماني | Ich lerne jeden Tag Deutsch. | أنا بتعلم ألماني كل يوم. | language_name | introduced |
-| V017 | München | — | ميونخ | Ich fahre morgen nach München. | أنا مسافر ميونخ بكرة. | place_name | introduced |
-| V018 | etwas | — | شيء | Möchtest du etwas trinken? | تحب تشرب حاجة؟ | adverb_or_adjective | introduced |
-| V019 | heute | — | اليوم | Heute habe ich viel zu tun. | النهارده ورايا حاجات كتير أعملها. | adverb_or_adjective | introduced |
-| V020 | dort | — | هناك | Dort ist der Bahnhof. | هناك محطة القطار. | adverb_or_adjective | introduced |
-| V021 | die Rechnung | die Rechnungen | الفاتورة | Ich muss die Rechnung bezahlen. | لازم أدفع الفاتورة. | noun | introduced |
-| V022 | der Apfel | die Äpfel | التفاحة | Ich esse einen Apfel. | أنا باكل تفاحة. | noun | introduced |
-| V023 | das Essen | — | الطعام | Das Essen schmeckt gut. | الأكل طعمه حلو. | noun | introduced |
-| V024 | spät | — | متأخر | Ich komme heute etwas spät. | أنا هاجي متأخر شوية النهارده. | adverb_or_adjective | introduced |
-| V025 | früh | — | مبكر | Ich stehe morgen früh auf. | أنا بصحى بدري بكرة. | adverb_or_adjective | introduced |
-| V026 | der Stuhl | die Stühle | الكرسي | Der Stuhl steht am Fenster. | الكرسي جنب الشباك. | noun | introduced |
-| V027 | die Tür | die Türen | الباب | Bitte schließ die Tür. | اقفل الباب من فضلك. | noun | practicing |
-| V028 | vor der Tür | — | أمام الباب | Mein Paket steht vor der Tür. | الطرد بتاعي قدام الباب. | expression | introduced |
-| V029 | das Geld | — | المال | Ich brauche etwas Geld. | أنا محتاج شوية فلوس. | noun | introduced |
-| V030 | der Name | die Namen | الاسم | Wie ist dein Name? | اسمك إيه؟ | noun | introduced |
-| V031 | am Abend | — | في المساء | Am Abend sehe ich einen Film. | بالليل بتفرج على فيلم. | expression | introduced |
-| V032 | jeden Tag | — | كل يوم | Ich lerne jeden Tag Deutsch. | أنا بتعلم ألماني كل يوم. | expression | introduced |
-| V033 | deshalb | — | لذلك | Ich bin krank, deshalb bleibe ich zu Hause. | أنا عيان، عشان كده هفضل في البيت. | adverb_or_adjective | introduced |
-| V034 | die Wohnung | die Wohnungen | الشقة | Ich suche eine neue Wohnung. | أنا بدور على شقة جديدة. | noun | introduced |
-| V035 | der Bahnhof | die Bahnhöfe | محطة القطار | Wir treffen uns am Bahnhof. | هنتقابل في محطة القطار. | noun | introduced |
-| V036 | die Tasse | die Tassen | الكوب | Ich möchte eine Tasse Tee. | عايز كوباية شاي. | noun | introduced |
-| V037 | das Krankenhaus | die Krankenhäuser | المستشفى | Das Krankenhaus ist in der Nähe. | المستشفى قريبة. | noun | introduced |
-| V038 | der Job | die Jobs | الوظيفة | Ich suche einen neuen Job. | أنا بدور على شغل جديد. | noun | introduced |
-| V039 | die Geldbörse | die Geldbörsen | المحفظة | Meine Geldbörse liegt in der Tasche. | محفظتي في الشنطة. | noun | introduced |
-| V040 | der Nachbar | die Nachbarn | الجار | Mein Nachbar ist sehr freundlich. | جاري لطيف جدًا. | noun | introduced |
-| V041 | die Adresse | die Adressen | العنوان | Kannst du mir deine Adresse schicken? | ممكن تبعتلي عنوانك؟ | noun | introduced |
-| V042 | das Abendessen | die Abendessen | العشاء | Das Abendessen ist um sieben Uhr fertig. | العشا هيكون جاهز الساعة سبعة. | noun | introduced |
-| V043 | das Hemd | die Hemden | القميص | Ich trage heute ein weißes Hemd. | أنا لابس قميص أبيض النهارده. | noun | practicing |
-| V044 | die Regel | die Regeln | القاعدة | Diese Regel ist einfach. | القاعدة دي سهلة. | noun | introduced |
-| V045 | die Prüfung | die Prüfungen | الامتحان | Morgen habe ich eine Prüfung. | عندي امتحان بكرة. | noun | introduced |
-| V046 | das Wasser | — | الماء | Ich trinke ein Glas Wasser. | أنا بشرب كوباية مية. | noun | introduced |
-| V047 | die Milch | — | الحليب | Ich brauche Milch für den Kaffee. | أنا محتاج لبن للقهوة. | noun | introduced |
-| V048 | die Suppe | die Suppen | الحساء | Die Suppe ist heiß. | الشوربة سخنة. | noun | introduced |
-| V049 | der Salat | die Salate | السلطة | Ich esse einen Salat. | أنا باكل سلطة. | noun | introduced |
-| V050 | am Wochenende | — | في عطلة نهاية الأسبوع | Am Wochenende besuche ich meine Eltern. | في الويك إند بزور أهلي. | expression | introduced |
-| V051 | unter der Woche | — | خلال أيام الأسبوع | Unter der Woche arbeite ich viel. | خلال أيام الأسبوع بشتغل كتير. | expression | introduced |
-| V052 | gut | — | جيد / جيدًا | Mir geht es heute gut. | أنا كويس النهارده. | adverb_or_adjective | introduced |
-| V053 | der Morgen | die Morgen | الصباح | Jeden Morgen trinke ich Kaffee. | كل صباح بشرب قهوة. | noun | introduced |
-| V054 | seit dem Morgen | — | منذ الصباح | Ich warte seit dem Morgen auf den Bus. | أنا مستني الأتوبيس من الصبح. | expression | introduced |
-| V055 | morgen | — | غدًا | Morgen habe ich frei. | أنا فاضي بكرة. | adverb_or_adjective | introduced |
-| V056 | die Menschen | already plural; singular: der Mensch | الناس | Viele Menschen fahren mit dem Zug. | ناس كتير بتركب القطر. | noun | introduced |
-| V057 | besser | — | بشكل أفضل | Heute fühle ich mich besser. | أنا حاسس إني أحسن النهارده. | adverb_or_adjective | introduced |
-| V058 | zusammen | — | معًا | Wir lernen zusammen Deutsch. | إحنا بنتعلم ألماني مع بعض. | adverb_or_adjective | introduced |
-| V059 | jetzt | — | الآن | Ich muss jetzt gehen. | لازم أمشي دلوقتي. | adverb_or_adjective | introduced |
-| V060 | der Bus | die Busse | الحافلة | Der Bus kommt in fünf Minuten. | الأتوبيس جاي بعد خمس دقايق. | noun | introduced |
-| V061 | der Tee | die Tees | الشاي | Ich trinke gern Tee. | أنا بحب أشرب شاي. | noun | introduced |
-| V062 | die Hilfe | die Hilfen | المساعدة | Vielen Dank für deine Hilfe. | شكرًا جدًا على مساعدتك. | noun | practicing |
-| V063 | der Tisch | die Tische | الطاولة | Das Buch liegt auf dem Tisch. | الكتاب على الترابيزة. | noun | introduced |
-| V064 | die Flasche | die Flaschen | الزجاجة | Die Flasche ist leer. | الإزازة فاضية. | noun | introduced |
-| V065 | das Fenster | die Fenster | النافذة | Kannst du das Fenster öffnen? | ممكن تفتح الشباك؟ | noun | practicing |
-| V066 | kalt | — | بارد | Draußen ist es kalt. | الجو بره ساقع. | adverb_or_adjective | introduced |
-| V067 | die Stadt | die Städte | المدينة | Diese Stadt gefällt mir. | أنا عاجباني المدينة دي. | noun | introduced |
-| V068 | das Kind | die Kinder | الطفل | Das Kind schläft schon. | الطفل نايم بالفعل. | noun | introduced |
-| V069 | die Stunde | die Stunden | الحصة / الساعة كمدة | Der Film dauert eine Stunde. | الفيلم مدته ساعة. | noun | introduced |
-| V070 | später | — | لاحقًا | Ich rufe dich später an. | هكلمك بعدين. | adverb_or_adjective | introduced |
-| V071 | der Park | die Parks | الحديقة | Wir gehen heute in den Park. | إحنا رايحين الحديقة النهارده. | noun | introduced |
-| V072 | der Flughafen | die Flughäfen | المطار | Der Flughafen ist weit weg. | المطار بعيد. | noun | introduced |
-| V073 | der Fluss | die Flüsse | النهر | Der Fluss fließt durch die Stadt. | النهر بيمر من المدينة. | noun | introduced |
-| V074 | die Bank | die Banken (financial institution) | البنك | Ich gehe zur Bank. | أنا رايح البنك. | noun | introduced |
-| V075 | das Stadtzentrum | die Stadtzentren | وسط المدينة | Das Stadtzentrum ist heute voll. | وسط البلد زحمة النهارده. | noun | introduced |
-| V076 | die Apotheke | die Apotheken | الصيدلية | Ich kaufe Medikamente in der Apotheke. | بشتري أدوية من الصيدلية. | noun | introduced |
-| V077 | die Bibliothek | die Bibliotheken | المكتبة | Ich lerne in der Bibliothek. | أنا بذاكر في المكتبة. | noun | introduced |
-| V078 | das Einkaufszentrum | die Einkaufszentren | مركز التسوق | Wir gehen ins Einkaufszentrum. | إحنا رايحين المول. | noun | introduced |
-| V079 | das Haus | die Häuser | المنزل | Das Haus ist sehr alt. | البيت قديم جدًا. | noun | introduced |
-| V080 | die Eltern | plural only in this meaning | الوالدان | Meine Eltern wohnen in Ägypten. | أهلي ساكنين في مصر. | noun | introduced |
-| V081 | der Eingang | die Eingänge | المدخل | Der Eingang ist auf der linken Seite. | المدخل على الشمال. | noun | introduced |
-| V082 | das Gebäude | die Gebäude | المبنى | Das Gebäude hat fünf Etagen. | المبنى فيه خمس أدوار. | noun | introduced |
-| V083 | die Bäckerei | die Bäckereien | المخبز | Ich kaufe Brot in der Bäckerei. | أنا بشتري عيش من المخبز. | noun | introduced |
-| V084 | die Kirche | die Kirchen | الكنيسة | Die Kirche steht am Marktplatz. | الكنيسة في ساحة السوق. | noun | introduced |
-| V085 | der Chef | die Chefs | المدير | Mein Chef ist heute im Büro. | مديري في المكتب النهارده. | noun | introduced |
-| V086 | die Freundin | die Freundinnen | الصديقة | Meine Freundin kommt morgen. | صاحبتي جاية بكرة. | noun | introduced |
-| V087 | das Museum | die Museen | المتحف | Das Museum öffnet um zehn Uhr. | المتحف بيفتح الساعة عشرة. | noun | introduced |
-| V088 | die U-Bahn-Station | die U-Bahn-Stationen | محطة المترو | Die U-Bahn-Station ist ganz in der Nähe. | محطة المترو قريبة جدًا. | noun | introduced |
-| V089 | die Bushaltestelle | die Bushaltestellen | موقف / محطة الحافلة | Ich warte an der Bushaltestelle. | أنا مستني عند موقف الأتوبيس. | noun | introduced |
-| V090 | öffentlich | — | عام | Das ist ein öffentlicher Parkplatz. | ده جراج عام. | adverb_or_adjective | introduced |
-| V091 | besuchen | — | يزور | Ich besuche meine Oma am Wochenende. | أنا بزور جدتي في الويك إند. | supplemental_verb | introduced |
-| V092 | erklären | — | يشرح | Kannst du mir das erklären? | ممكن تشرحلي ده؟ | supplemental_verb | introduced |
-| V093 | mit jemandem sprechen | — | يتحدث مع شخص | Ich möchte mit meinem Chef sprechen. | أنا عايز أتكلم مع مديري. | supplemental_construction | introduced |
-| V094 | die Nähe | — | القرب | Der Bahnhof ist in der Nähe. | محطة القطار قريبة. | noun | introduced |
-| V095 | die Schule | die Schulen | المدرسة | Die Schule beginnt um acht Uhr. | المدرسة بتبدأ الساعة تمانية. | noun | introduced |
-| V096 | das Hotel | die Hotels | الفندق | Wir übernachten in einem Hotel. | إحنا بنبات في فندق. | noun | introduced |
-| V097 | die Frau | die Frauen | المرأة | Die Frau wartet auf den Bus. | الست مستنية الأتوبيس. | noun | introduced |
-| V098 | der Mann | die Männer | الرجل | Der Mann trägt eine Tasche. | الراجل شايل شنطة. | noun | introduced |
-| V099 | die Universität | die Universitäten | الجامعة | Ich studiere an der Universität. | أنا بدرس في الجامعة. | noun | introduced |
-| V100 | der Freund | die Freunde | الصديق | Mein Freund hilft mir. | صاحبي بيساعدني. | noun | introduced |
-| V101 | der Kaffee | die Kaffees | القهوة | Ich trinke morgens einen Kaffee. | أنا بشرب قهوة الصبح. | noun | introduced |
-| V102 | das Restaurant | die Restaurants | المطعم | Heute essen wir im Restaurant. | النهارده هناكل في مطعم. | noun | introduced |
-| V103 | vergessen | — | ينسى | Ich habe meinen Schlüssel vergessen. | أنا نسيت مفتاحي. | supplemental_verb | practicing |
-| V104 | in der Nähe + Genitiv | — | قريب من؛ صيغة Genitiv | Das Hotel liegt in der Nähe des Bahnhofs. | الفندق قريب من محطة القطار. | expression | introduced |
-| V105 | in der Nähe von + Dativ | — | قريب من؛ بديل von + Dativ | Ich wohne in der Nähe von München. | أنا ساكن قريب من ميونخ. | expression | introduced |
-| V106 | der Termin | die Termine | الموعد | Ich möchte einen Termin vereinbaren. | عايز أحدد موعد. | noun | practicing |
-| V107 | der Kühlschrank | die Kühlschränke | التلاجة / الثلاجة | Die Milch steht im Kühlschrank. | اللبن في التلاجة. | noun | practicing |
-| V108 | der Schreibtisch | die Schreibtische | المكتب / ترابيزة المكتب | Mein Laptop liegt auf dem Schreibtisch. | اللابتوب بتاعي على مكتب المذاكرة. | noun | practicing |
-| V109 | der Rucksack | die Rucksäcke | شنطة الظهر | Mein Rucksack ist schwer. | شنطة ضهري تقيلة. | noun | practicing |
-| V110 | der Brief | die Briefe | الخطاب / الرسالة الورقية | Ich schreibe meiner Mutter einen Brief. | أنا بكتب جواب لأمي. | noun | introduced |
-| V111 | die Jacke | die Jacken | الجاكيت | Ich brauche eine warme Jacke. | أنا محتاج جاكيت دافي. | noun | practicing |
-| V112 | der Regenschirm | die Regenschirme | المظلة / الشمسيّة | Nimm einen Regenschirm mit. | خد شمسية معاك. | noun | practicing |
-| V113 | der Koffer | die Koffer | شنطة السفر / الحقيبة | Mein Koffer ist schon gepackt. | شنطة سفري متحضرة خلاص. | noun | practicing |
-| V114 | das Paket | die Pakete | الطرد / الشحنة | Das Paket ist angekommen. | الطرد وصل. | noun | practicing |
-| V115 | die Geschichte | die Geschichten | القصة / الحكاية | Er erzählt mir eine Geschichte. | هو بيحكيلي قصة. | noun | introduced |
-| V116 | das Formular | die Formulare | الاستمارة / النموذج | Bitte füll das Formular aus. | املا الاستمارة من فضلك. | noun | practicing |
-| V117 | der Mietvertrag | die Mietverträge | عقد الإيجار | Ich unterschreibe den Mietvertrag. | أنا بمضي عقد الإيجار. | noun | practicing |
-| V118 | die Miete | die Mieten | الإيجار / قيمة الإيجار | Die Miete ist diesen Monat fällig. | الإيجار مستحق الشهر ده. | noun | practicing |
-| V119 | die Kaution | die Kautionen | التأمين / مبلغ التأمين | Ich muss die Kaution bezahlen. | لازم أدفع التأمين. | noun | practicing |
-| V120 | die Unterschrift | die Unterschriften | التوقيع | Hier fehlt deine Unterschrift. | توقيعك ناقص هنا. | noun | introduced |
-| V121 | der Ausweis | die Ausweise | بطاقة الهوية / إثبات الهوية | Zeigen Sie bitte Ihren Ausweis. | ورّيني بطاقة هويتك من فضلك. | noun | practicing |
-| V122 | der Reisepass | die Reisepässe | جواز السفر | Mein Reisepass ist noch gültig. | جواز سفري لسه ساري. | noun | practicing |
-| V123 | die Fahrkarte | die Fahrkarten | تذكرة المواصلات / القطار | Ich kaufe eine Fahrkarte. | أنا بشتري تذكرة مواصلات. | noun | practicing |
-| V124 | die Quittung | die Quittungen | receipt | Kann ich bitte eine Quittung bekommen? | ممكن آخد إيصال من فضلك؟ | noun | practicing |
-| V125 | der Fahrplan | die Fahrpläne | جدول المواعيد / مواعيد المواصلات | Ich schaue auf den Fahrplan. | أنا ببص في جدول المواعيد. | noun | practicing |
-| V126 | der Schalter | die Schalter | الشباك / الكاونتر | Die Fahrkarte bekommst du am Schalter. | تقدر تجيب التذكرة من الشباك. | noun | practicing |
-| V127 | das Wartezimmer | die Wartezimmer | waiting room | Im Wartezimmer sitzen viele Leute. | في ناس كتير قاعدة في غرفة الانتظار. | noun | introduced |
-| V128 | die Steckdose | die Steckdosen | الفيشة / مقبس الكهرباء | Hier gibt es keine Steckdose. | مفيش فيشة كهربا هنا. | noun | practicing |
-| V129 | die Verspätung | die Verspätungen | التأخير | Der Zug hat zehn Minuten Verspätung. | القطر متأخر عشر دقايق. | noun | practicing |
-| V130 | der Briefkasten | die Briefkästen | صندوق البريد | Ich werfe den Brief in den Briefkasten. | أنا بحط الجواب في صندوق البريد. | noun | practicing |
-| V131 | der Fahrkartenautomat | die Fahrkartenautomaten | ماكينة التذاكر | Am Fahrkartenautomaten kann man Tickets kaufen. | تقدر تشتري تذاكر من ماكينة التذاكر. | noun | introduced |
-| V132 | die Haltestelle | die Haltestellen | موقف / محطة الأتوبيس أو الترام | An welcher Haltestelle steigen wir aus? | هننزل في أنهي محطة؟ | noun | introduced |
-| V133 | das Licht | die Lichter | النور / الضوء | Mach bitte das Licht aus. | اطفي النور من فضلك. | noun | practicing |
-| V134 | gestern | — | امبارح | Gestern war ich bei meinem Freund. | امبارح كنت عند صاحبي. | adverb_or_adjective | practicing |
-| V135 | die Kantine | die Kantinen | الكانتين / مطعم الشركة أو الجامعة | Wir essen mittags in der Kantine. | إحنا بنتغدى في كافتيريا الشغل. | noun | introduced |
-| V136 | die Besprechung | die Besprechungen | الاجتماع / اجتماع العمل | Die Besprechung beginnt um neun Uhr. | الاجتماع بيبدأ الساعة تسعة. | noun | introduced |
-| V137 | das Auto | die Autos | العربية / السيارة | Mein Auto steht vor dem Haus. | عربيتي راكنة قدام البيت. | noun | practicing |
-| V138 | die Tasche | die Taschen | الشنطة / الحقيبة | Meine Tasche ist blau. | شنطتي زرقا. | noun | practicing |
-| V139 | die Empfehlung | die Empfehlungen | النصيحة / التوصية | Danke für deine Empfehlung. | شكرًا على ترشيحك. | noun | practicing |
-| V140 | empfehlen | — | ينصح / يوصي | Kannst du mir ein gutes Buch empfehlen? | ممكن ترشحلي كتاب كويس؟ | supplemental_verb | practicing |
-| V141 | erreichen | — | يلحق / يصل إلى | Ich muss den Zug noch erreichen. | لازم ألحق القطر. | supplemental_verb | introduced |
-| V142 | vorbereiten | — | يجهز / يحضّر | Ich bereite mich auf die Prüfung vor. | أنا بحضر نفسي للامتحان. | supplemental_verb | practicing |
-| V143 | sich entscheiden für | — | يقرر اختيار / يختار | Ich entscheide mich für diesen Kurs. | أنا اخترت الكورس ده. | supplemental_verb | practicing |
-| V144 | stornieren | — | يلغي حجزًا / طلبًا | Ich muss die Buchung stornieren. | لازم ألغي الحجز. | supplemental_verb | practicing |
-| V145 | hoffen | — | يتمنى / يأمل | Ich hoffe, dass du bald gesund wirst. | أتمنى إنك تخف قريب. | supplemental_verb | practicing |
-| V146 | sich erinnern | — | يتذكر / يفتكر | Ich erinnere mich an diesen Tag. | أنا فاكر اليوم ده. | supplemental_verb | practicing |
-| V147 | dass | — | إن / أن | Ich weiß, dass du recht hast. | أنا عارف إن كلامك صح. | conjunction | practicing |
-| V148 | die Buchung | die Buchungen | الحجز | Ich habe die Buchung bestätigt. | أنا أكدت الحجز. | noun | introduced |
-| V149 | danach | — | بعد كده / بعد ذلك | Danach gehe ich nach Hause. | بعد كده بروح البيت. | adverb_or_adjective | practicing |
-| V150 | zu Hause | — | في البيت | Heute bleibe ich zu Hause. | النهارده هفضل في البيت. | expression | practicing |
-| V151 | die Hochschule | die Hochschulen | الجامعة / مؤسسة التعليم العالي | Die Hochschule bietet viele Kurse an. | مؤسسة التعليم العالي بتقدم كورسات كتير. | noun | practicing |
-| V152 | die Reise | die Reisen | السفر / الرحلة | Die Reise war sehr schön. | الرحلة كانت جميلة جدًا. | noun | practicing |
-| V153 | Berlin | — | برلين | Berlin ist die Hauptstadt Deutschlands. | برلين هي عاصمة ألمانيا. | place_name | practicing |
-| V154 | die Entscheidung | die Entscheidungen | القرار | Das war eine schwierige Entscheidung. | كان قرار صعب. | noun | practicing |
-| V155 | die Bewerbung | die Bewerbungen | طلب التقديم على وظيفة | Ich schicke meine Bewerbung heute ab. | هبعت طلب التوظيف بتاعي النهارده. | noun | practicing |
-| V156 | der Vermieter | die Vermieter | المؤجِّر / صاحب الشقة | Ich rufe meinen Vermieter an. | أنا هكلم صاحب الشقة. | noun | practicing |
-| V157 | die Unterlagen | die Unterlagen | المستندات / الأوراق المطلوبة | Bitte bringen Sie die Unterlagen mit. | هاتوا الأوراق المطلوبة من فضلكم. | plural_noun | introduced |
-| V158 | das Vorstellungsgespräch | die Vorstellungsgespräche | مقابلة عمل | Mein Vorstellungsgespräch ist am Montag. | مقابلة الشغل بتاعتي يوم الاتنين. | noun | practicing |
-| V159 | der Lieferant | die Lieferanten | عامل التوصيل | Der Lieferant kommt morgen früh. | عامل التوصيل جاي بكرة الصبح. | noun | introduced |
-| V160 | die Benachrichtigung | die Benachrichtigungen | إشعار / تنبيه | Ich habe eine Benachrichtigung bekommen. | جالي إشعار. | noun | introduced |
-| V161 | die Geduld | — | الصبر | Bitte habe etwas Geduld. | معلش اصبر شوية. | noun | practicing |
-| V162 | das Fahrrad | die Fahrräder | العجلة / الدراجة | Ich fahre mit dem Fahrrad zur Arbeit. | أنا بروح الشغل بالعجلة. | noun | practicing |
-| V163 | der Mieter | die Mieter | المستأجر | Der Mieter bezahlt die Miete. | المستأجر بيدفع الإيجار. | noun | introduced |
-| V164 | die Datei | die Dateien | الملف | Ich speichere die Datei. | أنا بحفظ الملف. | noun | introduced |
-| V165 | das Programm | die Programme | البرنامج | Das Programm startet nicht. | البرنامج مش بيشتغل. | noun | introduced |
-| V166 | der Kollege | die Kollegen | الزميل في الشغل | Mein Kollege hilft mir heute. | زميلي بيساعدني النهارده. | noun | practicing |
-| V167 | der Fehler | die Fehler | الغلط / الخطأ | Ich habe einen Fehler gemacht. | أنا عملت غلطة. | noun | introduced |
-| V168 | die Frist | die Fristen | الموعد النهائي / المهلة | Die Frist endet am Freitag. | المهلة بتنتهي يوم الجمعة. | noun | practicing |
-| V169 | die Kopie | die Kopien | نسخة / صورة طبق الأصل | Ich brauche eine Kopie meines Ausweises. | أنا محتاج صورة من بطاقة هويتي. | noun | practicing |
-| V170 | der Anhang | die Anhänge | مرفق الرسالة / ملف مرفق | Die Datei findest du im Anhang. | هتلاقي الملف في المرفقات. | noun | practicing |
-| V171 | die Bestätigung | die Bestätigungen | التأكيد / رسالة التأكيد | Ich warte auf die Bestätigung. | أنا مستني التأكيد. | noun | practicing |
-| V172 | die Anleitung | die Anleitungen | دليل التعليمات / إرشادات الاستخدام | Lies bitte die Anleitung. | اقرأ التعليمات من فضلك. | noun | practicing |
-| V173 | der Vorschlag | die Vorschläge | اقتراح | Ich habe einen Vorschlag. | عندي اقتراح. | noun | practicing |
-| V174 | das Problem | die Probleme | مشكلة | Wir lösen das Problem zusammen. | إحنا هنحل المشكلة مع بعض. | noun | practicing |
-| V175 | die Werkstatt | die Werkstätten | الورشة / ورشة التصليح | Mein Auto steht in der Werkstatt. | عربيتي في الورشة. | noun | introduced |
-| V176 | die Rückmeldung | die Rückmeldungen | الرد / إفادة / تعليق | Vielen Dank für Ihre Rückmeldung. | شكرًا جدًا على رد حضرتك. | noun | introduced |
-| V177 | der Arbeitsplan | die Arbeitspläne | خطة العمل / جدول الشغل | Ich schaue in meinen Arbeitsplan. | أنا ببص في جدول شغلي. | noun | introduced |
-| V178 | die Auskunft | die Auskünfte | معلومة / إفادة من شخص أو جهة | Ich brauche eine Auskunft zum Vertrag. | أنا محتاج استفسر عن العقد. | noun | practicing |
-| V179 | der Drucker | die Drucker | الطابعة | Der Drucker hat kein Papier. | الطابعة مفيهاش ورق. | noun | practicing |
-| V180 | bitte | — | من فضلك / لو سمحت | Einen Kaffee, bitte. | قهوة واحدة من فضلك. | politeness_marker | practicing |
-| V181 | mal | — | أداة بتخلي الطلب عفوي؛ مش معناها مرة حرفيًا هنا | Komm mal bitte her. | تعالى هنا كده من فضلك. | modal_particle | introduced |
-| V182 | doch | — | أداة للتشجيع أو الإلحاح حسب السياق والنبرة | Das ist doch ganz einfach. | ده سهل جدًا بقى. | modal_particle | introduced |
-| V183 | der Kundendienst | die Kundendienste (أقسام/جهات؛ الخدمة نفسها غالبًا مفرد) | خدمة العملاء / قسم خدمة العملاء | Ich rufe den Kundendienst an. | أنا هكلم خدمة العملاء. | noun | practicing |
-| V184 | das Ladekabel | die Ladekabel | كابل الشحن | Mein Ladekabel ist kaputt. | كابل الشحن بتاعي بايظ. | noun | practicing |
-| V185 | ohne | — | من غير / بدون | Ich trinke Kaffee ohne Zucker. | أنا بشرب القهوة من غير سكر. | preposition_connector | practicing |
-| V186 | die Zwiebel | die Zwiebeln | البصلة / البصل | Ich schneide die Zwiebel. | أنا بقطع البصلة. | noun | practicing |
-| V187 | der Wecker | die Wecker | المنبّه | Mein Wecker klingelt um sechs Uhr. | المنبه بيرن الساعة ستة. | noun | practicing |
-| V188 | die Gewohnheit | die Gewohnheiten | العادة / العادات | Früh aufzustehen ist meine Gewohnheit. | إني أصحى بدري دي عادتي. | noun | introduced |
-| V189 | das öffentliche Verkehrsmittel | die öffentlichen Verkehrsmittel | وسيلة مواصلات عامة؛ mit öffentlichen Verkehrsmitteln = بالمواصلات العامة | Der Bus ist ein öffentliches Verkehrsmittel. | الأتوبيس وسيلة مواصلات عامة. | noun_phrase | introduced |
-| V190 | die Arbeit | die Arbeiten | الشغل؛ zur Arbeit = إلى الشغل | Ich gehe heute zur Arbeit. | أنا رايح الشغل النهارده. | noun | introduced |
-| V191 | kaputt | — | بايظ / معطل | Mein Handy ist kaputt. | موبايلي بايظ. | adjective | introduced |
-| V192 | zur Arbeit | — | إلى الشغل | Ich fahre mit dem Bus zur Arbeit. | أنا بروح الشغل بالأتوبيس. | phrase | introduced |
-| V193 | die Vorlesung | die Vorlesungen | المحاضرة الجامعية | Die Vorlesung beginnt um zehn Uhr. | المحاضرة بتبدأ الساعة عشرة. | noun | introduced |
-| V194 | der Unterricht | — | الدرس / التدريس | Der Unterricht endet um zwölf Uhr. | الحصة بتنتهي الساعة اتناشر. | noun | introduced |
-| V195 | der Akku | die Akkus | البطارية القابلة للشحن | Der Akku ist fast leer. | البطارية قربت تفضى. | noun | introduced |
-| V196 | schwach | — | ضعيف | Das Signal ist sehr schwach. | الإشارة ضعيفة جدًا. | adjective | introduced |
-| V197 | die Größe | die Größen | المقاس / الحجم (مثلاً مقاس الهدوم والجزمة) | Welche Größe brauchst du? | محتاج مقاس كام؟ | noun | introduced |
-| V198 | die Ermäßigung | die Ermäßigungen | تخفيض / خصم في السعر | Studenten bekommen eine Ermäßigung. | الطلاب بياخدوا خصم. | noun | introduced |
-| V199 | die Spülmaschine | die Spülmaschinen | غسالة الأطباق | Die Spülmaschine ist voll. | غسالة الأطباق مليانة. | noun | introduced |
-| V200 | die Meinung | die Meinungen | الرأي | Was ist deine Meinung? | إيه رأيك؟ | noun | introduced |
-| V201 | die Steckdosenleiste | die Steckdosenleisten | مشترك كهربا | Ich stecke den Stecker in die Steckdosenleiste. | أنا بحط الفيشة في المشترك. | noun | introduced |
-| V202 | übermorgen | — | بعد بكرا | Übermorgen habe ich einen Termin. | بعد بكرة عندي موعد. | adverb | introduced |
-| V203 | der Einwohner | die Einwohner | ساكن / أحد سكان مدينة أو منطقة | Die Stadt hat viele Einwohner. | المدينة فيها سكان كتير. | noun | introduced |
-| V204 | die Kunst | die Künste | الفن / الفنون | Ich interessiere mich für Kunst. | أنا مهتم بالفن. | noun | introduced |
-| V205 | spannend | — | مشوّق / مثير للاهتمام | Der Film ist sehr spannend. | الفيلم مشوق جدًا. | adjective | introduced |
-| V206 | der Hafen | die Häfen | الميناء | Die Schiffe liegen im Hafen. | السفن واقفة في الميناء. | noun | introduced |
-| V207 | das Schiff | die Schiffe | السفينة؛ Schiffen = Dativ Plural | Das Schiff fährt nach Hamburg. | السفينة رايحة هامبورج. | noun | introduced |
-| V208 | die Speicherstadt | — | حي المخازن التاريخي في هامبورج | Die Speicherstadt liegt in Hamburg. | حي المخازن التاريخي موجود في هامبورج. | proper_noun | introduced |
-| V209 | die Ware | die Waren | البضاعة / البضائع؛ Waren قد تكون أيضًا ماضي sein | Die Waren werden im Lager gelagert. | البضايع متخزنة في المخزن. | noun | introduced |
-| V210 | die Ausstellung | die Ausstellungen | المعرض / المعارض | Wir besuchen eine Ausstellung. | إحنا بنزور معرض. | noun | introduced |
-| V211 | die Lesung | die Lesungen | قراءة أدبية أمام الجمهور / أمسية قراءة | Die Lesung beginnt um acht Uhr. | أمسية القراءة بتبدأ الساعة تمانية. | noun | introduced |
-| V212 | die Theateraufführung | die Theateraufführungen | عرض مسرحي | Die Theateraufführung war großartig. | العرض المسرحي كان رائع. | noun | introduced |
-| V213 | das Wahrzeichen | die Wahrzeichen | معلم شهير يرمز لمدينة | Der Dom ist ein Wahrzeichen der Stadt. | الكاتدرائية من معالم المدينة الشهيرة. | noun | introduced |
-| V214 | der Blick | die Blicke | النظرة / المنظر | Vom Turm hat man einen schönen Blick. | من فوق البرج فيه منظر جميل. | noun | introduced |
-| V215 | der Kirchturm | die Kirchtürme | برج الكنيسة | Der Kirchturm ist sehr hoch. | برج الكنيسة عالي جدًا. | noun | introduced |
-| V216 | überall | — | في كل مكان | Überall sind Menschen. | في ناس في كل مكان. | adverb | introduced |
-| V217 | irgendwann | — | في وقت ما / في يوم من الأيام | Irgendwann möchte ich nach Spanien reisen. | في يوم من الأيام عايز أسافر إسبانيا. | adverb | introduced |
-| V218 | der Laden | die Läden | محل / دكان | Der Laden schließt um sechs Uhr. | المحل بيقفل الساعة ستة. | noun | introduced |
-| V219 | das Geschäft | die Geschäfte | محل / متجر؛ نشاط تجاري | Die Geschäfte sind heute geschlossen. | المحلات مقفولة النهارده. | noun | introduced |
-| V220 | besonders | — | خصوصًا / بشكل خاص / جدًا للتأكيد | Das ist besonders interessant. | ده مثير للاهتمام بشكل خاص. | adverb | introduced |
-| V221 | ganz | ganze / ganzen / ganzes (declined adjective) | كامل / كل | Ich habe den ganzen Tag gearbeitet. | أنا اشتغلت طول اليوم. | adjective | introduced |
-| V222 | die Welt | die Welten | العالم / العوالم | Ich möchte die ganze Welt sehen. | أنا عايز أشوف العالم كله. | noun | introduced |
-| V223 | die Veranstaltung | die Veranstaltungen | فعالية / حدث منظّم / مناسبة | Am Wochenende gibt es viele Veranstaltungen. | في الويك إند فيه فعاليات كتير. | noun | introduced |
-| V224 | die Landschaft | die Landschaften | الطبيعة / المناظر الطبيعية / طبيعة المنطقة | Die Landschaft ist wunderschön. | المناظر الطبيعية جميلة جدًا. | noun | introduced |
-| V225 | das Schnucki | die Schnuckis | يا حبيبي / يا قلبي؛ اسم دلع عامي للمقرّبين | Komm her, mein Schnucki! | تعالى هنا يا حبيبي. | noun | introduced |
-| V226 | das Lied | die Lieder | أغنية | Das ist mein Lieblingslied. | دي أغنيتي المفضلة. | noun | introduced |
-| V227 | zu zweit | — | اتنين مع بعض / شخصين سوا | Wir reisen zu zweit. | إحنا بنسافر إحنا الاتنين بس. | expression | introduced |
-| V228 | laut | — | عالي الصوت / بصوت عالي؛ وفقًا لـ (حرف جر) | Bitte sprich nicht so laut. | من فضلك متتكلمش بصوت عالي كده. | adjective_adverb_preposition | introduced |
-| V229 | denn | — | لأن / عشان (حرف عطف)؛ طيب / بقى في الأسئلة (Modalpartikel) | Was machst du denn hier? | إنت بتعمل إيه هنا بقى؟ | conjunction_particle | introduced |
-| V230 | genervt | — | متضايق / متعصب / مخنوق من حاجة أو حد | Ich bin heute ziemlich genervt. | أنا متضايق جدًا النهارده. | adjective | introduced |
-| V231 | der Föhn | die Föhne | السيشوار / مجفف الشعر؛ رياح دافئة جافة في الجبال | Ich trockne meine Haare mit dem Föhn. | أنا بنشف شعري بالسيشوار. | noun | introduced |
-| V232 | der Alarmknopf | die Alarmknöpfe | زر الإنذار / زر الطوارئ | Drück im Notfall den Alarmknopf. | اضغط على زر الإنذار وقت الطوارئ. | noun | introduced |
-| V233 | die Etage | die Etagen | الدور / الطابق في مبنى | Ich wohne in der dritten Etage. | أنا ساكن في الدور التالت. | noun | introduced |
-| V234 | wohl | — | مرتاح / بخير في sich wohlfühlen؛ غالبًا / على الأرجح كـ Modalpartikel | Hier fühle ich mich wohl. | أنا مرتاح هنا. | adverb_particle | introduced |
-| V235 | das Ding | die Dinge (Dativ Plural: den Dingen) | حاجة / شيء | Was ist das für ein Ding? | إيه الحاجة دي؟ | noun | introduced |
-| V236 | nun | — | الآن / دلوقتي / طيب بقى (للانتقال في الكلام) | Nun beginnt der Unterricht. | دلوقتي الدرس بيبدأ. | adverb_particle | introduced |
-| V237 | die Geschäftsreise | die Geschäftsreisen | رحلة شغل / سفرية عمل | Ich bin nächste Woche auf Geschäftsreise. | أنا في رحلة شغل الأسبوع الجاي. | noun | introduced |
-| V238 | die Sitzung | die Sitzungen | جلسة / اجتماع رسمي | Die Sitzung beginnt um neun Uhr. | الاجتماع بيبدأ الساعة تسعة. | noun | introduced |
-| V239 | wahrscheinlich | — | غالبًا / على الأرجح / من المحتمل | Wahrscheinlich regnet es morgen. | غالبًا هتمطر بكرة. | adverb_adjective | introduced |
-| V240 | das Navi | die Navis | جهاز الملاحة / GPS العربية؛ اختصار Navigationsgerät | Mein Navi funktioniert nicht. | الـ GPS بتاعي مش شغال. | noun | introduced |
-| V241 | seltsam | — | غريب / غير مألوف / يثير الاستغراب | Das ist aber seltsam. | ده غريب فعلًا. | adjective | introduced |
-| V242 | der Turm | die Türme | برج (مبنى أو هيكل مرتفع) | Der Turm ist sehr hoch. | البرج عالي جدًا. | noun | introduced |
-| V243 | bisher | — | حتى الآن / لحد دلوقتي / لغاية دلوقتي | Bisher hatte ich keine Probleme. | لحد دلوقتي ما واجهتش مشاكل. | adverb | introduced |
-| V244 | gemeinsam | — | مع بعض / سوا / بشكل مشترك | Wir lernen gemeinsam Deutsch. | إحنا بنتعلم ألماني مع بعض. | adjective_adverb | introduced |
-| V245 | hoffentlich | — | يا رب / أتمنى / إن شاء الله (للتعبير عن الأمل) | Hoffentlich klappt alles. | يا رب كل حاجة تمشي كويس. | adverb | introduced |
-| V246 | herum | — | حوالين / هنا وهناك / في كل اتجاه؛ um ... herum = حول | Die Kinder laufen im Garten herum. | الأطفال بيجروا في الجنينة هنا وهناك. | adverb_particle | introduced |
-| V247 | die Überraschung | die Überraschungen | مفاجأة | Das ist eine schöne Überraschung. | دي مفاجأة جميلة. | noun | introduced |
-| V248 | das Rätsel | die Rätsel | لغز / فزورة / أحجية | Kannst du das Rätsel lösen? | تقدر تحل اللغز؟ | noun | introduced |
-| V249 | darum | — | عشان كده / لذلك؛ عن ذلك في es geht darum | Ich bin müde, darum gehe ich schlafen. | أنا تعبان، عشان كده هنام. | adverb_pronominal | introduced |
-| V250 | das Kärtchen | die Kärtchen | بطاقة صغيرة / كارت صغير | Schreib das Wort auf ein Kärtchen. | اكتب الكلمة على كارت صغير. | noun | introduced |
-| V251 | auswendig | — | عن ظهر قلب / من غير ما تبص في الكتاب؛ auswendig lernen = يحفظ | Ich lerne die Wörter auswendig. | أنا بحفظ الكلمات عن ظهر قلب. | adverb | introduced |
-| V252 | die Beschwerde | die Beschwerden | شكوى؛ (جمعًا) أعراض صحية | Ich möchte eine Beschwerde einreichen. | أنا عايز أقدم شكوى. | noun | introduced |
-| V253 | sicher | — | أكيد / متأكد / آمن حسب السياق | Ich bin mir sicher. | أنا متأكد. | adjective_adverb | introduced |
-| V254 | der Aufzug | die Aufzüge | الأسانسير / المصعد | Der Aufzug ist kaputt. | الأسانسير بايظ. | noun | introduced |
-| V255 | die Dusche | die Duschen | الدش / مكان الاستحمام | Die Dusche funktioniert nicht. | الدش مش شغال. | noun | introduced |
-| V256 | der Fernseher | die Fernseher | التلفزيون / جهاز التلفزيون | Der Fernseher steht im Wohnzimmer. | التلفزيون موجود في الصالة. | noun | introduced |
-| V257 | der Gast | die Gäste | ضيف / نزيل الفندق | Der Gast wartet an der Rezeption. | ضيف الفندق مستني عند الاستقبال. | noun | introduced |
-| V258 | das Handtuch | die Handtücher | فوطة / منشفة | Ich brauche ein sauberes Handtuch. | أنا محتاج فوطة نضيفة. | noun | introduced |
-| V259 | die Heizung | die Heizungen | التدفئة / جهاز التدفئة | Die Heizung ist kaputt. | التدفئة بايظة. | noun | introduced |
-| V260 | die Klimaanlage | die Klimaanlagen | التكييف / جهاز التكييف | Die Klimaanlage ist zu laut. | التكييف صوته عالي جدًا. | noun | introduced |
-| V261 | die Verbindung | die Verbindungen | اتصال / وصلة / ارتباط | Die Verbindung ist schlecht. | الاتصال ضعيف. | noun | introduced |
-| V262 | die Internetverbindung | die Internetverbindungen | اتصال الإنترنت | Meine Internetverbindung ist langsam. | اتصال الإنترنت بتاعي بطيء. | noun | introduced |
-| V263 | der Bescheid | die Bescheide | إفادة / إشعار رسمي؛ Bescheid sagen = يبلغ | Gib mir bitte Bescheid. | بلغني من فضلك. | noun | introduced |
-| V264 | die Lust | — | الرغبة / النفس في حاجة؛ Lust haben auf + Akk | Ich habe heute keine Lust. | أنا مليش نفس النهارده. | noun | introduced |
-| V265 | die Angst | die Ängste | الخوف؛ Angst haben vor + Dat | Ich habe Angst vor Hunden. | أنا بخاف من الكلاب. | noun | introduced |
-| V266 | der Kurs | die Kurse | كورس / دورة تدريبية | Der Kurs beginnt morgen. | الكورس بيبدأ بكرة. | noun | introduced |
-| V267 | der Tanzkurs | die Tanzkurse | كورس رقص | Mein Tanzkurs ist am Dienstag. | كورس الرقص بتاعي يوم التلات. | noun | introduced |
-| V268 | der Spanischkurs | die Spanischkurse | كورس لغة إسبانية | Ich besuche einen Spanischkurs. | أنا بحضر كورس إسباني. | noun | introduced |
-| V269 | das Leben | — (في معنى الحياة عمومًا) | الحياة / المعيشة | Das Leben ist schön. | الحياة جميلة. | noun | introduced |
-| V270 | das Radio | die Radios | الراديو / جهاز الراديو | Ich höre morgens Radio. | أنا بسمع الراديو الصبح. | noun | introduced |
-| V271 | die Seife | die Seifen | الصابون / قطعة صابون | Ich wasche meine Hände mit Seife. | أنا بغسل إيدي بالصابون. | noun | introduced |
-| V272 | der Bademantel | die Bademäntel | روب الحمام / برنس | Der Bademantel hängt im Bad. | روب الحمام متعلق في الحمام. | noun | introduced |
-| V273 | das Telefon | die Telefone | التليفون / جهاز الهاتف | Das Telefon klingelt. | التليفون بيرن. | noun | introduced |
-| V274 | sofort | — | فورًا / حالًا | Ich komme sofort. | أنا جاي حالًا. | adverb | introduced |
-| V275 | pünktlich | — | في المعاد / ملتزم بالمواعيد | Der Bus kommt pünktlich. | الأتوبيس بيوصل في معاده. | adjective_adverb | introduced |
-| V276 | halb | halbe / halben / halbes | نصف / نص؛ eine halbe Stunde | Der Kurs beginnt in einer halben Stunde. | الكورس هيبدأ بعد نص ساعة. | adjective | introduced |
-| V277 | dumm | — | غبي / تصرف غير حكيم؛ Wie dumm! = يا للخسارة | Das war eine dumme Idee. | كانت فكرة غبية. | adjective | introduced |
-| V278 | lustig | — | مضحك / مسلّي / مرح | Der Film ist wirklich lustig. | الفيلم مضحك جدًا فعلًا. | adjective | introduced |
-| V279 | nichts | — | لا شيء / مفيش حاجة | Ich habe nichts gehört. | أنا ما سمعتش أي حاجة. | pronoun | introduced |
-| V280 | selbst | — | بنفسه / بنفسها / ذاتيًا / حتى | Ich mache das selbst. | أنا هعمل ده بنفسي. | pronoun_adverb | introduced |
-| V281 | Bescheid sagen | — | يبلغ / يعرّف حد بمعلومة؛ jdm. Bescheid sagen | Sag mir bitte Bescheid. | بلغني من فضلك. | expression | introduced |
-| V282 | Lust haben (auf) | — | يكون عنده رغبة في حاجة؛ auf + Akk | Ich habe Lust auf Pizza. | نفسي في بيتزا. | expression | introduced |
-| V283 | Angst haben (vor) | — | يخاف من؛ vor + Dat | Ich habe Angst vor der Prüfung. | أنا خايف من الامتحان. | expression | introduced |
-| V284 | Sehr geehrte / Sehr geehrter | — | حضرتك / عزيزي في بداية خطاب رسمي | Sehr geehrte Frau Müller, | السيدة مولر المحترمة، | formal_greeting | introduced |
-| V285 | Mit freundlichen Grüßen | — | مع أطيب التحيات (ختام خطاب رسمي) | Mit freundlichen Grüßen | مع أطيب التحيات | formal_closing | introduced |
-| V286 | die Aufnahmeprüfung | die Aufnahmeprüfungen | امتحان القبول / اختبار الالتحاق | Ich habe die Aufnahmeprüfung bestanden. | أنا نجحت في امتحان القبول. | noun | introduced |
-| V287 | die Aufnahme | die Aufnahmen | القبول / التسجيل / لقطة أو تصوير / استقبال شخص حسب السياق | Ich höre mir die Aufnahme an. | أنا بسمع التسجيل. | noun | introduced |
-| V288 | die Fremdsprache | die Fremdsprachen | لغة أجنبية / لغات أجنبية | Ich lerne gern Fremdsprachen. | أنا بحب أتعلم لغات أجنبية. | noun | introduced |
-| V289 | der Ausdruck | die Ausdrücke | تعبير / مصطلح / نسخة مطبوعة حسب السياق | Ich kenne diesen Ausdruck nicht. | أنا مش عارف التعبير ده. | noun | introduced |
-| V290 | der Textanfang | die Textanfänge | بداية النص / أول النص | Lies bitte den Textanfang. | اقرأ بداية النص من فضلك. | noun | introduced |
-| V291 | unbedingt | — | ضروري جدًا / لازم / بالتأكيد؛ للتأكيد على الضرورة أو الرغبة | Ich muss unbedingt mit dir sprechen. | لازم أتكلم معاك ضروري. | adverb | introduced |
-| V292 | auf keinen Fall | — | أبدًا / مستحيل / تحت أي ظرف من الظروف | Das darfst du auf keinen Fall machen! | إوعى تعمل كده نهائي! | expression | introduced |
-| V293 | das Gedicht | die Gedichte | قصيدة شعرية / قصائد | Ich lese gern Gedichte. | أنا بحب أقرأ قصائد شعرية. | noun | introduced |
-| V294 | schwierig | — | صعب / معقّد | Die Prüfung war sehr schwierig. | الامتحان كان صعب جدًا. | adverb_or_adjective | introduced |
-| V295 | schön | schöner; am schönsten; schönste (attributive superlative) | جميل / حلو؛ الأجمل في صيغة schönste | Das ist der schönste Tag meines Lebens. | ده أجمل يوم في حياتي. | adverb_or_adjective | introduced |
-| V296 | vital | — | مفعم بالحيوية / نشيط / بصحة وحيوية كويسة | Mein Großvater ist noch sehr vital. | جدي لسه نشيط جدًا ومليان حيوية. | adverb_or_adjective | introduced |
-| V297 | der Beitrag | die Beiträge | مساهمة / منشور / اشتراك أو مساهمة مالية | Ich zahle jeden Monat meinen Versicherungsbeitrag. | أنا بدفع اشتراك التأمين كل شهر. | noun | introduced |
-| V298 | die Notiz | die Notizen | ملاحظة مكتوبة / ملاحظات | Ich mache mir Notizen während der Vorlesung. | أنا بكتب ملاحظات لنفسي أثناء المحاضرة. | noun | introduced |
-| V299 | der Traumberuf | die Traumberufe | وظيفة الأحلام / المهنة اللي نفسك تشتغل فيها | Mein Traumberuf ist Softwareentwickler. | وظيفة أحلامي إني أكون مطوّر برمجيات. | noun | introduced |
-| V300 | eigentlich | — | في الحقيقة / في الأصل / أصلاً / لتلطيف السؤال حسب السياق | Eigentlich wollte ich heute lernen, aber ich bin müde. | أنا في الحقيقة كنت ناوي أذاكر النهارده، بس أنا تعبان. | adverb_or_adjective | introduced |
-| V301 | die Klasse | die Klassen | فصل / صف دراسي | Unsere Klasse macht morgen einen Ausflug. | فصلنا هيعمل رحلة بكرة. | noun | introduced |
-| V302 | der Führerschein | die Führerscheine | رخصة القيادة | Ich möchte meinen Führerschein machen. | أنا عايز أطلع رخصة قيادة. | noun | introduced |
-| V303 | die Sängerin | die Sängerinnen | مطربة / مغنية | Meine Schwester möchte Sängerin werden. | أختي نفسها تبقى مطربة. | noun | introduced |
-| V304 | der Wunsch | die Wünsche | أمنية / رغبة | Ich habe einen großen Wunsch. | عندي أمنية كبيرة. | noun | introduced |
-| V305 | das Jahr | die Jahre | سنة / عام | Nächstes Jahr fahre ich nach Deutschland. | السنة الجاية هسافر ألمانيا. | noun | introduced |
-| V306 | Australien | — | أستراليا | Er möchte durch Australien reisen. | هو عايز يسافر في أستراليا. | place_name | introduced |
-| V307 | allein | — | لوحده / بمفرده | Ich möchte allein wohnen. | أنا عايز أسكن لوحدي. | adverb_or_adjective | introduced |
-| V308 | der Berufswunsch | die Berufswünsche | المهنة اللي الشخص عايز يشتغلها | Meine Eltern kennen meinen Berufswunsch. | أهلي عارفين أنا نفسي أشتغل إيه. | noun | introduced |
-| V309 | die Ausbildung | die Ausbildungen | تدريب مهني / تأهيل مهني | Sie macht eine Ausbildung zur Köchin. | هي بتعمل تدريب مهني عشان تبقى شيف. | noun | introduced |
-| V310 | die Kreditkarte | die Kreditkarten | بطاقة ائتمان | Ich bezahle mit meiner Kreditkarte. | أنا بدفع ببطاقة الائتمان بتاعتي. | noun | introduced |
-| V311 | immer | — | دايمًا | Er liest immer im Zug. | هو دايمًا بيقرأ في القطر. | adverb_or_adjective | introduced |
-| V312 | nie | — | أبدًا / ولا مرة | Ich trinke nie Kaffee am Abend. | أنا عمري ما بشرب قهوة بالليل. | adverb_or_adjective | introduced |
-| V313 | Dänisch | — | اللغة الدنماركية | Ich möchte Dänisch lernen. | أنا عايز أتعلم دنماركي. | language_name | introduced |
-| V314 | der Popstar | die Popstars | نجم غناء بوب | Sie möchte Popstar werden. | هي نفسها تبقى نجمة بوب. | noun | introduced |
-| V315 | der Politiker | die Politiker | سياسي / رجل سياسة | Mein Onkel ist Politiker. | عمي سياسي. | noun | introduced |
-| V316 | das Wetter | — | الجو / الطقس | Das Wetter ist heute schlecht. | الجو وحش النهارده. | noun | introduced |
-| V317 | schlecht | — | سيئ / وحش | Mir geht es heute schlecht. | أنا مش كويس النهارده. | adverb_or_adjective | introduced |
-| V318 | Französisch | — | اللغة الفرنسية | Sie lernt jeden Tag Französisch. | هي بتتعلم فرنساوي كل يوم. | language_name | introduced |
-| V319 | wichtig | — | مهم | Dieser Termin ist sehr wichtig. | الموعد ده مهم جدًا. | adverb_or_adjective | introduced |
-| V320 | vielleicht | — | يمكن / ربما | Vielleicht komme ich morgen. | يمكن أجي بكرة. | adverb_or_adjective | introduced |
-| V321 | bald | — | قريبًا | Wir sehen uns bald. | هنشوف بعض قريب. | adverb_or_adjective | introduced |
-| V322 | nur | — | بس / فقط | Ich habe nur zehn Euro. | معايا عشرة يورو بس. | adverb_or_adjective | introduced |
-| V323 | ein paar | — | كام / شوية (مع اسم جمع) | Ich bleibe ein paar Tage hier. | هفضل هنا كام يوم. | expression | introduced |
-| V324 | nächstes Jahr | — | السنة الجاية | Nächstes Jahr will ich mehr reisen. | السنة الجاية عايز أسافر أكتر. | expression | introduced |
-| V325 | viel | mehr; am meisten | كتير / كمية كبيرة | Ich habe heute viel Arbeit. | عندي شغل كتير النهارده. | adverb_or_adjective | introduced |
-| V326 | mit | + Dativ | مع / باستخدام | Ich fahre mit meinem Freund. | أنا بسافر مع صاحبي. | preposition | introduced |
-| V327 | weiter | — | يكمل / زيادة / أبعد، حسب السياق | Wie geht es weiter? | إيه اللي هيحصل بعد كده؟ | adverb_or_adjective | introduced |
-| V328 | die Hausaufgabe | die Hausaufgaben | واجب مدرسي / واجبات | Ich mache jetzt meine Hausaufgaben. | أنا بعمل واجباتي دلوقتي. | noun | introduced |
-| V329 | der April | — | شهر أبريل | Im April habe ich Urlaub. | عندي إجازة في أبريل. | noun | introduced |
-| V330 | die Nonne | die Nonnen | راهبة / واحدة مكرّسة حياتها للدين | Die Nonne lebt in einem Kloster. | الراهبة عايشة في دير. | noun | introduced |
-| V331 | das Kraut | die Kräuter | عشبة / أعشاب، خصوصًا للطعام أو الشاي | Ich benutze frische Kräuter zum Kochen. | أنا بستخدم أعشاب طازة في الطبخ. | noun | introduced |
-| V332 | der Husten | normalerweise kein Plural | الكحة / السعال | Ich habe starken Husten. | عندي كحة شديدة. | noun | introduced |
-| V333 | der Schnupfen | normalerweise kein Plural | الرشح / الزكام | Ich habe Schnupfen. | عندي رشح. | noun | introduced |
-| V334 | die Salbe | die Salben | مرهم / دهان طبي | Ich brauche eine Salbe gegen Schmerzen. | أنا محتاج مرهم للألم. | noun | introduced |
-| V335 | das Fieber | normalerweise kein Plural | الحُمّى / السخونية / ارتفاع حرارة الجسم | Das Fieber ist nicht zu hoch. | السخونية مش عالية زيادة عن اللزوم. | noun | introduced |
-| V336 | der Arm | die Arme; Dativ Plural: den Armen | الذراع / الدراع | Ich trage das Baby in meinen Armen. | أنا شايل البيبي بين دراعاتي. | noun | introduced |
-| V337 | das Bein | die Beine; Dativ Plural: den Beinen | الرِجل / الساق | Meine Beine tun weh. | رجليا بتوجعني. | noun | introduced |
-| V338 | der Ratschlag | die Ratschläge; Dativ Plural: den Ratschlägen | نصيحة / نصائح | Mein Lehrer gibt mir gute Ratschläge. | المدرس بتاعي بيديني نصايح كويسة. | noun | introduced |
-| V339 | die Leute | Pluralwort; Dativ: den Leuten | الناس (اسم جمع بدون مفرد معتاد) | Ich helfe den Leuten. | أنا بساعد الناس. | noun | introduced |
-| V340 | der Kopf | die Köpfe | الرأس / الدماغ | Mein Kopf tut weh. | دماغي بتوجعني. | noun | introduced |
-| V341 | der Hals | die Hälse | الرقبة / الحلق | Mein Hals tut weh. | رقبتي / زوري بيوجعني. | noun | introduced |
-| V342 | der Rücken | die Rücken | الضهر | Mein Rücken tut weh. | ضهري بيوجعني. | noun | introduced |
-| V343 | die Brust | die Brüste | الصدر | Ich habe Schmerzen in der Brust. | عندي ألم في صدري. | noun | introduced |
-| V344 | der Bauch | die Bäuche | البطن | Mein Bauch tut weh. | بطني بتوجعني. | noun | introduced |
-| V345 | die Hand | die Hände | الإيد | Meine Hände sind kalt. | إيديا ساقعة. | noun | introduced |
-| V346 | der Finger | die Finger | صباع الإيد | Mein Finger tut weh. | صباعي بيوجعني. | noun | introduced |
-| V347 | der Fuß | die Füße | القدم | Mein Fuß tut weh. | قدمي بتوجعني. | noun | introduced |
-| V348 | das Knie | die Knie | الركبة | Mein Knie tut weh. | ركبتي بتوجعني. | noun | introduced |
-| V349 | das Ohr | die Ohren | الودن | Mein Ohr tut weh. | ودني بتوجعني. | noun | introduced |
-| V350 | das Auge | die Augen | العين | Meine Augen sind müde. | عينيا تعبانة. | noun | introduced |
-| V351 | der Zahn | die Zähne | السِنّة | Mein Zahn tut weh. | سنّي بتوجعني. | noun | introduced |
-| V352 | die Nase | die Nasen | الأنف / المناخير | Meine Nase läuft. | مناخيري بتسيل. | noun | introduced |
-| V353 | der Mund | die Münder | الفم / البُق | Mach bitte den Mund auf. | افتح بقك لو سمحت. | noun | introduced |
-| V354 | das Heilkraut | die Heilkräuter | عشبة طبية / أعشاب طبية علاجية | Meine Oma benutzt Heilkräuter für ihren Tee. | جدتي بتستخدم أعشاب طبية في الشاي بتاعها. | noun | introduced |
-| V355 | das Kloster | die Klöster | الدير / الأديرة؛ مكان الرهبان أو الراهبات | Die Nonne lebt in einem Kloster. | الراهبة عايشة في دير. | noun | introduced |
-| V356 | Biberach (an der Riß) | —; Ortsname | بيبراخ؛ مدينة ألمانية في بادن فورتمبيرغ | Ich fahre morgen nach Biberach. | أنا مسافر بيبراخ بكرة. | proper_name | introduced |
-| V357 | die Krankheit | die Krankheiten | مرض / أمراض؛ -heit لاحقة بتحوّل الصفة لاسم، و-en للجمع | Es gibt viele verschiedene Krankheiten. | فيه أمراض مختلفة كتير. | noun | introduced |
-| V358 | der Salbei | normalerweise kein Plural; botanisch: die Salbeien | الميرمية / المريمية؛ عشبة عطرية | Ich trinke Salbeitee. | أنا بشرب شاي الميرمية. | noun | introduced |
-| V359 | die Verwendung | die Verwendungen (selten im Alltag) | الاستخدام / الاستعمال | Die Verwendung von Heilkräutern ist weit verbreitet. | استخدام الأعشاب الطبية منتشر جدًا. | noun | introduced |
-| V360 | der Betrieb | die Betriebe | شركة / منشأة أو التشغيل حسب السياق | Die Maschine ist in Betrieb. | الماكينة شغالة. | noun | introduced |
-| V361 | das Versprechen | die Versprechen | وعد / وعود | Er hat sein Versprechen gehalten. | هو وفّى بوعده. | noun | introduced |
-| V362 | die Wirklichkeit | normalerweise kein Plural | الحقيقة / الواقع؛ wirklich + -keit | In Wirklichkeit ist er sehr nett. | في الحقيقة هو لطيف جدًا. | noun | introduced |
-| V363 | da | — | هناك / هنا / ساعتها؛ وقد تأتي بمعنى بما أن | Da war ich noch jung. | ساعتها كنت لسه صغير. | adverb_or_conjunction | introduced |
-| V364 | der Sachbearbeiter / die Sachbearbeiterin | die Sachbearbeiter / die Sachbearbeiterinnen | الموظف أو الموظفة المختصة بملف أو طلب | Der Sachbearbeiter bearbeitet meinen Antrag. | الموظف المختص بيراجع طلبي. | noun | introduced |
-| V365 | der Erfolg | die Erfolge | النجاح / الإنجاز | Ich wünsche dir viel Erfolg! | بتمنالك نجاح كبير / بالتوفيق! | noun | introduced |
-| V366 | der Apparat | die Apparate | جهاز / تليفون؛ am Apparat = معاك على التليفون | Müller am Apparat. | معاك مولر على التليفون. | noun | introduced |
-| V367 | der Strom | die Ströme | الكهرباء / التيار الكهربائي؛ تيار مائي أو نهر كبير حسب السياق | Wir haben keinen Strom. | الكهربا قاطعة عندنا. | noun | introduced |
-| V368 | verschieden | — (Adjektiv; dekliniert: verschiedene, verschiedenen) | مختلف / متنوع / عدة أنواع من | Wir haben verschiedene Meinungen. | إحنا عندنا آراء مختلفة. | adjective | introduced |
-| V369 | der Busch | die Büsche | شُجيرة / شجيرات؛ نبات كثيف الأغصان | Im Garten wachsen viele Büsche. | فيه شجيرات كتير بتنمو في الجنينة. | noun | introduced |
-| V370 | die Hecke | die Hecken | سياج نباتي / سور من الشجيرات | Die Hecke ist sehr hoch. | السياج النباتي عالي جدًا. | noun | introduced |
-| V371 | die Rasse | die Rassen | سلالة / سلالات (خصوصًا للحيوانات)؛ مصطلح بشري تاريخي/اجتماعي حسب السياق | Es gibt viele verschiedene Hunderassen. | فيه سلالات كلاب مختلفة كتير. | noun | introduced |
-| V372 | dick | — (Adjektiv: dicker; am dicksten) | تخين / سميك / تقيل حسب السياق | Das Buch ist sehr dick. | الكتاب ده تخين جدًا. | adjective | introduced |
-| V373 | das Fest | die Feste | حفلة / احتفال؛ ein Fest machen = يعمل حفلة (غير الفعل festmachen) | Zu meinem Geburtstag mache ich ein Fest. | بمناسبة عيد ميلادي هعمل حفلة. | noun | introduced |
-| V374 | der Geburtstag | die Geburtstage | عيد الميلاد (يوم ميلاد شخص) | Zu meinem 50. Geburtstag will ich ein Fest machen. | بمناسبة عيد ميلادي الخمسين عايز أعمل حفلة. | noun | introduced |
-| V375 | das Abitur | gewöhnlich kein Plural | الأبيتور؛ شهادة إنهاء الثانوية المؤهلة للجامعة بألمانيا | Nach dem Abitur möchte ich studieren. | بعد الأبيتور عايز أدرس في الجامعة. | noun | introduced |
-| V376 | der Urlaub | die Urlaube (selten; meistens Singular) | الإجازة / العطلة من الشغل أو الدراسة | Nach dem Abitur will ich Urlaub machen. | بعد الأبيتور عايز آخد إجازة. | noun | introduced |
-| V377 | erst mal (erstmal) | — | الأول / مبدئيًا / في البداية؛ مش معناها لأول مرة | Ich will erst mal schlafen. | أنا عايز أنام الأول. | expression | introduced |
-| V378 | nach | — (Präposition + Dativ; temporal oder Richtung) | بعد + Dativ؛ وإلى مع المدن والدول بدون أداة تعريف | Nach der Arbeit gehe ich nach Hause. | بعد الشغل بروح البيت. | preposition | introduced |
-| V379 | das Tier | die Tiere | حيوان / حيوانات | Ich liebe alle Tiere. | أنا بحب كل الحيوانات. | noun | introduced |
-| V380 | der Tierarzt / die Tierärztin | die Tierärzte / die Tierärztinnen | طبيب بيطري / طبيبة بيطرية | Ich will später mal Tierärztin werden. | أنا عايزة أبقى دكتورة بيطرية في المستقبل. | noun | introduced |
-| V381 | also | — | إذًا / لذلك / عشان كده | Ich bin müde, also gehe ich schlafen. | أنا تعبان، وعشان كده هروح أنام. | adverb_or_connector | introduced |
-| V382 | klar | — (Adjektiv: klarer; am klarsten) | واضح / مفهوم؛ طبعًا في بعض التعبيرات | Das ist doch klar! | ده واضح طبعًا! | adjective | introduced |
-| V383 | alle | — (Pronomen/Artikelwort; Formen: alle, allen, aller) | كل / جميع (مع الجمع) | Alle Tiere brauchen Wasser. | كل الحيوانات محتاجة مياه. | determiner_or_pronoun | introduced |
-| V384 | der Himmel | die Himmel (selten; im Alltag meist Singular) | السما / السماء؛ أحيانًا الجنة أو الفردوس حسب السياق | Heute ist der Himmel blau. | النهارده السما لونها أزرق. | noun | introduced |
-| V385 | das Ziel | die Ziele | الهدف / الغاية؛ الوجهة أو المكان اللي رايح له | Mein Ziel ist, besser Deutsch zu sprechen. | هدفي إني أتكلم ألماني أحسن. | noun | introduced |
-| V386 | das Leitungswasser | normalerweise kein Plural | مياه الحنفية / مية الصنبور | In Deutschland kann man vielerorts Leitungswasser trinken. | في أماكن كتير في ألمانيا تقدر تشرب مياه الحنفية. | noun | introduced |
-| V387 | schade | — (prädikatives Adjektiv / Ausruf; oft „Schade!“ oder „Es ist schade, dass …“) | خسارة / يا خسارة / مؤسف | Schade, dass du heute nicht kommen kannst! | يا خسارة إنك مش هتعرف تيجي النهارده! | adjective_or_exclamation | introduced |
-| V388 | lieber | — (Komparativ von gern: gern – lieber – am liebsten; auch gebeugte Form von lieb, je nach Kontext) | يفضّل / أحبّ أكتر / بالأحرى؛ أحيانًا عزيز حسب الاستخدام | Ich trinke lieber Tee als Kaffee. | أنا بفضّل الشاي عن القهوة. | adverb_comparative | introduced |
-| V389 | der Körper | die Körper | الجسم / جسم الإنسان | Bewegung ist gut für den Körper. | الحركة مفيدة للجسم. | noun | introduced |
-| V390 | das Nahrungsmittel | die Nahrungsmittel | مادة غذائية / نوع من الأكل؛ مواد غذائية (بالجمع) | Frische Nahrungsmittel sind wichtig für eine gesunde Ernährung. | المواد الغذائية الطازة مهمة للأكل الصحي. | noun | introduced |
-| V391 | glatt | — (Adjektiv: glatter; am glattesten; flektiert z. B. glatte) | ناعم / أملس؛ مستوٍ؛ زَلِق حسب السياق | Die Straße ist glatt. | الطريق زَلِق. | adjective | introduced |
-| V392 | wasserdicht | — (Adjektiv: auch wasserdichte, wasserdichter; Steigerung selten) | ضد الميه / ما بيسربش مية / محكم ضد دخول الماء | Diese Jacke ist wasserdicht. | الجاكيت ده ضد الميه ومش بيسربها. | adjective | introduced |
-| V393 | hübsch | — (Adjektiv: hübscher; am hübschesten) | جميل / حلو / شكله لطيف أو جذّاب، غالبًا في الشكل والمظهر | Das Kleid ist sehr hübsch. | الفستان ده جميل جدًا. | adjective | introduced |
-| V394 | komisch | — (Adjektiv: komischer; am komischsten) | غريب / مش طبيعي؛ مضحك أحيانًا حسب السياق | Das klingt komisch. | ده شكله / كلامه غريب. | adjective | introduced |
-| V395 | fröhlich | — (Adjektiv: fröhlicher; am fröhlichsten) | فرحان / مبسوط / بشوش | Die Kinder sind heute sehr fröhlich. | الأطفال مبسوطين جدًا النهارده. | adjective | introduced |
-| V396 | traurig | — (Adjektiv: trauriger; am traurigsten) | زعلان / حزين | Sie ist traurig, weil ihr Freund wegzieht. | هي زعلانة عشان صاحبها هينقل يعيش في مكان تاني. | adjective | introduced |
-| V397 | der Wahnsinn | normalerweise kein Plural (selten: Wahnsinne) | الجنون / حاجة مش معقولة؛ يا نهار أبيض / تحفة / رهيب حسب السياق | Wahnsinn! Das ist ja unglaublich! | يا نهار أبيض! ده مش معقول! | noun_or_exclamation | introduced |
-| V398 | nämlich | — (erklärendes Adverb / Partikel; keine Steigerung) | لأن / والسبب إن / بمعنى أو تحديدًا / ألا وهو، حسب السياق | Ich kann heute nicht kommen. Ich muss nämlich arbeiten. | مش هقدر أجي النهارده، عشان أنا لازم أشتغل. | explanatory_adverb | introduced |
-| V399 | sympathisch | — (Adjektiv: sympathischer; am sympathischsten) | لطيف / محبوب / مريح في التعامل | Er ist sehr sympathisch. | هو شخص لطيف جدًا. | adjective | introduced |
-| V400 | unsympathisch | — (Adjektiv: unsympathischer; am unsympathischsten) | مش محبوب / مش مريح في التعامل | Ich finde ihn unsympathisch. | أنا مش مرتاح له ومش شايفه شخص لطيف. | adjective | introduced |
-| V401 | schlank | — (Adjektiv: schlanker; am schlanksten) | رفيع / رشيق | Sie ist groß und schlank. | هي طويلة ورشيقة. | adjective | introduced |
-| V402 | blond | — (Adjektiv: blonde, blondes, blonder) | أشقر / شعره أصفر | Sie hat blonde Haare. | هي شعرها أشقر. | adjective | introduced |
-| V403 | dunkel | — (Adjektiv: dunkler; am dunkelsten) | غامق / مُظلم | Er hat dunkle Haare. | هو شعره غامق. | adjective | introduced |
-| V404 | lang | — (Adjektiv: länger; am längsten) | طويل (في الطول أو المدة) | Sie hat lange Haare. | هي شعرها طويل. | adjective | introduced |
-| V405 | kurz | — (Adjektiv: kürzer; am kürzesten) | قصير | Er hat kurze Haare. | هو شعره قصير. | adjective | introduced |
-| V406 | das Haar | die Haare | الشعرة / الشعر (الجمع) | Sie hat lange Haare. | هي شعرها طويل. | noun | introduced |
-| V407 | der Bart | die Bärte | الدقن / اللحية | Er hat einen Bart. | هو عنده دقن. | noun | introduced |
-| V408 | die Brille | die Brillen | النضارة / النظارة | Sie trägt eine Brille. | هي لابسة نضارة. | noun | introduced |
-| V409 | nett | — (Adjektiv: netter; am nettesten) | لطيف / ذوق / طيب | Meine Kollegin ist sehr nett. | زميلتي لطيفة جدًا. | adjective | introduced |
-| V410 | interessant | — (Adjektiv: interessanter; am interessantesten) | مثير للاهتمام / شيّق | Das Buch ist interessant. | الكتاب شيّق. | adjective | introduced |
-| V411 | früher | — (Zeitadverb; Komparativ von früh auch möglich) | زمان / في الماضي / قبل كده | Früher hatte ich lange Haare. | زمان كان شعري طويل. | time_adverb | introduced |
-| V412 | die Sekretärin | die Sekretärinnen | السكرتيرة / مساعدة إدارية | Früher war sie Sekretärin. | زمان كانت سكرتيرة. | noun | introduced |
-| V413 | das Baby | die Babys | الطفل الرضيع / البيبي | Sie haben vor zwei Jahren ein Baby bekommen. | هم خلّفوا بيبي من سنتين. | noun | introduced |
-| V414 | erstaunt | — (Adjektiv / Partizip II zu erstaunen) | مندهش / مستغرب / متفاجئ | Ich bin erstaunt über die Nachricht. | أنا متفاجئ من الخبر. | adjective | introduced |
-| V415 | echt | — (Adjektiv/Adverb; Ausruf: Echt?) | حقيقي / بجد؟ | Echt? Das wusste ich nicht! | بجد؟ أنا مكنتش أعرف ده! | adjective_or_exclamation | introduced |
-| V416 | Ach komm! | — (Ausruf) | يا عم بلاش! / معقول! | Ach komm! Das glaube ich nicht. | يا عم بلاش! مش مصدق. | expression | introduced |
-| V417 | Ach du liebe Zeit! | — (Ausruf) | يا نهار أبيض! / يا ساتر! | Ach du liebe Zeit! Es ist schon acht Uhr! | يا نهار أبيض! الساعة بقت تمانية! | expression | introduced |
-| V418 | Ach was! | — (Ausruf) | يا راجل! / مش معقول! | Ach was! Das kann nicht sein. | يا راجل! ده مش ممكن. | expression | introduced |
-| V419 | der Single | die Singles (für Männer und Frauen; auch die Single als Person möglich) | شخص أعزب / مش مرتبط | Er ist wieder Single. | هو بقى سنجل تاني. | noun | introduced |
-| V420 | das Aussehen | normalerweise kein Plural | المظهر / الشكل الخارجي | Das Aussehen ist nicht alles. | الشكل مش كل حاجة. | noun | introduced |
-| V421 | der Charakter | die Charaktere | الشخصية / الطباع | Sie hat einen freundlichen Charakter. | شخصيتها طيبة. | noun | introduced |
-| V422 | die Person | die Personen | الشخص | Diese Person ist sehr nett. | الشخص ده لطيف جدًا. | noun | introduced |
-| V423 | ein bisschen | — (Mengen-/Gradangabe) | شوية / قليلًا | Er ist ein bisschen müde. | هو تعبان شوية. | expression | introduced |
-| V424 | der Prominente / die Prominente | die Prominenten | شخص مشهور / شخصية مشهورة | Sie spricht über einen Prominenten. | هي بتتكلم عن شخصية مشهورة. | noun | introduced |
-| V425 | der Boden | die Böden | الأرض / الأرضية / التربة حسب السياق | Der Boden ist nass. | الأرضية مبلولة. | noun | introduced |
-| V426 | das Mädchen | die Mädchen | البنت / الفتاة | Das Mädchen schreibt ein Tagebuch. | البنت بتكتب يومياتها. | noun | introduced |
-| V427 | das Foto | die Fotos | الصورة الفوتوغرافية | Sieh dir das Foto an! | بص على الصورة! | noun | introduced |
-| V428 | das Tagebuch | die Tagebücher | المفكرة اليومية / دفتر اليوميات | Ich schreibe jeden Abend in mein Tagebuch. | أنا بكتب في يومياتي كل مساء. | noun | introduced |
-| V429 | die Grammatik | — (meist Singular) | القواعد اللغوية | Heute lerne ich deutsche Grammatik. | النهارده بتعلم قواعد ألماني. | noun | introduced |
-| V430 | die Kommunikation | — (meist Singular) | التواصل / الاتصال | Gute Kommunikation ist wichtig. | التواصل الكويس مهم. | noun | introduced |
-| V431 | das Präteritum | — (grammatische Zeitform) | زمن الماضي البسيط في الألماني | War und hatte stehen im Präteritum. | كلمتا war وhatte في زمن الماضي البسيط. | grammar_noun | introduced |
-| V432 | das Perfekt | — (grammatische Zeitform) | زمن الماضي المركب في الألماني | Ich habe gelernt steht im Perfekt. | جملة Ich habe gelernt في زمن الماضي المركب. | grammar_noun | introduced |
-| V433 | Vergangenes | — (substantiviertes Adjektiv) | حاجات حصلت في الماضي / أمور فاتت | Wir sprechen über Vergangenes. | إحنا بنتكلم عن حاجات حصلت زمان. | nominalized_adjective | introduced |
-| V434 | nah | — (Adjektiv/Adverb: näher; am nächsten; vor Nomen oft nahe) | قريب / على مسافة قريبة | Die Schule ist ganz nah. | المدرسة قريبة جدًا. | adjective_or_adverb | introduced |
-| V435 | weit | — (Adjektiv/Adverb: weiter; am weitesten) | بعيد / على مسافة كبيرة؛ واسع أو ممتد حسب السياق | Der Bahnhof ist weit weg. | المحطة بعيدة. | adjective_or_adverb | introduced |
-| V436 | der Buchhändler / die Buchhändlerin | die Buchhändler / die Buchhändlerinnen | بائع كتب / بائعة كتب | Der Buchhändler empfiehlt mir ein interessantes Buch. | بائع الكتب بيرشّحلي كتاب ممتع. | noun | introduced |
-| V437 | ehrlich | — (Adjektiv/Adverb: ehrlicher; am ehrlichsten) | صادق / أمين / بصراحة حسب السياق | Ehrlich gesagt, habe ich keine Zeit. | بصراحة، أنا معنديش وقت. | adjective_or_adverb | introduced |
-| V438 | verrückt | — (Adjektiv: verrückter; am verrücktesten) | مجنون / غريب جدًا / غير معقول؛ جامد أو رهيب حسب السياق | Bist du verrückt? | إنت مجنون؟ | adjective | introduced |
-| V439 | ziemlich | — (Gradadverb, nicht steigerbar) | إلى حد كبير / نوعًا ما / بدرجة ملحوظة؛ أحيانًا جدًا حسب النبرة | Heute ist es ziemlich kalt. | النهارده الجو برد إلى حد كبير. | adverb | introduced |
-| V440 | großartig | — (Adjektiv: großartiger; am großartigsten; flektiert z. B. großartige) | رائع / عظيم / ممتاز / مذهل | Das ist eine großartige Idee! | دي فكرة رائعة! | adjective | introduced |
-| V441 | bestimmt | — (Adverb: sicherlich / vermutlich; Adjektiv: bestimmt = محدد / معين; vor Nomen flektiert, z. B. bestimmte) | أكيد / بالتأكيد / غالبًا (كحال)، أو محدّد / معيّن (كصفة) | Er kommt bestimmt morgen. | هو أكيد هييجي بكرة. | adverb_or_adjective | introduced |
-| V442 | der Komponist / die Komponistin | die Komponisten / die Komponistinnen (Komponisten auch Akk./Dat./Gen. Singular maskulin) | مؤلف موسيقي / مؤلفة موسيقية / ملحّن | Der Komponist schreibt Musik für einen Film. | المؤلف الموسيقي بيألّف موسيقى لفيلم. | noun | introduced |
-| V443 | Einstein (Albert Einstein) | — (Eigenname; kein üblicher Plural) | أينشتاين (اسم عالِم الفيزياء ألبرت أينشتاين) | Albert Einstein war ein berühmter Physiker. | ألبرت أينشتاين كان عالم فيزياء مشهور. | proper_name | introduced |
-| V444 | schrecklich | — (Adjektiv/Adverb: schrecklicher; am schrecklichsten) | فظيع / بشع / سيئ جدًا؛ للغاية للتأكيد في بعض الاستخدامات | Das Wetter ist heute schrecklich. | الجو النهارده فظيع. | adjective_or_adverb | introduced |
-| V445 | die Ansicht | die Ansichten | الرأي / وجهة النظر؛ المنظر / طريقة العرض حسب السياق | Meiner Ansicht nach ist das eine gute Idee. | من وجهة نظري دي فكرة كويسة. | noun | introduced |
-| V446 | der Promi / die Promi | die Promis | شخص مشهور / شخصية مشهورة (تعبير عامي مختصر من Prominente) | Auf der Party waren viele Promis. | كان فيه مشاهير كتير في الحفلة. | colloquial_noun | introduced |
-| V447 | berühmt | — (Adjektiv: berühmter; am berühmtesten; flektiert z. B. berühmte) | مشهور / معروف جدًا | Sie ist eine berühmte Schauspielerin. | هي ممثلة مشهورة. | adjective | introduced |
-| V448 | geschieden | — (Adjektiv: Familienstand; Partizip II von scheiden, in dieser Bedeutung kaum gesteigert) | مُطلَّق / مُطلَّقة (الحالة الاجتماعية) | Meine Eltern sind geschieden. | أبويا وأمي مطلّقين. | adjective_participle | introduced |
-| V449 | sowie | — (Konjunktion: und/außerdem; auch: sobald in gehobener Verwendung; getrennt so wie = wie/genauso wie) | وكذلك / بالإضافة إلى / و؛ وأحيانًا بمجرد ما، حسب السياق | Ich spreche Deutsch sowie Englisch. | أنا بتكلم ألماني وكمان إنجليزي. | conjunction | introduced |
-| V450 | leider | — (Adverb; nicht steigerbar) | للأسف / يا للأسف | Leider kann ich heute nicht kommen. | للأسف مش هقدر أجي النهارده. | adverb | introduced |
-| V451 | unglücklicherweise | — (Satzadverb; nicht steigerbar) | لسوء الحظ / للأسف | Unglücklicherweise habe ich den Zug verpasst. | لسوء الحظ القطر فاتني. | adverb | introduced |
-| V452 | das Geschirr | normalerweise kein Plural als Sammelbegriff; selten die Geschirre (Arten/Service; auch Tiergeschirr) | المواعين / أدوات الأكل والشرب زي الأطباق والكوبايات | Ich spüle nach dem Essen das Geschirr. | أنا بغسل المواعين بعد الأكل. | noun_collective | introduced |
-| V453 | der Eintrag | die Einträge | مُدخَل / تسجيل / بند مكتوب في قائمة أو سجل أو قاعدة بيانات | Ich habe einen neuen Eintrag in der Liste erstellt. | أنا عملت مُدخَل جديد في القائمة. | noun | introduced |
-| V454 | peinlich | peinlicher; am peinlichsten | مُحرِج / يكسّف / حاجة تسبب إحراج | Das war mir sehr peinlich. | الموقف ده كان محرج جدًا بالنسبالي. | adjective | introduced |
-| V455 | das Gedächtnis | die Gedächtnisse (selten; meist Singular) | الذاكرة / القدرة على التذكّر | Meine Oma hat ein gutes Gedächtnis. | جدتي عندها ذاكرة كويسة. | noun | introduced |
-| V456 | die Tätigkeit | die Tätigkeiten (user input: Tätigkeiten) | النشاط / العمل / المهمة أو المهام والأنشطة حسب السياق | Zu meinen Tätigkeiten gehört die Softwareentwicklung. | من ضمن مهامي تطوير البرمجيات. | noun | introduced |
-| V457 | das Bewegungsspiel | die Bewegungsspiele | لعبة حركية / لعبة فيها حركة ونشاط بدني | Die Kinder spielen im Kindergarten ein Bewegungsspiel. | الأطفال بيلعبوا لعبة حركية في الحضانة. | noun | introduced |
-| V458 | recht (rechte) | Adjektiv: rechte/rechter/rechtes; als Ortsrichtung auch rechts; andere Bedeutung: Recht haben | يمين / الموجود في الناحية اليمين؛ صح أو على حق حسب التعبير | Meine rechte Hand tut weh. | إيدي اليمين بتوجعني. | adjective | introduced |
-| V459 | passend (passende) | Adjektiv: passende/passender/passendes; Komparativ passender; Superlativ am passendsten | مناسب / ملائم / لايق | Ich suche eine passende Jacke. | أنا بدوّر على جاكيت مناسب. | adjective | introduced |
-| V460 | die Gemeinschaft | die Gemeinschaften | الجماعة / المجتمع / روح الانتماء والتعاون | In unserer Gemeinschaft helfen wir einander. | في مجتمعنا بنساعد بعض. | noun | introduced |
-| V461 | schmutzig | schmutziger; am schmutzigsten | متّسخ / وسخ | Das Geschirr ist schmutzig. | المواعين وسخة. | adjective | introduced |
-| V462 | sauber | sauberer; am saubersten | نضيف / نظيف؛ بشكل نظيف أو مرتب | Das Geschirr ist jetzt sauber. | المواعين بقت نضيفة دلوقتي. | adjective | introduced |
-| V463 | leise | leiser; am leisesten | هادي / واطي الصوت / بهدوء | Bitte sprich leise. | اتكلم بصوت واطي لو سمحت. | adjective_adverb | introduced |
-| V464 | ordentlich | ordentlicher; am ordentlichsten | مرتب / منظم / بشكل سليم ومظبوط؛ كويس جدًا أو قدر كبير (عامي حسب السياق) | Mein Zimmer ist sauber und ordentlich. | أوضتي نضيفة ومرتبة. | adjective_adverb | introduced |
-| V465 | freiwillig | — (Adjektiv/Adverb; usually not compared in meaning without obligation) | طوعًا / باختياره / تطوعي / من غير إجبار | Ich helfe freiwillig bei der Veranstaltung. | أنا بساعد في الفعالية بمزاجي ومن غير إجبار. | adjective_adverb | introduced |
-| V466 | gründlich (user typo: gündlich) | gründlicher; am gründlichsten | بدقة / بعناية / بشكل شامل ومن غير ما يسيب تفاصيل | Ich prüfe den Bericht gründlich. | أنا براجع التقرير بدقة. | adjective_adverb | introduced |
-| V467 | der Haushalt | die Haushalte | البيت وشؤونه / أعمال البيت؛ ميزانية الأسرة أو الدولة حسب السياق | Ich helfe meiner Frau im Haushalt. | أنا بساعد مراتي في شغل البيت. | noun | introduced |
-| V468 | wahnsinnig | wahnsinniger; am wahnsinnigsten (als Verstärker meist nicht gesteigert) | مجنون / جنوني / غير معقول؛ وفي الكلام اليومي جدًا أو رهيب للتأكيد | Das Konzert war wahnsinnig schön. | الحفلة كانت جميلة جدًا بشكل مش معقول. | adjective_adverb | introduced |
-| V469 | ca. (circa / zirka) | Abkürzung; unveränderlich; ähnlich: ungefähr | حوالي / تقريبًا (اختصار يُستخدم مع الأرقام والمقادير والمدة) | Die Fahrt dauert ca. zwei Stunden. | الرحلة بتاخد حوالي ساعتين. | abbreviation_adverb | introduced |
-| V470 | folgend (user typo: flogenden → folgenden) | adjective inflection: folgende / folgender / folgendes / folgenden; e.g. die folgenden Fragen | التالي / القادم / الآتي؛ folgenden صيغة متصرفة حسب الحالة والاسم | Bitte beantworten Sie die folgenden Fragen. | من فضلك جاوب على الأسئلة التالية. | adjective | introduced |
-| V471 | das Au-pair | die Au-pairs | شاب أو شابة بيعيش مع أسرة مضيفة في بلد تاني وبيساعد في رعاية الأطفال وشغل بيت خفيف مقابل السكن والأكل ومصروف جيب | Meine Freundin arbeitet als Au-pair bei einer Familie in München. | صاحبتي شغالة أو بير مع أسرة في ميونخ. | noun | introduced |
-| V472 | der Ausflug | die Ausflüge | فسحة / خروجة / رحلة قصيرة للترفيه (غالبًا يوم واحد) | Wir machen am Sonntag einen Ausflug an den See. | إحنا هنعمل فسحة عند البحيرة يوم الأحد. | noun | introduced |
-| V473 | auf jeden Fall | fixed expression; unveränderlich | بالتأكيد / أكيد / في كل الأحوال / مهما حصل حسب السياق | Ich komme auf jeden Fall morgen. | أنا جاي بكرة أكيد. | expression | introduced |
-| V474 | verfügbar | Adjektiv: verfügbar / nicht verfügbar; Komparativ verfügbarer (selten) | متاح / موجود للاستخدام / متفرّغ حسب السياق | Ist dieser Termin noch verfügbar? | هل المعاد ده لسه متاح؟ | adjective | introduced |
-| V475 | gültig | gültiger; am gültigsten (selten) | ساري المفعول / صالح / معترف به رسميًا | Mein Ticket ist noch gültig. | تذكرتي لسه سارية. | adjective | introduced |
-| V476 | die Wiederholung | die Wiederholungen | مراجعة / تكرار (خصوصًا للدروس) | Heute mache ich eine Wiederholung der Grammatik. | النهارده هراجع الجرامر. | noun | introduced |
-| V477 | die Prüfungsvorbereitung | die Prüfungsvorbereitungen (selten) | التحضير للامتحان / الاستعداد للامتحان | Die Prüfungsvorbereitung beginnt nächste Woche. | التحضير للامتحان هيبدأ الأسبوع الجاي. | noun | introduced |
-| V478 | die Überarbeitung | die Überarbeitungen | مراجعة بهدف التعديل والتحسين / نسخة منقحة | Die Überarbeitung des Berichts dauert zwei Stunden. | مراجعة التقرير وتعديله هتاخد ساعتين. | noun | introduced |
-| V479 | die Revision | die Revisionen | تدقيق / مراجعة رسمية؛ وأحيانًا مراجعة إصدار أو قرار حسب السياق | Die Revision der Unterlagen ist abgeschlossen. | التدقيق الرسمي في المستندات خلص. | noun | introduced |
-| V480 | das Code-Review | die Code-Reviews | مراجعة الكود البرمجي | Wir machen heute ein Code-Review. | هنراجع الكود النهارده. | noun | introduced |
-| V481 | zur Verfügung stehen | feste Wendung; steht zur Verfügung; hat zur Verfügung gestanden | يكون متاح / تحت تصرف حد | Ich stehe Ihnen bei Fragen zur Verfügung. | أنا تحت تصرف حضرتك لو فيه أسئلة. | expression | introduced |
-| V482 | erforderlich | adjective; in formal contexts often „erforderlich sein“ | ضروري / مطلوب / لازم (خصوصًا كشرط رسمي) | Für die Bewerbung sind Deutschkenntnisse erforderlich. | للتقديم على الوظيفة مطلوب معرفة باللغة الألمانية. | adjective | introduced |
-| V483 | das Picknick | die Picknicks | نزهة / خروجة للأكل برّه | Wir machen am Sonntag ein Picknick im Park. | هنعمل نزهة ونأكل في الحديقة يوم الأحد. | noun | introduced |
-| V484 | der Hund | die Hunde | الكلب / Hunde = كلاب (جمع) | Der Hund spielt mit den Kindern. | الكلب بيلعب مع الأطفال. | noun | introduced |
-| V485 | die Wiese | die Wiesen | مرج / أرض خضرا فيها حشائش أو نجيلة | Die Kinder spielen auf der Wiese. | الأطفال بيلعبوا على النجيلة في المرج. | noun | introduced |
-| V486 | der Mofafahrer | die Mofafahrer; feminin: die Mofafahrerin / die Mofafahrerinnen | راكب / سائق موتوسيكل صغير (Mofa) | Der Mofafahrer trägt einen Helm. | سائق الموتوسيكل الصغير لابس خوذة. | noun | introduced |
-| V487 | der Gurt | die Gurte | حزام / سير تثبيت، خصوصًا حزام الأمان (Sicherheitsgurt) | Bitte leg den Gurt an. | من فضلك اربط الحزام. | noun | introduced |
-| V488 | gefährlich | gefährlicher; am gefährlichsten | خطير / فيه خطر | Es ist gefährlich, beim Fahren aufs Handy zu schauen. | خطر تبص على الموبايل وإنت سايق. | adjective | introduced |
-| V489 | das Aufnahmegerät | die Aufnahmegeräte | جهاز تسجيل صوت أو فيديو حسب السياق | Ich benutze ein Aufnahmegerät, um das Interview aufzunehmen. | أنا بستخدم جهاز تسجيل علشان أسجل المقابلة. | noun | introduced |
-| V490 | vorher | Zeitadverb; keine Flexion | قبل كده / قبلها / مسبقًا (زمنيًا) | Ich habe vorher mit ihm gesprochen. | أنا اتكلمت معاه قبل كده. | adverb | introduced |
-| V491 | sonst | Adverb; sonst noch; ansonsten (verwandt) | وإلا / غير كده / تاني، حسب السياق | Beeil dich, sonst verpassen wir den Bus. | استعجل، وإلا هنفوّت الأتوبيس. | adverb | introduced |
-| V492 | der Bericht | die Berichte | تقرير / تقارير | Ich lese die Berichte am Morgen. | أنا بقرأ التقارير الصبح. | noun | introduced |
-| V493 | bloß | Adverb/Modalpartikel; adjektivisch: bloße, bloßen usw. | بس / مجرد / فقط؛ للتأكيد أو التحذير؛ كصفة: عاري | Ich wollte bloß helfen. | أنا كنت عايز أساعد بس. | adverb_particle_adjective | introduced |
-| V494 | die Dienststelle (user typo: Dienesstelle) | die Dienststellen | مكتب / مقر رسمي أو حكومي / جهة عمل رسمية (مثل قسم الشرطة) | Er arbeitet bei einer Polizeidienststelle. | هو بيشتغل في قسم شرطة. | noun | introduced |
-| V495 | manche | Indefinitpronomen/Artikelwort: mancher, manche, manches, manchen, manchem | بعض / بعض الناس / مش الكل | Manche Menschen arbeiten lieber von zu Hause. | بعض الناس بيفضلوا يشتغلوا من البيت. | determiner_or_pronoun | introduced |
-| V496 | selbständig (auch: selbstständig) | Adjektiv/Adverb; selbständiger; am selbständigsten | مستقل / بيعتمد على نفسه / شغال لحسابه | Sie arbeitet selbständig als Grafikdesignerin. | هي بتشتغل لحسابها كمصممة جرافيك. | adjective_adverb | introduced |
-| V497 | der Künstlername (user typo: Künshlernamen) | die Künstlernamen; schwaches Nomen: den Künstlernamen | الاسم الفني / اسم الشهرة اللي الفنان بيستخدمه | Der Sänger tritt unter einem Künstlernamen auf. | المغني بيظهر باسم فني. | noun | introduced |
-| V498 | eigen (user form: eigenen) | Adjektiv, flektiert: eigene, eigenes, eigener, eigenen, eigenem | خاص بيا/بيك/بيه؛ بتاع الشخص نفسه / ملكه | Ich möchte meinen eigenen Computer kaufen. | أنا عايز أشتري الكمبيوتر الخاص بيا أنا. | adjective | introduced |
-| V499 | das Betreten | substantivierter Infinitiv; gewöhnlich kein Plural | دخول مكان / الدخول، خصوصًا في التحذيرات واللافتات الرسمية | Das Betreten der Baustelle ist verboten. | ممنوع دخول موقع البناء. | noun_nominalized_infinitive | introduced |
-| V500 | das Plakat (user form: Plakate) | die Plakate | بوستر / ملصق / إعلان ورقي كبير بيتعلق على الحيطة | Die Plakate hängen an der Wand. | البوسترات معلقة على الحيطة. | noun | introduced |
-| V501 | der Entertainer | die Entertainer; feminin: die Entertainerin / die Entertainerinnen | فنان أو مؤدّي ترفيهي بيقدم عروض للجمهور | Der Entertainer bringt das Publikum zum Lachen. | الفنان الترفيهي بيخلّي الجمهور يضحك. | noun | introduced |
-| V502 | der Durchbruch | die Durchbrüche | إنجاز كبير / اختراق / نقلة نوعية؛ وأحيانًا اختراق مادي | Die Forscher haben einen wichtigen Durchbruch erzielt. | الباحثين حققوا إنجاز علمي مهم. | noun | introduced |
-| V503 | bekannt (confirmed after typo bekannen) | Adjektiv: bekannter; am bekanntesten; nominalisiert: ein Bekannter / eine Bekannte | معروف / مشهور / مألوف | Diese Sängerin ist in Deutschland sehr bekannt. | المغنية دي مشهورة جدًا في ألمانيا. | adjective | introduced |
-| V504 | die Mütze | die Mützen | طاقية / غطاء رأس من قماش أو صوف | Im Winter trage ich eine warme Mütze. | في الشتا بلبس طاقية دافية. | noun | introduced |
-| V505 | außerdem | Konjunktionaladverb; Satzstellung: außerdem + finites Verb (V2) | بالإضافة إلى ذلك / وكمان / علاوة على كده | Ich lerne Deutsch. Außerdem arbeite ich in München. | أنا بتعلم ألماني. وكمان بشتغل في ميونخ. | adverb | introduced |
-| V506 | der Pazifik | Eigenname: der Pazifische Ozean; normalerweise kein Plural | المحيط الهادئ | Der Pazifik ist der größte Ozean der Erde. | المحيط الهادئ أكبر محيط على الأرض. | proper_noun_geography | introduced |
-| V507 | das Schild (user typo: Schlid) | die Schilder | لافتة / يافطة / علامة مرورية / درع حسب السياق | Auf dem Schild steht: Betreten verboten. | مكتوب على اليافطة: ممنوع الدخول. | noun | introduced |
-| V508 | der Verkehr | meist kein Plural in der Bedeutung Straßenverkehr | المرور / حركة السير / المواصلات والنقل حسب السياق | Heute gibt es viel Verkehr in der Stadt. | النهارده فيه زحمة مرور كبيرة في المدينة. | noun | introduced |
-| V509 | die Umwelt | im ökologischen Sinn meist ohne Plural | البيئة / البيئة المحيطة | Wir müssen die Umwelt schützen. | لازم نحمي البيئة. | noun | introduced |
-| V510 | die Hürde | die Hürden | عقبة / حاجز / صعوبة لازم نتغلب عليها (في الرياضة أو بشكل مجازي) | Die Sprache ist für mich eine große Hürde. | اللغة بالنسبة لي عقبة كبيرة. | noun | introduced |
-| V511 | tätig | Adjektiv; häufig: als + Beruf tätig sein, bei + Arbeitgeber tätig sein, in + Dativ tätig sein | شغال / بيزاول مهنة أو نشاط / نشيط في مجال معيّن | Ich bin als Softwareentwickler tätig. | أنا شغال كمطوّر برمجيات. | adjective | introduced |
-| V512 | die Variante | die Varianten | نسخة / شكل مختلف / اختيار أو بديل من عدة اختيارات | Welche Variante ist besser? | أنهي نسخة أو اختيار أحسن؟ | noun | introduced |
-| V513 | daran | Pronominaladverb: da + an; refers to things/ideas, not people | في ده / عليه / بالموضوع ده حسب الفعل والسياق | Ich arbeite daran. | أنا شغال على الموضوع ده. | pronominal_adverb | introduced |
-| V514 | selten | Adverb or adjective; seltener; am seltensten | نادرًا / قليل الحدوث / نادر | Ich gehe selten ins Kino. | أنا نادرًا ما بروح السينما. | adverb_adjective | introduced |
-| V515 | soweit | Konjunktion/Adverb: soweit ich weiß; contrast so weit in Es ist so weit | على حد علمي / بقدر ما / لحد ما حسب السياق | Soweit ich weiß, kommt er morgen. | على حد علمي، هو جاي بكرة. | conjunction_adverb | introduced |
-| V516 | die Kraft | die Kräfte | القوة / الطاقة / القدرة؛ وأحيانًا قوة بدنية أو نفسية | Nach der Arbeit habe ich keine Kraft mehr. | بعد الشغل مبقاش عندي طاقة. | noun | introduced |
-| V517 | der Schritt | die Schritte | خطوة؛ مرحلة أو إجراء في عملية | Wir machen einen Schritt nach dem anderen. | إحنا بناخد خطوة ورا خطوة. | noun | introduced |
-| V518 | satt (user form: Satt) | Adjektiv; usual use: satt sein; not typically compared | شبعان / مش جعان | Ich bin satt, danke. | أنا شبعت، شكرًا. | adjective | introduced |
-| V519 | tatsächlich | Adverb; auch Adjektiv: tatsächlich, tatsächliche, tatsächlicher | فعلًا / بالفعل / في الحقيقة / حقيقي أو فعلي حسب السياق | Das ist tatsächlich passiert. | ده حصل فعلًا. | adverb_adjective | introduced |
-| V520 | zumindest (user form: Zu mindest) | Adverb; written as one word; compare mindestens for minimum quantities | على الأقل / على أي حال / على الأقل من الناحية دي | Ich kann heute zumindest eine Stunde Deutsch lernen. | أقدر النهارده على الأقل أذاكر ألماني ساعة. | adverb | introduced |
-| V521 | umsichtig (user form: Umsichtig) | Adjektiv/Adverb; umsichtiger; am umsichtigsten | حريص / متأنّي / بيتصرف بحكمة وبيفكر في العواقب | Sie handelt in schwierigen Situationen sehr umsichtig. | هي بتتصرف بحرص وحكمة في المواقف الصعبة. | adjective_adverb | introduced |
-| V522 | trotzdem (user typo: Trotzem) | Konjunktionaladverb; danach steht das finite Verb an Position 2 | رغم كده / ومع ذلك / بالرغم من ده | Es regnet, trotzdem gehe ich spazieren. | الدنيا بتمطر، ومع ذلك هخرج أتمشى. | adverb | introduced |
-| V523 | tief (user form: Tief) | Adjektiv/Adverb; tiefer; am tiefsten | عميق / منخفض / واطي حسب السياق | Der See ist sehr tief. | البحيرة دي عميقة جدًا. | adjective_adverb | introduced |
-| V524 | überhaupt (user form: Überhaupt) | Adverb/Modalpartikel; häufig: überhaupt nicht, überhaupt kein, überhaupt ...? | أصلًا / عمومًا / خالص أو إطلاقًا مع النفي، حسب السياق | Ich habe überhaupt keine Zeit. | أنا معنديش أي وقت خالص. | adverb_particle | introduced |
-| V525 | wenig | weniger; am wenigsten (opposite of viel; mehr; am meisten) | قليل / أقل / الأقل؛ am wenigsten = أقل حاجة | Am Wochenende arbeite ich am wenigsten. | في الويك إند بشتغل أقل حاجة. | adverb_adjective | introduced |
-| V526 | mindestens | Adverb; at least a minimum numerical quantity/amount; contrast zumindest V520 | على الأقل (للعدد / الكمية / المدة كحد أدنى) | Ich brauche mindestens zwei Stunden. | أنا محتاج ساعتين على الأقل. | adverb | introduced |
-| V527 | die Zeitschrift (user form: zeitschrift) | die Zeitschriften | مجلة / دورية (ورقية أو إلكترونية) | Ich lese jeden Monat eine Zeitschrift über Technik. | أنا بقرأ كل شهر مجلة عن التكنولوجيا. | noun | introduced |
-| V528 | das Kostüm | die Kostüme | زي تنكري / زي مسرحي؛ وأحيانًا طقم رسمي نسائي | Sie trägt ein Kostüm für die Karnevalsparty. | هي لابسة زي تنكري لحفلة الكرنفال. | noun | introduced |
-| V529 | das Gewitter | die Gewitter | عاصفة رعدية فيها رعد وبرق، وغالبًا مطر | Heute Abend gibt es ein Gewitter. | النهارده بالليل فيه عاصفة رعدية. | noun | introduced |
-| V530 | der Nebel (user form: nebel) | normalerweise kein Plural; selten: die Nebel | الضباب / الشبورة | Heute Morgen gibt es viel Nebel. | النهارده الصبح فيه شبورة كتير. | noun | introduced |
-| V531 | davon | Pronominaladverb da(r)+von; refers to a thing/topic, not normally to a person | منه / منها / من ده / عن ده حسب الفعل والسياق | Ich habe fünf Bücher. Zwei davon sind auf Deutsch. | عندي خمس كتب، اتنين منهم بالألماني. | pronominal_adverb | introduced |
-| V532 | hart | Adjektiv/Adverb; härter; am härtesten | صلب / قاسي / شديد / شاق حسب السياق | Ich habe hart für die Prüfung gelernt. | أنا ذاكرت بجد وبمجهود كبير للامتحان. | adjective_adverb | introduced |
-| V533 | Südtirol (user form: südtirol) | Eigenname; Region im Norden Italiens; meist ohne Artikel | جنوب تيرول: منطقة في شمال إيطاليا | Südtirol liegt im Norden Italiens. | جنوب تيرول موجودة في شمال إيطاليا. | proper_name | introduced |
-| V534 | das Dach (user form: Dach) | die Dächer | السقف الخارجي للمبنى / سطح البيت | Das Haus hat ein rotes Dach. | البيت ليه سقف أحمر. | noun | introduced |
-| V535 | die Geschwindigkeit | die Geschwindigkeiten | السرعة | Du musst deine Geschwindigkeit reduzieren. | لازم تقلل سرعتك. | noun | introduced |
-| V536 | derselbe / dieselbe / dasselbe (user form: selben) | Demonstrativpronomen/Artikelwort; declined e.g. denselben Lehrer, im selben Haus | نفس الشخص أو الشيء بعينه | Wir wohnen im selben Haus. | إحنا ساكنين في نفس البيت. | pronoun_determiner | introduced |
-| V537 | das Pech | normalerweise kein Plural | سوء الحظ / النحس | Ich hatte gestern Pech. | كان حظي وحش امبارح. | noun | introduced |
-| V538 | grau | Adjektiv; grauer; am grau(e)sten | رمادي | Der Himmel ist heute grau. | السما النهارده رمادية. | adjective | introduced |
-| V539 | furchtbar (user correction of fruchbar) | Adjektiv/Adverb; furchtbarer; am furchtbarsten; colloquial intensifier | فظيع / سيئ جدًا / رهيب؛ أحيانًا جدًا للمبالغة | Das Wetter ist heute furchtbar. | الجو النهارده فظيع. | adjective_adverb | introduced |
-| V540 | der Reiseführer (user form: Reiseführer) | die Reiseführer; may mean travel guidebook or tour guide (male); female tour guide: die Reiseführerin | دليل سياحي (كتاب) / مرشد سياحي (شخص) حسب السياق | Ich habe einen Reiseführer für Berlin gekauft. | أنا اشتريت دليل سياحي عن برلين. | noun | introduced |
-| V541 | aufgeregt (user form: Aufgeregt) | Adjektiv; Partizip II of aufregen; usually describes nervousness or excitement | متوتر / قلقان / متحمس جدًا حسب السياق | Ich bin vor dem Vorstellungsgespräch aufgeregt. | أنا متوتر قبل مقابلة الشغل. | adjective_participle | introduced |
-| V542 | witzig (user form: Witzig) | Adjektiv; witziger; am witzigsten | مضحك / ظريف / دمه خفيف | Der Film war wirklich witzig. | الفيلم كان مضحك فعلًا. | adjective | introduced |
-| V543 | der Unterschied | die Unterschiede; häufig: Unterschied zwischen + Dativ und + Dativ | الفرق / الاختلاف بين حاجتين | Was ist der Unterschied zwischen diesen beiden Wörtern? | إيه الفرق بين الكلمتين دول؟ | noun | introduced |
-| V544 | wegen (user form: Wegen) | Präposition; standard: + Genitiv, colloquial Dativ also common | بسبب / علشان | Wegen des Regens bleibe ich zu Hause. | بسبب المطر هفضل في البيت. | preposition | introduced |
-| V545 | quasi (learner heard: اكفازي) | Adverb; umgangssprachlich: sozusagen, gewissermaßen, praktisch | يعتبر / كأن / نوعًا ما / عمليًا حسب السياق | Wir sind quasi fertig. | إحنا تقريبًا خلصنا / نعتبر خلصنا. | adverb | introduced |
-| V546 | die Sache (user form: Sachen) | die Sachen (Plural); Sache = أمر / موضوع أيضًا | حاجة / شيء / موضوع؛ الجمع حاجات / أغراض | Ich muss meine Sachen packen. | لازم ألم حاجتي وأجهزها. | noun | introduced |
-| V547 | der Lebensunterhalt | normally singular; seinen Lebensunterhalt sichern / finanzieren | مصاريف المعيشة / متطلبات الحياة الأساسية | Ich muss arbeiten, um meinen Lebensunterhalt zu sichern. | لازم أشتغل علشان أؤمّن مصاريف معيشتي. | noun | introduced |
-| V548 | der Zettel (user form: Zettel) | die Zettel; compounds: der Einkaufszettel, der Notizzettel | ورقة صغيرة / ورقة ملاحظات / قصاصة ورق | Schreib das bitte auf einen Zettel. | اكتب ده على ورقة من فضلك. | noun | introduced |
-| V549 | die Inventur | die Inventuren; Inventur machen = جرد المخزون | جرد البضاعة / عملية عدّ ومراجعة المخزون | Wir machen heute Inventur. | إحنا بنعمل جرد النهارده. | noun | introduced |
-| V550 | die Hochzeit | die Hochzeiten; auf einer Hochzeit sein; Hochzeit feiern | فرح / حفل الزفاف | Ich bin morgen auf einer Hochzeit. | أنا رايح فرح بكرة. | noun | introduced |
-| V551 | zuletzt | Adverb; last time / last, finally in sequence; contrast letztens and endlich | آخر مرة / آخر شيء / في النهاية حسب السياق | Wann warst du zuletzt in Ägypten? | إمتى كانت آخر مرة كنت في مصر؟ | adverb | introduced |
-| V552 | kühl | Adjektiv; kühler; am kühlsten; kühl = mild cool, contrast kalt | بارد شوية / مائل للبرودة / منعش؛ ببرود في التعامل | Heute ist es ziemlich kühl. | الجو النهارده بارد شوية. | adjective | introduced |
-| V553 | traumhaft | Adjektiv; traumhafter; am traumhaftesten; von der Traum = الحلم | خيالي / رائع جدًا / زي الحلم | Die Aussicht ist traumhaft. | المنظر خيالي! | adjective | introduced |
-| V554 | Weihnachten | Festname; normalerweise ohne Plural; frohe Weihnachten | عيد الميلاد / الكريسماس | Ich feiere Weihnachten mit meiner Familie. | بحتفل بالكريسماس مع عيلتي. | proper name / holiday | introduced |
-| V555 | Ostern | Festname; normalerweise ohne Plural; frohe Ostern | عيد الفصح / عيد القيامة | An Ostern haben wir frei. | عندنا إجازة في عيد الفصح. | proper name / holiday | introduced |
-| V556 | Silvester | der Silvesterabend; 31. Dezember; normalerweise ohne Plural | ليلة رأس السنة / 31 ديسمبر | An Silvester feiern wir zusammen. | بنحتفل مع بعض ليلة رأس السنة. | proper name / holiday | introduced |
-| V557 | Neujahr | das Neujahr; 1. Januar; normalerweise ohne Plural | أول يوم في السنة الجديدة / 1 يناير | An Neujahr besuche ich meine Freunde. | بزور أصحابي أول يوم في السنة الجديدة. | proper name / holiday | introduced |
-| V558 | die Einweihungsparty | die Einweihungspartys | حفلة افتتاح البيت أو الشقة الجديدة | Ich lade dich zu meiner Einweihungsparty ein. | بدعوك لحفلة البيت الجديد. | noun | introduced |
-| V559 | heilig (user form: Heiligen) | Adjektiv; heilige / heiligen / heiliger by gender, case and article; der Heilige (noun) | مقدس / ديني؛ والقديس عند استخدامها اسمًا | Wir besuchen die heiligen Orte. | إحنا بنزور الأماكن المقدسة. | adjective | introduced |
-| V560 | die Hantel (user form: Hanteln) | die Hanteln; mit Hanteln trainieren | دمبل / وزن يد للتمرين | Ich trainiere mit Hanteln. | أنا بتمرن بالدمبلز. | noun | introduced |
-| V561 | zufrieden | Adjektiv; zufriedener; am zufriedensten; zufrieden sein mit + Dativ; Gegenteil unzufrieden | راضي / قانع / مبسوط من حاجة | Ich bin mit meiner Arbeit zufrieden. | أنا راضي عن شغلي. | adjective | introduced |
-| V562 | froh (user form: frohe) | Adjektiv; froher; am frohesten; frohe Weihnachten / frohe Ostern; froh über + Akkusativ | سعيد / فرحان / مرتاح بسبب شيء | Ich bin froh, dass ich die Prüfung bestanden habe. | أنا سعيد إني نجحت في الامتحان. | adjective | introduced |
-| V563 | die Integration | meist Singular; Integration in + Akkusativ; related verb sich integrieren | الاندماج / الاندماج في المجتمع أو سوق العمل | Die Integration in den Arbeitsmarkt ist wichtig. | الاندماج في سوق العمل مهم. | noun | introduced |
-| V564 | ums | Kurzform von um das; Präposition um + Akkusativ; z. B. ums Essen | اختصار عن um das / بخصوص أو حول حاجة | Ich kümmere mich ums Essen. | أنا بهتم بموضوع الأكل. | contraction / expression | introduced |
-| V565 | der Zufall | die Zufälle; durch Zufall = بالصدفة; zufällig = صدفةً | الصدفة / حدوث شيء من غير تخطيط | Das war nur ein Zufall. | دي كانت مجرد صدفة. | noun | introduced |
-| V566 | die Tatsache | die Tatsachen; tatsächlich = فعلًا أو في الحقيقة | حقيقة / واقع ثابت | Das ist eine Tatsache. | دي حقيقة. | noun | introduced |
-| V567 | die Aussicht | die Aussichten; Aussicht auf + Akkusativ; gute Aussichten haben | المنظر / الإطلالة؛ فرصة أو احتمال للمستقبل | Von hier aus hat man eine tolle Aussicht auf die Berge. | من هنا فيه إطلالة رائعة على الجبال. | noun | introduced |
-| V568 | Bielefeld (user form: bielefeld) | Eigenname; Stadt in Nordrhein-Westfalen; normalerweise ohne Artikel; nach Bielefeld / in Bielefeld | بيليفيلد، مدينة ألمانية في ولاية شمال الراين-وستفاليا | Morgen fahre ich nach Bielefeld. | بكرة هسافر لبيليفيلد. | proper name / place | introduced |
-| V569 | der Fallschirm | die Fallschirme; mit einem Fallschirm; Fallschirmspringen = القفز بالمظلات | باراشوت / مظلة قفز | Ich springe mit einem Fallschirm aus dem Flugzeug. | أنا بقفز من الطيارة بباراشوت. | noun | introduced |
-| V570 | der Hintergrund (user form: Huntergrund) | die Hintergründe; im Hintergrund; beruflicher Hintergrund | الخلفية / خلفية الموضوع / الظروف أو الأسباب وراء شيء | Im Hintergrund sieht man die Berge. | في الخلفية تقدر تشوف الجبال. | noun | introduced |
-| V571 | zufällig | Adjektiv/Adverb; zufälliger; am zufälligsten (selten); related noun der Zufall V565 | بالصدفة / عشوائي / غير مقصود | Ich habe ihn zufällig getroffen. | أنا قابلته بالصدفة. | adjective / adverb | introduced |
-| V572 | der Quatsch | meist Singular, gewöhnlich kein Plural; umgangssprachlich; Quatsch machen/erzählen | كلام فارغ / هبل / كلام مالوش معنى | Das ist doch Quatsch! | ده كلام فارغ خالص! | noun | introduced |
-| V573 | typisch (user form: Typische) | Adjektiv; typische/typischer/typisches according to case and gender; typisch für + Akkusativ | نموذجي / معتاد / شائع أو مميز لحاجة | Das ist ein typischer Fehler. | ده خطأ شائع. | adjective | introduced |
-| V574 | enttäuscht (user form: Enttäuscht) | Adjektiv / Partizip II von enttäuschen; enttäuscht von + Dativ; Verb enttäuschen = يخيّب الأمل | محبط / خائب الأمل / زعلان لأن التوقعات ما اتحققتش | Ich bin von dem Ergebnis enttäuscht. | أنا محبط من النتيجة. | adjective / participle | introduced |
-| V575 | herunter (user form: Herunter) | Richtungsadverb/Verbpartikel; kurz umgangssprachlich runter; hinunter für Bewegung vom Sprecher weg; herunterladen bereits Verb #133 | إلى أسفل / لتحت | Komm bitte herunter! | انزل تحت من فضلك! | adverb / verb particle | introduced |
-| V576 | fidel (user form: Fidel) | Adjektiv; umgangssprachlich, etwas veraltend; fröhlich / vergnügt | فرحان / مبسوط / مرح | Die Kinder sind heute fidel. | الأطفال النهارده فرحانين ونشيطين. | adjective | introduced |
-| V577 | quietschfidel (user form: Quietschfidel) | Adjektiv; umgangssprachlich; sehr fidel, munter, wohlauf; gewöhnlich nicht gesteigert | زي الفل / كله نشاط وحيوية / مبسوط جدًا | Meine Oma ist 80 Jahre alt, aber sie ist noch quietschfidel. | جدتي عندها 80 سنة، لكن لسه زي الفل ومليانة نشاط. | adjective | introduced |
-| V578 | stolz (user form: Stolz) | Adjektiv; stolz auf + Akkusativ; stolzer; am stolzesten; related noun der Stolz | فخور / معتز بنفسه أو بحد | Ich bin stolz auf dich. | أنا فخور بيك. | adjective | introduced |
-| V579 | beschränkt (user form: Beschränkt aus) | Adjektiv / Partizip II von beschränken; beschränkt auf + Akkusativ (not aus); can be derogatory about people | محدود / مقيّد / مقتصر على؛ وأحيانًا ضيق الأفق | Das Angebot ist auf Studierende beschränkt. | العرض مقتصر على الطلاب. | adjective / participle | introduced |
-| V580 | der Umstand (user form: Umständen) | die Umstände; Dativ plural: den Umständen; unter Umständen; unter diesen Umständen; unter keinen Umständen | ظرف / ملابسة؛ في الجمع: الظروف / الأحوال | Unter diesen Umständen kann ich nicht arbeiten. | في ظل الظروف دي مش هقدر أشتغل. | noun | introduced |
-| V581 | erschöpft (user form: Erschöpft) | Adjektiv / Partizip II von erschöpfen; völlig / total erschöpft; compare müde and ausgeruht | منهك جدًا / مرهق لدرجة إن الطاقة خلصت | Nach der Arbeit bin ich völlig erschöpft. | بعد الشغل ببقى مرهق جدًا. | adjective / participle | introduced |
-| V582 | mutig (user form: Mutig) | Adjektiv; mutiger; am mutigsten; related der Mut = الشجاعة; mutlos = فاقد الشجاعة | شجاع / جريء / عنده جرأة | Es war mutig von dir, die Wahrheit zu sagen. | كانت شجاعة منك إنك تقول الحقيقة. | adjective | introduced |
-| V583 | der Alltag | die Alltage (selten); im Alltag; alltäglich = يومي / معتاد | الحياة اليومية / الروتين اليومي | Ich lerne Deutsch für den Alltag. | أنا بتعلم ألماني علشان أستخدمه في حياتي اليومية. | noun | introduced |
-| V584 | der Stiefel (user form: stiefel) | die Stiefel; Winterstiefel / Gummistiefel; trägt man im Winter oder bei Regen | بوت / جزمة برقبة طويلة | Im Winter trage ich warme Stiefel. | في الشتا بلبس بوت دافي. | noun | introduced |
-| V585 | der Regisseur | die Regisseure; weiblich: die Regisseurin / die Regisseurinnen | المخرج السينمائي أو المسرحي | Der Regisseur hat einen neuen Film gedreht. | المخرج صوّر فيلم جديد. | noun | introduced |
-| V586 | unkompliziert | Adjektiv; unkomplizierter; am unkompliziertesten; Gegenteil kompliziert | بسيط / مش معقد / سهل التعامل | Die Anmeldung ist unkompliziert. | التسجيل سهل ومش معقد. | adjective | introduced |
-| V587 | übrigens (user form: Übrigens) | Adverb; übrigens = بالمناسبة, auf eine beiläufige Zusatzinformation hinweisen; contrast außerdem | بالمناسبة / على فكرة | Übrigens, ich habe einen neuen Job gefunden! | على فكرة، أنا لقيت شغل جديد! | adverb | introduced |
-| V588 | der Vorteil | die Vorteile; Vorteil von + Dativ; Vor- und Nachteile | ميزة / فائدة | Ein Fernseher im Kinderzimmer hat einige Vorteile. | وجود تلفزيون في أوضة الأطفال ليه شوية مميزات. | noun | introduced |
-| V589 | der Nachteil | die Nachteile; Nachteil von + Dativ; Gegensatz: Vorteil | عيب / جانب سلبي | Ein Nachteil ist, dass Kinder zu viel fernsehen. | من العيوب إن الأطفال بيتفرجوا على التلفزيون كتير. | noun | introduced |
-| V590 | einerseits | Adverb; pair: einerseits ... andererseits; verb-second word order | من ناحية / من جهة | Einerseits können Kinder neue Dinge lernen. | من ناحية، الأطفال يقدروا يتعلموا حاجات جديدة. | adverb | introduced |
-| V591 | andererseits | Adverb; pair: einerseits ... andererseits; verb-second word order | من ناحية تانية / من جهة أخرى | Andererseits können sie viel Zeit verlieren. | من ناحية تانية، ممكن يضيّعوا وقت كتير. | adverb | introduced |
-| V592 | Uf Wiederluege mitenand! (user form: aufwiederluege mitenand) | Schweizerdeutsch; alternative spelling Uf Widerluege mitenand; Standarddeutsch: Auf Wiedersehen zusammen! | مع السلامة يا جماعة / أشوفكم على خير كلكم | Uf Wiederluege mitenand! | مع السلامة يا جماعة! | Swiss German expression | introduced |
-| V593 | bereit | Adjektiv; bereit sein für + Akkusativ / zu + Dativ; bereit sein, etwas zu tun; nicht zwingend schon vorbereitet | مستعد / جاهز | Ich bin bereit für die Prüfung. | أنا مستعد للامتحان. | adjective | introduced |
-| V594 | vorbereitet | Adjektiv / Partizip II von vorbereiten (#106); auf + Akkusativ vorbereitet sein | مُحضَّر / مستعد بعد تجهيز | Ich bin gut auf das Vorstellungsgespräch vorbereitet. | أنا محضّر نفسي كويس لمقابلة الشغل. | adjective / participle | introduced |
-| V595 | zu dieser Zeit | Zeitangabe für einen bestimmten Zeitpunkt/Zeitraum (oft in der Vergangenheit); zu + Dativ | في الوقت ده / في الفترة دي | Zu dieser Zeit habe ich viel gearbeitet. | في الوقت ده كنت بشتغل كتير. | expression | introduced |
-| V596 | in dieser Zeit | in + Dativ; während dieses Zeitraums | خلال الفترة دي | In dieser Zeit habe ich Deutsch gelernt. | خلال الفترة دي اتعلمت ألماني. | expression | introduced |
-| V597 | im Moment | im = in dem; aktuell / gerade jetzt | في الوقت الحالي / دلوقتي | Im Moment lerne ich Deutsch. | دلوقتي أنا بتعلم ألماني. | expression | introduced |
-| V598 | zurzeit | Adverb; bedeutet aktuell/gegenwärtig; Schreibweise: zurzeit | حاليًا / في الوقت الحالي | Zurzeit lerne ich Deutsch. | حاليًا أنا بتعلم ألماني. | adverb | introduced |
-| V599 | der Grund (user form: grunde) | die Gründe; aus diesem Grund = للسبب ده; für + Akkusativ | السبب / الأساس | Ich habe viele Gründe, Deutsch zu lernen. | عندي أسباب كتير إني أتعلم ألماني. | noun | introduced |
-| V600 | im Grunde | fixed phrase; dative -e ending of Grund; im Grunde genommen = في الأساس | في الأساس / في الحقيقة | Im Grunde hast du recht. | في الأساس، إنت عندك حق. | expression | introduced |
-| V601 | die Ausrede | die Ausreden; häufig: keine Ausreden! | حجة / عذر للتهرب من حاجة | Du findest immer eine Ausrede. | إنت دايمًا بتلاقي حجة. | noun | introduced |
-| V602 | die Entschuldigung | die Entschuldigungen; related verb sich entschuldigen (#156) | اعتذار / عذر أو تبرير | Ich habe keine Entschuldigung dafür. | معنديش عذر لده. | noun | introduced |
-| V603 | die Herausforderung | die Herausforderungen; related verb herausfordern | تحدي / صعوبة محتاجة مجهود للتغلب عليها | Deutsch zu lernen ist eine große Herausforderung. | تعلم الألماني تحدي كبير. | noun | introduced |
-| V604 | die Armut | meist ohne Plural; in Armut leben; Gegensatz: der Reichtum; related arm = فقير | الفقر | Viele Menschen leben in Armut. | ناس كتير عايشين في فقر. | noun | introduced |
-| V605 | regelmäßig | — | بانتظام / بشكل منتظم | Ich treibe regelmäßig Sport. | أنا بمارس الرياضة بانتظام. | adjective / adverb | introduced |
-| V606 | notwendig | — | ضروري / لازم | Es ist notwendig, regelmäßig Deutsch zu lernen. | من الضروري إنك تذاكر ألماني بانتظام. | adjective | introduced |
-| V607 | nötig | — | لازم / ضروري / مطلوب | Ist das wirklich nötig? | هل ده لازم فعلًا؟ | adjective / adverb | introduced |
-| V608 | dringend | — | عاجل / بشكل ملح | Ich brauche dringend Hilfe. | أنا محتاج مساعدة بشكل عاجل. | adjective / adverb | introduced |
-| V609 | der Antrag | die Anträge | الطلب الرسمي | Ich stelle einen Antrag. | أنا بقدم طلب رسمي. | noun | introduced |
-| V610 | rechtzeitig | — | في الوقت المناسب قبل فوات الأوان | Ich komme rechtzeitig an. | أنا بوصل في الوقت المناسب. | adverb | introduced |
-| V611 | die Schwierigkeit | die Schwierigkeiten | الصعوبة | Wir überwinden die Schwierigkeiten. | إحنا بنتغلب على الصعوبات. | noun | introduced |
-| V612 | die Verantwortung | عادة بدون جمع | المسؤولية | Ich übernehme Verantwortung. | أنا بتحمل المسؤولية. | noun | introduced |
-| V613 | die Familie | die Familien | الأسرة | Ich besuche meine Familie. | أنا بزور أهلي. | noun | introduced |
-| V614 | das Meeting | die Meetings | الاجتماع | Das Meeting beginnt um neun Uhr. | الاجتماع بيبدأ الساعة تسعة. | noun | introduced |
-| V615 | das Wort | die Wörter / die Worte | الكلمة | Ich lerne neue Wörter. | أنا بتعلم كلمات جديدة. | noun | introduced |
-| V616 | die Zeit | die Zeiten | الوقت | Ich habe heute keine Zeit. | معنديش وقت النهارده. | noun | introduced |
-| V617 | erfolgreich | — | ناجح / بنجاح | Ich möchte erfolgreich sein. | أنا عايز أكون ناجح. | adjective_adverb | introduced |
-| V618 | die Sprache | die Sprachen | اللغة | Ich lerne eine neue Sprache. | أنا بتعلم لغة جديدة. | noun | introduced |
-| V619 | jemanden davon überzeugen | jemanden (Akk) davon überzeugen, etwas zu tun / dass ... | يقنع شخصًا بحاجة / إنه يعمل حاجة | Ich möchte meinen Bruder davon überzeugen, die Preise zu vergleichen. | أنا عايز أقنع أخويا إنه يقارن الأسعار. | expression | introduced |
-| V620 | jemanden um etwas bitten | jemanden (Akk) um etwas (Akk) bitten | يطلب حاجة من شخص | Ich bitte dich um Hilfe. | أنا بطلب منك المساعدة. | expression | introduced |
-| V621 | eine Entscheidung treffen | — | يتخذ قرارًا | Wir müssen eine Entscheidung treffen. | لازم ناخد قرار. | expression | introduced |
-| V622 | einen Antrag stellen | — | يقدم طلبًا رسميًا | Ich möchte einen Antrag stellen. | أنا عايز أقدم طلب رسمي. | expression | introduced |
-| V623 | Verantwortung übernehmen | — | يتحمل المسؤولية | Ich möchte Verantwortung übernehmen. | أنا عايز أتحمل المسؤولية. | expression | introduced |
-| V624 | die Information | die Informationen | المعلومة | Ich überprüfe die Informationen. | أنا براجع المعلومات. | noun | introduced |
-| V625 | die Lösung | die Lösungen | الحل | Wir suchen eine passende Lösung. | إحنا بندور على حل مناسب. | noun | introduced |
-| V626 | der Preis | die Preise | السعر | Wir vergleichen die Preise. | إحنا بنقارن الأسعار. | noun | introduced |
-| V627 | das Visum | die Visa / die Visen | التأشيرة / الفيزا | Ich möchte ein Visum beantragen. | أنا عايز أقدم طلب للحصول على فيزا. | noun | introduced |
-| V628 | das Wochenende | die Wochenenden | عطلة نهاية الأسبوع | Am Wochenende arbeite ich nicht. | أنا مش بشتغل في الويك إند. | noun | introduced |
-| V629 | mehr als nötig | — | أكتر من اللازم | Ich möchte nicht mehr als nötig bezahlen. | أنا مش عايز أدفع أكتر من اللازم. | expression | introduced |
-| V630 | sowohl ... als auch | paired conjunction | كلاهما / ... وكمان ... | Er versucht, sowohl Deutsch zu lernen als auch seine Fähigkeiten zu verbessern. | هو بيحاول يتعلم الألماني وكمان يطور مهاراته. | conjunction | introduced |
-| V631 | nicht nur ... sondern auch | paired conjunction | مش بس ... لكن كمان | Er muss nicht nur lernen, sondern auch arbeiten. | هو لازم مش بس يذاكر لكن كمان يشتغل. | conjunction | introduced |
-| V632 | entweder ... oder | paired conjunction | إما ... أو | Wir können entweder anrufen oder eine E-Mail schreiben. | نقدر إما نتصل أو نكتب إيميل. | conjunction | introduced |
-| V633 | weder ... noch | paired conjunction | لا ... ولا | Er hat weder Zeit noch Geld. | هو معندوش وقت ولا فلوس. | conjunction | introduced |
-| V634 | zwar ... aber | paired conjunction | صحيح إن ... لكن | Er ist zwar müde, aber er arbeitet weiter. | هو صحيح تعبان لكنه بيكمل شغل. | conjunction | introduced |
-| V635 | die Fähigkeit | die Fähigkeiten | المهارة / القدرة | Ich möchte meine Fähigkeiten verbessern. | أنا عايز أطور مهاراتي. | noun | introduced |
-| V636 | um ... zu | purpose infinitive | علشان / بهدف | Ich lerne, um die Prüfung zu bestehen. | أنا بذاكر علشان أنجح في الامتحان. | grammar expression | introduced |
-| V637 | ohne ... zu | negative accompanying circumstance | من غير ما | Er arbeitet, ohne sich zu beschweren. | هو بيشتغل من غير ما يشتكي. | grammar expression | introduced |
-| V638 | damit | subordinating conjunction | علشان / لكي | Ich helfe dir, damit du die Aufgabe erledigen kannst. | أنا بساعدك علشان تقدر تخلص المهمة. | conjunction | introduced |
-| V639 | bevor | subordinating conjunction | قبل ما | Prüfe den Bericht, bevor du ihn schickst. | راجع التقرير قبل ما تبعته. | conjunction | introduced |
-| V640 | ob | subordinating conjunction | إذا كان / هل (سؤال غير مباشر) | Ich weiß nicht, ob er kommen kann. | أنا مش عارف إذا كان يقدر ييجي. | conjunction | introduced |
-| V641 | jemandem etwas versprechen | Dativ person; Akkusativ thing | يوعد شخص بحاجة | Ich verspreche dir, pünktlich zu kommen. | أنا بوعدك إني أجي في المعاد. | expression | introduced |
-| V642 | jemandem etwas beweisen | Dativ person; Akkusativ thing | يثبت حاجة لشخص | Ich möchte meiner Familie beweisen, dass ich Verantwortung übernehmen kann. | أنا عايز أثبت لأهلي إني أقدر أتحمل المسؤولية. | expression | introduced |
-| V643 | jemanden ermutigen, etwas zu tun | Akkusativ person + zu-infinitive | يشجع شخص إنه يعمل حاجة | Ich ermutige ihn, nicht aufzugeben. | أنا بشجعه إنه ميستسلمش. | expression | introduced |
-| V644 | langfristig | — | طويل المدى | Ich habe langfristige Ziele. | عندي أهداف طويلة المدى. | adjective | introduced |
-| V645 | etwas aus den Augen verlieren | Akk | يفقد التركيز على حاجة / يغفل عنها | Ich möchte mein Ziel nicht aus den Augen verlieren. | مش عايز أفقد التركيز على هدفي. | expression | introduced |
-| V646 | sich entscheiden, etwas zu tun | reflexive + zu-infinitive | يقرر يعمل حاجة | Ich habe mich entschieden, ihn anzurufen. | قررت أتصل بيه. | expression | introduced |
-| V647 | stolz darauf sein, etwas getan zu haben | Perfektinfinitiv | يكون فخور إنه عمل حاجة | Ich bin stolz darauf, nicht aufgegeben zu haben. | أنا فخور إني مستسلمتش. | expression | introduced |
-| V648 | begeistert | begeistert von + Dat | متحمس / منبهر | Ich bin von deiner Idee begeistert. | أنا معجب جدًا بفكرتك. | adjective | introduced |
-| V649 | die Begeisterung | meist Singular; die Begeisterungen (selten) | الحماس / الإعجاب الشديد | Sie spricht mit Begeisterung über ihre Arbeit. | هي بتتكلم عن شغلها بحماس. | noun | introduced |
-| V650 | sich für etwas begeistern | für + Akk | يتحمس لحاجة / يكون شغوف بيها | Ich begeistere mich für künstliche Intelligenz. | أنا شغوف بالذكاء الاصطناعي. | expression | introduced |
-| V651 | die Anforderungen erfüllen | Akk | يستوفي المتطلبات | Ich erfülle alle Anforderungen. | أنا مستوفي كل المتطلبات. | expression | introduced |
-| V652 | die Erwartungen erfüllen | Akk | يلبي التوقعات | Das Ergebnis erfüllt unsere Erwartungen. | النتيجة بتلبي توقعاتنا. | expression | introduced |
-| V653 | die Voraussetzungen erfüllen | Akk | يستوفي الشروط | Sie erfüllt alle Voraussetzungen. | هي مستوفية كل الشروط. | expression | introduced |
-| V654 | einen Wunsch erfüllen | Akk | يحقق أمنية | Ich möchte mir einen Wunsch erfüllen. | عايز أحقق لنفسي أمنية. | expression | introduced |
-| V655 | einen Traum erfüllen | Akk | يحقق حلمًا | Ich möchte mir meinen Traum erfüllen. | عايز أحقق حلمي. | expression | introduced |
-| V656 | die Weltmeisterschaft | die Weltmeisterschaften | بطولة العالم / كأس العالم | Deutschland hat die Weltmeisterschaft gewonnen. | ألمانيا فازت بكأس العالم. | noun | introduced |
-| V657 | der Weltmeister | die Weltmeister | بطل العالم | Er ist Weltmeister geworden. | هو أصبح بطل العالم. | noun | introduced |
-| V658 | die Europameisterschaft | die Europameisterschaften | بطولة أوروبا | Die Europameisterschaft beginnt bald. | بطولة أوروبا هتبدأ قريب. | noun | introduced |
-| V659 | die Meisterschaft | die Meisterschaften | البطولة | Die Mannschaft gewinnt die Meisterschaft. | الفريق بيفوز بالبطولة. | noun | introduced |
-| V660 | das Turnier | die Turniere | بطولة / مسابقة | Wir nehmen an einem Turnier teil. | إحنا بنشارك في بطولة. | noun | introduced |
-| V661 | das Finale | die Finals / die Finale | النهائي | Wir sehen uns das Finale an. | هنتفرج على النهائي. | noun | introduced |
-| V662 | strahlend | Partizip I / adjective; strahlender, strahlende, strahlendes | مشرق / ساطع / مبتهج | Sie hat ein strahlendes Lächeln. | عندها ابتسامة مشرقة. | adjective | introduced |
-| V663 | der Strahl | die Strahlen | الشعاع | Ein Strahl Licht fällt durch das Fenster. | شعاع نور داخل من الشباك. | noun | introduced |
-| V664 | die Strahlung | die Strahlungen (fachsprachlich) | الإشعاع | Die Strahlung wird gemessen. | يتم قياس الإشعاع. | noun | introduced |
-| V665 | sich auf jemanden / etwas verlassen | auf + Akk; hat sich verlassen | يعتمد على شخص أو شيء / يثق فيه | Du kannst dich auf mich verlassen. | تقدر تعتمد عليّ. | expression | introduced |
-| V666 | sich bewegen | reflexive Akk; hat sich bewegt | يتحرك | Du solltest dich mehr bewegen. | المفروض تتحرك أكتر. | expression | introduced |
-| V667 | die Bewegung | die Bewegungen | الحركة | Bewegung ist gut für den Körper. | الحركة مفيدة للجسم. | noun | introduced |
-| V668 | beweglich | Adjektiv | مرن / قابل للحركة | Das Gelenk ist beweglich. | المفصل قابل للحركة. | adjective | introduced |
-| V669 | unbeweglich | Adjektiv | غير قابل للحركة / ثابت | Er stand unbeweglich da. | وقف ثابت من غير حركة. | adjective | introduced |
-| V670 | bewegend | Partizip I / adjective | مؤثر عاطفيًا | Das war eine bewegende Geschichte. | دي كانت قصة مؤثرة. | adjective | introduced |
-| V671 | sich vermehren | reflexive Akk; hat sich vermehrt | يتكاثر | Bakterien vermehren sich schnell. | البكتيريا بتتكاثر بسرعة. | expression | introduced |
-| V672 | die Vermehrung | die Vermehrungen (rare) | التكاثر / الزيادة | Die Vermehrung der Bakterien wird untersucht. | يتم دراسة تكاثر البكتيريا. | noun | introduced |
-| V673 | vermehrt | adjective/adverb | بشكل متزايد / أكثر من المعتاد | In letzter Zeit treten vermehrt Probleme auf. | المشاكل بقت بتحصل بشكل متزايد. | adverb_or_adjective | introduced |
-| V674 | das Vertrauen | meist Singular | الثقة | Ich habe Vertrauen in dich. | أنا عندي ثقة فيك. | noun | introduced |
-| V675 | das Selbstvertrauen | meist Singular | الثقة بالنفس | Sie hat viel Selbstvertrauen. | عندها ثقة كبيرة بنفسها. | noun | introduced |
-| V676 | vertrauenswürdig | Adjektiv | جدير بالثقة | Er ist vertrauenswürdig. | هو جدير بالثقة. | adjective | introduced |
-| V677 | vertraut | Adjektiv; mit + Dat vertraut | مألوف / على دراية بشيء | Ich bin mit dem System vertraut. | أنا على دراية بالنظام. | adjective | introduced |
-| V678 | sich verlaufen | reflexive Akk; hat sich verlaufen | يتوه في الطريق | Ich habe mich im Wald verlaufen. | أنا تهت في الغابة. | expression | introduced |
-| V679 | der Verlauf | die Verläufe | سير الأحداث / المسار | Der Verlauf des Gesprächs war positiv. | سير المحادثة كان إيجابي. | noun | introduced |
-| V680 | im Laufe der Zeit | expression | مع مرور الوقت | Im Laufe der Zeit wird es einfacher. | مع مرور الوقت الموضوع بيبقى أسهل. | expression | introduced |
-| V681 | reibungslos | Adjektiv / Adverb | بسلاسة / بدون مشاكل | Alles ist reibungslos verlaufen. | كل حاجة مشت بسلاسة. | adverb_or_adjective | introduced |
-| V682 | wie erwartet | expression | زي ما كان متوقع | Alles ist wie erwartet verlaufen. | كل حاجة مشت زي ما كان متوقع. | expression | introduced |
-| V683 | plötzlich | Adverb / adjective | فجأة / مفاجئ | Plötzlich hat es angefangen zu regnen. | فجأة الدنيا بدأت تمطر. | adverb_or_adjective | introduced |
-| V684 | hinein | directional adverb; colloquial rein | إلى الداخل بعيدًا عن المتكلم | Geh bitte hinein! | ادخل جوه من فضلك! | adverb | introduced |
-| V685 | herein | directional adverb; colloquial rein | إلى الداخل باتجاه المتكلم | Komm bitte herein! | اتفضل ادخل! | adverb | introduced |
-| V686 | hinaus | directional adverb; colloquial raus | إلى الخارج بعيدًا عن المتكلم | Geh bitte hinaus! | اخرج بره من فضلك! | adverb | introduced |
-| V687 | heraus | directional adverb; colloquial raus | إلى الخارج باتجاه المتكلم | Komm bitte heraus! | تعالى بره من فضلك! | adverb | introduced |
-| V688 | auf einmal | expression | فجأة / مرة واحدة | Auf einmal war alles still. | فجأة كل حاجة سكتت. | expression | introduced |
-| V689 | unerwartet | adjective/adverb | غير متوقع / بشكل غير متوقع | Er kam unerwartet zurück. | رجع بشكل غير متوقع. | adverb_or_adjective | introduced |
-| V690 | die Zulassung | die Zulassungen | القبول / التصريح الرسمي | Ich warte noch auf meine Zulassung zum Studium. | أنا لسه مستني القبول للدراسة. | noun | introduced |
-| V691 | die Erlaubnis | die Erlaubnisse | الإذن / السماح | Ich brauche deine Erlaubnis. | أنا محتاج إذنك. | noun | introduced |
-| V692 | beziehungsweise (bzw.) | — | أو حسب الحالة / أو بالأحرى / على الترتيب | Die Kinder sind fünf bzw. acht Jahre alt. | عمر الطفلين خمس وتمان سنين على الترتيب. | conjunction_abbreviation | introduced |
-| V693 | beispielsweise (bspw.) | — | على سبيل المثال | Du kannst beispielsweise mit dem Bus fahren. | ممكن مثلًا تروح بالأتوبيس. | adverb_abbreviation | introduced |
-| V694 | zum Beispiel (z. B.) | — | مثلًا / على سبيل المثال | Ich esse gern Obst, zum Beispiel Äpfel. | أنا بحب آكل فاكهة، مثلًا التفاح. | expression_abbreviation | introduced |
-| V695 | und so weiter (usw.) | — | وهكذا / إلخ | Wir brauchen Brot, Milch, Käse usw. | إحنا محتاجين عيش ولبن وجبنة وهكذا. | expression_abbreviation | introduced |
-| V696 | das heißt (d. h.) | — | يعني / أي | Ich arbeite Teilzeit, d. h. nicht den ganzen Tag. | أنا بشتغل بدوام جزئي، يعني مش طول اليوم. | expression_abbreviation | introduced |
-| V697 | gegebenenfalls (ggf.) | — | عند الحاجة / لو لزم الأمر | Bitte bringen Sie gegebenenfalls weitere Unterlagen mit. | من فضلك هات مستندات إضافية لو لزم الأمر. | adverb_abbreviation | introduced |
-| V698 | das Fernweh | kein Plural | الشوق للسفر وزيارة أماكن بعيدة | Wenn ich Reisevideos sehe, bekomme ich Fernweh. | لما بتفرج على فيديوهات السفر، بيجيلي شوق للسفر. | noun | introduced |
-| V699 | die Vermutung | die Vermutungen | تخمين / افتراض | Das sind nur Vermutungen. | دي مجرد تخمينات. | noun | introduced |
+| V001 | die Antwort | die Antworten | answer | Ich habe eine Antwort bekommen. | I have received a reply. | noun | introduced |
+| V002 | das Handy | die Handys | mobile phone | Mein Handy ist kaputt. | My phone is broken. | noun | introduced |
+| V003 | die Nachricht | die Nachrichten | message | Ich schreibe dir eine Nachricht. | I'll write you a message. | noun | introduced |
+| V004 | der Bruder | die Brüder | brother | Mein Bruder wohnt in Berlin. | My brother lives in Berlin. | noun | introduced |
+| V005 | die Schwester | die Schwestern | sister | Meine Schwester lernt Deutsch. | My sister is learning German. | noun | introduced |
+| V006 | die Mutter | die Mütter | mother | Meine Mutter kocht heute. | My mother cooks today. | noun | introduced |
+| V007 | der Vater | die Väter | father | Mein Vater arbeitet im Krankenhaus. | My father works in the hospital. | noun | introduced |
+| V008 | der Lehrer | die Lehrer | teacher | Der Lehrer erklärt die Regel. | The teacher explains the rule. | noun | introduced |
+| V009 | das Buch | die Bücher | book | Ich lese ein Buch. | I'm reading a book. | noun | practicing |
+| V010 | das Bild | die Bilder | picture | Das Bild hängt an der Wand. | The picture hangs on the wall. | noun | introduced |
+| V011 | das Geschenk | die Geschenke | gift | Das Geschenk ist für dich. | The gift is for you. | noun | introduced |
+| V012 | der Autoschlüssel | die Autoschlüssel | car key | Ich finde meinen Autoschlüssel nicht. | I can't find my car key. | noun | introduced |
+| V013 | der Schlüssel | die Schlüssel | key | Wo ist mein Schlüssel? | Where is my key? | noun | introduced |
+| V014 | der Zug | die Züge | train | Der Zug kommt um acht Uhr. | The train arrives at eight o'clock. | noun | introduced |
+| V015 | die Firma | die Firmen | company | Die Firma sucht neue Mitarbeiter. | The company is looking for new employees. | noun | introduced |
+| V016 | Deutsch | — | German | Ich lerne jeden Tag Deutsch. | I learn German every day. | language_name | introduced |
+| V017 | München | — | Munich | Ich fahre morgen nach München. | I'm going to Munich tomorrow. | place_name | introduced |
+| V018 | etwas | — | something | Möchtest du etwas trinken? | Do you want to drink something? | adverb_or_adjective | introduced |
+| V019 | heute | — | today | Heute habe ich viel zu tun. | I have a lot to do today. | adverb_or_adjective | introduced |
+| V020 | dort | — | there | Dort ist der Bahnhof. | There is the station. | adverb_or_adjective | introduced |
+| V021 | die Rechnung | die Rechnungen | bill or invoice | Ich muss die Rechnung bezahlen. | I have to pay the bill. | noun | introduced |
+| V022 | der Apfel | die Äpfel | apple | Ich esse einen Apfel. | I eat an apple. | noun | introduced |
+| V023 | das Essen | — | food or meal | Das Essen schmeckt gut. | The food tastes good. | noun | introduced |
+| V024 | spät | — | late | Ich komme heute etwas spät. | I am a little late today. | adverb_or_adjective | introduced |
+| V025 | früh | — | early | Ich stehe morgen früh auf. | I'll get up tomorrow morning. | adverb_or_adjective | introduced |
+| V026 | der Stuhl | die Stühle | chair | Der Stuhl steht am Fenster. | The chair is at the window. | noun | introduced |
+| V027 | die Tür | die Türen | door | Bitte schließ die Tür. | Please close the door. | noun | practicing |
+| V028 | vor der Tür | — | in front of the door | Mein Paket steht vor der Tür. | My package is coming up. | expression | introduced |
+| V029 | das Geld | — | money | Ich brauche etwas Geld. | I need some money. | noun | introduced |
+| V030 | der Name | die Namen | name | Wie ist dein Name? | What is your name? | noun | introduced |
+| V031 | am Abend | — | in the evening | Am Abend sehe ich einen Film. | In the evening I see a movie. | expression | introduced |
+| V032 | jeden Tag | — | every day | Ich lerne jeden Tag Deutsch. | I learn German every day. | expression | introduced |
+| V033 | deshalb | — | therefore | Ich bin krank, deshalb bleibe ich zu Hause. | I'm sick, so I stay at home. | adverb_or_adjective | introduced |
+| V034 | die Wohnung | die Wohnungen | apartment | Ich suche eine neue Wohnung. | I am looking for a new apartment. | noun | introduced |
+| V035 | der Bahnhof | die Bahnhöfe | train station | Wir treffen uns am Bahnhof. | We will meet at the station. | noun | introduced |
+| V036 | die Tasse | die Tassen | cup | Ich möchte eine Tasse Tee. | I want a cup of tea. | noun | introduced |
+| V037 | das Krankenhaus | die Krankenhäuser | hospital | Das Krankenhaus ist in der Nähe. | The hospital is nearby. | noun | introduced |
+| V038 | der Job | die Jobs | job | Ich suche einen neuen Job. | I am looking for a new job. | noun | introduced |
+| V039 | die Geldbörse | die Geldbörsen | wallet | Meine Geldbörse liegt in der Tasche. | My wallet is in my pocket. | noun | introduced |
+| V040 | der Nachbar | die Nachbarn | neighbour | Mein Nachbar ist sehr freundlich. | My neighbor is very friendly. | noun | introduced |
+| V041 | die Adresse | die Adressen | address | Kannst du mir deine Adresse schicken? | Can you send me your address? | noun | introduced |
+| V042 | das Abendessen | die Abendessen | dinner | Das Abendessen ist um sieben Uhr fertig. | Dinner is ready at seven o’clock. | noun | introduced |
+| V043 | das Hemd | die Hemden | shirt | Ich trage heute ein weißes Hemd. | I wear a white shirt today. | noun | practicing |
+| V044 | die Regel | die Regeln | rule | Diese Regel ist einfach. | This rule is simple. | noun | introduced |
+| V045 | die Prüfung | die Prüfungen | exam | Morgen habe ich eine Prüfung. | Tomorrow I will have an exam. | noun | introduced |
+| V046 | das Wasser | — | water | Ich trinke ein Glas Wasser. | I drink a glass of water. | noun | introduced |
+| V047 | die Milch | — | milk | Ich brauche Milch für den Kaffee. | I need milk for coffee. | noun | introduced |
+| V048 | die Suppe | die Suppen | soup | Die Suppe ist heiß. | The soup is hot. | noun | introduced |
+| V049 | der Salat | die Salate | salad | Ich esse einen Salat. | I eat a salad. | noun | introduced |
+| V050 | am Wochenende | — | at the weekend | Am Wochenende besuche ich meine Eltern. | This weekend I visit my parents. | expression | introduced |
+| V051 | unter der Woche | — | during the week | Unter der Woche arbeite ich viel. | I work a lot during the week. | expression | introduced |
+| V052 | gut | — | good | Mir geht es heute gut. | I'm fine today. | adverb_or_adjective | introduced |
+| V053 | der Morgen | die Morgen | morning | Jeden Morgen trinke ich Kaffee. | I drink coffee every morning. | noun | introduced |
+| V054 | seit dem Morgen | — | since the morning | Ich warte seit dem Morgen auf den Bus. | I’ve been waiting for the bus since the morning. | expression | introduced |
+| V055 | morgen | — | tomorrow | Morgen habe ich frei. | Tomorrow I will have free time. | adverb_or_adjective | introduced |
+| V056 | die Menschen | already plural; singular: der Mensch | people | Viele Menschen fahren mit dem Zug. | Many people take the train. | noun | introduced |
+| V057 | besser | — | better | Heute fühle ich mich besser. | Today I feel better. | adverb_or_adjective | introduced |
+| V058 | zusammen | — | together | Wir lernen zusammen Deutsch. | We are learning German together. | adverb_or_adjective | introduced |
+| V059 | jetzt | — | now | Ich muss jetzt gehen. | I have to go now. | adverb_or_adjective | introduced |
+| V060 | der Bus | die Busse | bus | Der Bus kommt in fünf Minuten. | The bus arrives in five minutes. | noun | introduced |
+| V061 | der Tee | die Tees | tea | Ich trinke gern Tee. | I like to drink tea. | noun | introduced |
+| V062 | die Hilfe | die Hilfen | help | Vielen Dank für deine Hilfe. | Thank you for your help. | noun | practicing |
+| V063 | der Tisch | die Tische | table | Das Buch liegt auf dem Tisch. | The book is on the table. | noun | introduced |
+| V064 | die Flasche | die Flaschen | bottle | Die Flasche ist leer. | The bottle is empty. | noun | introduced |
+| V065 | das Fenster | die Fenster | window | Kannst du das Fenster öffnen? | Can you open the window? | noun | practicing |
+| V066 | kalt | — | cold | Draußen ist es kalt. | It's cold outside. | adverb_or_adjective | introduced |
+| V067 | die Stadt | die Städte | city | Diese Stadt gefällt mir. | I like this city. | noun | introduced |
+| V068 | das Kind | die Kinder | child | Das Kind schläft schon. | The child is already asleep. | noun | introduced |
+| V069 | die Stunde | die Stunden | hour | Der Film dauert eine Stunde. | The film lasts an hour. | noun | introduced |
+| V070 | später | — | later | Ich rufe dich später an. | I'll call you later. | adverb_or_adjective | introduced |
+| V071 | der Park | die Parks | park | Wir gehen heute in den Park. | We're going to the park today. | noun | introduced |
+| V072 | der Flughafen | die Flughäfen | airport | Der Flughafen ist weit weg. | The airport is far away. | noun | introduced |
+| V073 | der Fluss | die Flüsse | river | Der Fluss fließt durch die Stadt. | The river flows through the city. | noun | introduced |
+| V074 | die Bank | die Banken (financial institution) | bank or bench | Ich gehe zur Bank. | I'm going to the bank. | noun | introduced |
+| V075 | das Stadtzentrum | die Stadtzentren | city centre | Das Stadtzentrum ist heute voll. | The city centre is now full. | noun | introduced |
+| V076 | die Apotheke | die Apotheken | pharmacy | Ich kaufe Medikamente in der Apotheke. | I buy medicine at the pharmacy. | noun | introduced |
+| V077 | die Bibliothek | die Bibliotheken | library | Ich lerne in der Bibliothek. | I study in the library. | noun | introduced |
+| V078 | das Einkaufszentrum | die Einkaufszentren | shopping centre | Wir gehen ins Einkaufszentrum. | We're going to the mall. | noun | introduced |
+| V079 | das Haus | die Häuser | house | Das Haus ist sehr alt. | The house is very old. | noun | introduced |
+| V080 | die Eltern | plural only in this meaning | parents | Meine Eltern wohnen in Ägypten. | My parents live in Egypt. | noun | introduced |
+| V081 | der Eingang | die Eingänge | entrance | Der Eingang ist auf der linken Seite. | The entrance is on the left. | noun | introduced |
+| V082 | das Gebäude | die Gebäude | building | Das Gebäude hat fünf Etagen. | The building has five floors. | noun | introduced |
+| V083 | die Bäckerei | die Bäckereien | bakery | Ich kaufe Brot in der Bäckerei. | I buy bread at the bakery. | noun | introduced |
+| V084 | die Kirche | die Kirchen | church | Die Kirche steht am Marktplatz. | The church is at the market place. | noun | introduced |
+| V085 | der Chef | die Chefs | boss | Mein Chef ist heute im Büro. | My boss is in the office today. | noun | introduced |
+| V086 | die Freundin | die Freundinnen | female friend or girlfriend | Meine Freundin kommt morgen. | My girlfriend is coming tomorrow. | noun | introduced |
+| V087 | das Museum | die Museen | museum | Das Museum öffnet um zehn Uhr. | The museum opens at ten o'clock. | noun | introduced |
+| V088 | die U-Bahn-Station | die U-Bahn-Stationen | underground station | Die U-Bahn-Station ist ganz in der Nähe. | The subway station is nearby. | noun | introduced |
+| V089 | die Bushaltestelle | die Bushaltestellen | bus stop | Ich warte an der Bushaltestelle. | I'm waiting at the bus stop. | noun | introduced |
+| V090 | öffentlich | — | public | Das ist ein öffentlicher Parkplatz. | This is a public parking lot. | adverb_or_adjective | introduced |
+| V091 | besuchen | — | visit | Ich besuche meine Oma am Wochenende. | I visit my grandmother on the weekend. | supplemental_verb | introduced |
+| V092 | erklären | — | explain | Kannst du mir das erklären? | Can you explain that to me? | supplemental_verb | introduced |
+| V093 | mit jemandem sprechen | — | speak with someone | Ich möchte mit meinem Chef sprechen. | I want to talk to my boss. | supplemental_construction | introduced |
+| V094 | die Nähe | — | proximity or vicinity | Der Bahnhof ist in der Nähe. | The train station is nearby. | noun | introduced |
+| V095 | die Schule | die Schulen | school | Die Schule beginnt um acht Uhr. | School starts at eight o’clock. | noun | introduced |
+| V096 | das Hotel | die Hotels | hotel | Wir übernachten in einem Hotel. | We stay overnight in a hotel. | noun | introduced |
+| V097 | die Frau | die Frauen | woman or wife | Die Frau wartet auf den Bus. | The woman is waiting for the bus. | noun | introduced |
+| V098 | der Mann | die Männer | man or husband | Der Mann trägt eine Tasche. | The man carries a bag. | noun | introduced |
+| V099 | die Universität | die Universitäten | university | Ich studiere an der Universität. | I'm studying at university. | noun | introduced |
+| V100 | der Freund | die Freunde | male friend or boyfriend | Mein Freund hilft mir. | My friend helps me. | noun | introduced |
+| V101 | der Kaffee | die Kaffees | coffee | Ich trinke morgens einen Kaffee. | I drink a coffee in the morning. | noun | introduced |
+| V102 | das Restaurant | die Restaurants | restaurant | Heute essen wir im Restaurant. | Today we eat at the restaurant. | noun | introduced |
+| V103 | vergessen | — | forget | Ich habe meinen Schlüssel vergessen. | I forgot my key. | supplemental_verb | practicing |
+| V104 | in der Nähe + Genitiv | — | near or in the vicinity of | Das Hotel liegt in der Nähe des Bahnhofs. | The hotel is located near the train station. | expression | introduced |
+| V105 | in der Nähe von + Dativ | — | near or close to | Ich wohne in der Nähe von München. | I live near Munich. | expression | introduced |
+| V106 | der Termin | die Termine | appointment | Ich möchte einen Termin vereinbaren. | I would like to make an appointment. | noun | practicing |
+| V107 | der Kühlschrank | die Kühlschränke | refrigerator | Die Milch steht im Kühlschrank. | The milk is in the fridge. | noun | practicing |
+| V108 | der Schreibtisch | die Schreibtische | desk | Mein Laptop liegt auf dem Schreibtisch. | My laptop is on the desk. | noun | practicing |
+| V109 | der Rucksack | die Rucksäcke | backpack | Mein Rucksack ist schwer. | My backpack is heavy. | noun | practicing |
+| V110 | der Brief | die Briefe | letter | Ich schreibe meiner Mutter einen Brief. | I am writing a letter to my mother. | noun | introduced |
+| V111 | die Jacke | die Jacken | jacket | Ich brauche eine warme Jacke. | I need a warm jacket. | noun | practicing |
+| V112 | der Regenschirm | die Regenschirme | umbrella | Nimm einen Regenschirm mit. | Take an umbrella with you. | noun | practicing |
+| V113 | der Koffer | die Koffer | suitcase | Mein Koffer ist schon gepackt. | My suitcase is already packed. | noun | practicing |
+| V114 | das Paket | die Pakete | parcel | Das Paket ist angekommen. | The package has arrived. | noun | practicing |
+| V115 | die Geschichte | die Geschichten | story or history | Er erzählt mir eine Geschichte. | He tells me a story. | noun | introduced |
+| V116 | das Formular | die Formulare | form | Bitte füll das Formular aus. | Please fill in the form. | noun | practicing |
+| V117 | der Mietvertrag | die Mietverträge | rental agreement | Ich unterschreibe den Mietvertrag. | I sign the lease. | noun | practicing |
+| V118 | die Miete | die Mieten | rent | Die Miete ist diesen Monat fällig. | The rent is due this month. | noun | practicing |
+| V119 | die Kaution | die Kautionen | deposit | Ich muss die Kaution bezahlen. | I have to pay the bail. | noun | practicing |
+| V120 | die Unterschrift | die Unterschriften | signature | Hier fehlt deine Unterschrift. | Your signature is missing here. | noun | introduced |
+| V121 | der Ausweis | die Ausweise | identity document | Zeigen Sie bitte Ihren Ausweis. | Please show your ID. | noun | practicing |
+| V122 | der Reisepass | die Reisepässe | passport | Mein Reisepass ist noch gültig. | My passport is still valid. | noun | practicing |
+| V123 | die Fahrkarte | die Fahrkarten | ticket | Ich kaufe eine Fahrkarte. | I'm going to buy a ticket. | noun | practicing |
+| V124 | die Quittung | die Quittungen | receipt | Kann ich bitte eine Quittung bekommen? | Can I please get a receipt? | noun | practicing |
+| V125 | der Fahrplan | die Fahrpläne | timetable | Ich schaue auf den Fahrplan. | I look at the roadmap. | noun | practicing |
+| V126 | der Schalter | die Schalter | counter or switch | Die Fahrkarte bekommst du am Schalter. | You will get the ticket at the counter. | noun | practicing |
+| V127 | das Wartezimmer | die Wartezimmer | waiting room | Im Wartezimmer sitzen viele Leute. | There are a lot of people in the waiting room. | noun | introduced |
+| V128 | die Steckdose | die Steckdosen | electrical socket | Hier gibt es keine Steckdose. | There's no socket here. | noun | practicing |
+| V129 | die Verspätung | die Verspätungen | delay | Der Zug hat zehn Minuten Verspätung. | The train is ten minutes late. | noun | practicing |
+| V130 | der Briefkasten | die Briefkästen | letterbox | Ich werfe den Brief in den Briefkasten. | I'll throw the letter into the mailbox. | noun | practicing |
+| V131 | der Fahrkartenautomat | die Fahrkartenautomaten | ticket machine | Am Fahrkartenautomaten kann man Tickets kaufen. | At the ticket machine you can buy tickets. | noun | introduced |
+| V132 | die Haltestelle | die Haltestellen | stop for public transport | An welcher Haltestelle steigen wir aus? | At which stop do we get off? | noun | introduced |
+| V133 | das Licht | die Lichter | light | Mach bitte das Licht aus. | Please turn off the lights. | noun | practicing |
+| V134 | gestern | — | yesterday | Gestern war ich bei meinem Freund. | Yesterday I was with my friend. | adverb_or_adjective | practicing |
+| V135 | die Kantine | die Kantinen | canteen | Wir essen mittags in der Kantine. | We eat at lunchtime in the canteen. | noun | introduced |
+| V136 | die Besprechung | die Besprechungen | meeting | Die Besprechung beginnt um neun Uhr. | The meeting begins at nine o'clock. | noun | introduced |
+| V137 | das Auto | die Autos | car | Mein Auto steht vor dem Haus. | My car is in front of the house. | noun | practicing |
+| V138 | die Tasche | die Taschen | bag | Meine Tasche ist blau. | My bag is blue. | noun | practicing |
+| V139 | die Empfehlung | die Empfehlungen | recommendation | Danke für deine Empfehlung. | Thank you for your recommendation. | noun | practicing |
+| V140 | empfehlen | — | recommend | Kannst du mir ein gutes Buch empfehlen? | Can you recommend a good book to me? | supplemental_verb | practicing |
+| V141 | erreichen | — | reach | Ich muss den Zug noch erreichen. | I still have to reach the train. | supplemental_verb | introduced |
+| V142 | vorbereiten | — | prepare | Ich bereite mich auf die Prüfung vor. | I am preparing for the exam. | supplemental_verb | practicing |
+| V143 | sich entscheiden für | — | choose or decide on | Ich entscheide mich für diesen Kurs. | I'm going to go for this course. | supplemental_verb | practicing |
+| V144 | stornieren | — | cancel a booking | Ich muss die Buchung stornieren. | I have to cancel the booking. | supplemental_verb | practicing |
+| V145 | hoffen | — | hope | Ich hoffe, dass du bald gesund wirst. | I hope you will be well soon. | supplemental_verb | practicing |
+| V146 | sich erinnern | — | remember | Ich erinnere mich an diesen Tag. | I remember that day. | supplemental_verb | practicing |
+| V147 | dass | — | that | Ich weiß, dass du recht hast. | I know you're right. | conjunction | practicing |
+| V148 | die Buchung | die Buchungen | booking | Ich habe die Buchung bestätigt. | I have confirmed the booking. | noun | introduced |
+| V149 | danach | — | after that | Danach gehe ich nach Hause. | Then I'll go home. | adverb_or_adjective | practicing |
+| V150 | zu Hause | — | at home | Heute bleibe ich zu Hause. | Today I will stay at home. | expression | practicing |
+| V151 | die Hochschule | die Hochschulen | university or college | Die Hochschule bietet viele Kurse an. | The university offers many courses. | noun | practicing |
+| V152 | die Reise | die Reisen | trip | Die Reise war sehr schön. | The journey was very nice. | noun | practicing |
+| V153 | Berlin | — | Berlin | Berlin ist die Hauptstadt Deutschlands. | Berlin is the capital of Germany. | place_name | practicing |
+| V154 | die Entscheidung | die Entscheidungen | decision | Das war eine schwierige Entscheidung. | That was a difficult decision. | noun | practicing |
+| V155 | die Bewerbung | die Bewerbungen | application | Ich schicke meine Bewerbung heute ab. | I will send my application today. | noun | practicing |
+| V156 | der Vermieter | die Vermieter | landlord | Ich rufe meinen Vermieter an. | I'm calling my landlord. | noun | practicing |
+| V157 | die Unterlagen | die Unterlagen | documents | Bitte bringen Sie die Unterlagen mit. | Please bring the documents with you. | plural_noun | introduced |
+| V158 | das Vorstellungsgespräch | die Vorstellungsgespräche | job interview | Mein Vorstellungsgespräch ist am Montag. | My interview is on Monday. | noun | practicing |
+| V159 | der Lieferant | die Lieferanten | supplier | Der Lieferant kommt morgen früh. | The supplier arrives tomorrow morning. | noun | introduced |
+| V160 | die Benachrichtigung | die Benachrichtigungen | notification | Ich habe eine Benachrichtigung bekommen. | I received a notification. | noun | introduced |
+| V161 | die Geduld | — | patience | Bitte habe etwas Geduld. | Please be patient. | noun | practicing |
+| V162 | das Fahrrad | die Fahrräder | bicycle | Ich fahre mit dem Fahrrad zur Arbeit. | I ride my bike to work. | noun | practicing |
+| V163 | der Mieter | die Mieter | tenant | Der Mieter bezahlt die Miete. | The tenant pays the rent. | noun | introduced |
+| V164 | die Datei | die Dateien | file | Ich speichere die Datei. | I'll save the file. | noun | introduced |
+| V165 | das Programm | die Programme | program | Das Programm startet nicht. | The program does not start. | noun | introduced |
+| V166 | der Kollege | die Kollegen | colleague | Mein Kollege hilft mir heute. | My colleague is helping me today. | noun | practicing |
+| V167 | der Fehler | die Fehler | mistake | Ich habe einen Fehler gemacht. | I made a mistake. | noun | introduced |
+| V168 | die Frist | die Fristen | deadline | Die Frist endet am Freitag. | The deadline shall end on Friday. | noun | practicing |
+| V169 | die Kopie | die Kopien | copy | Ich brauche eine Kopie meines Ausweises. | I need a copy of my ID. | noun | practicing |
+| V170 | der Anhang | die Anhänge | attachment | Die Datei findest du im Anhang. | The file can be found in the attachment. | noun | practicing |
+| V171 | die Bestätigung | die Bestätigungen | confirmation | Ich warte auf die Bestätigung. | I am waiting for confirmation. | noun | practicing |
+| V172 | die Anleitung | die Anleitungen | instructions | Lies bitte die Anleitung. | Please read the instructions. | noun | practicing |
+| V173 | der Vorschlag | die Vorschläge | suggestion | Ich habe einen Vorschlag. | I have a proposal. | noun | practicing |
+| V174 | das Problem | die Probleme | problem | Wir lösen das Problem zusammen. | We solve the problem together. | noun | practicing |
+| V175 | die Werkstatt | die Werkstätten | workshop | Mein Auto steht in der Werkstatt. | My car is in the workshop. | noun | introduced |
+| V176 | die Rückmeldung | die Rückmeldungen | feedback or response | Vielen Dank für Ihre Rückmeldung. | Thank you for your feedback. | noun | introduced |
+| V177 | der Arbeitsplan | die Arbeitspläne | work schedule | Ich schaue in meinen Arbeitsplan. | I look into my work schedule. | noun | introduced |
+| V178 | die Auskunft | die Auskünfte | information | Ich brauche eine Auskunft zum Vertrag. | I need information on the Treaty. | noun | practicing |
+| V179 | der Drucker | die Drucker | printer | Der Drucker hat kein Papier. | The printer has no paper. | noun | practicing |
+| V180 | bitte | — | please | Einen Kaffee, bitte. | Have a coffee, please. | politeness_marker | practicing |
+| V181 | mal | — | for a moment; softens a request | Komm mal bitte her. | Please come here. | modal_particle | introduced |
+| V182 | doch | — | after all; can soften or emphasize a request | Das ist doch ganz einfach. | That is quite simple. | modal_particle | introduced |
+| V183 | der Kundendienst | die Kundendienste (Sections/The service itself is often unique) | customer service | Ich rufe den Kundendienst an. | I'm calling customer service. | noun | practicing |
+| V184 | das Ladekabel | die Ladekabel | charging cable | Mein Ladekabel ist kaputt. | My charging cable is broken. | noun | practicing |
+| V185 | ohne | — | without | Ich trinke Kaffee ohne Zucker. | I drink coffee without sugar. | preposition_connector | practicing |
+| V186 | die Zwiebel | die Zwiebeln | onion | Ich schneide die Zwiebel. | I'll cut the onion. | noun | practicing |
+| V187 | der Wecker | die Wecker | alarm clock | Mein Wecker klingelt um sechs Uhr. | My alarm clock rings at six o'clock. | noun | practicing |
+| V188 | die Gewohnheit | die Gewohnheiten | habit | Früh aufzustehen ist meine Gewohnheit. | Getting up early is my habit. | noun | introduced |
+| V189 | das öffentliche Verkehrsmittel | die öffentlichen Verkehrsmittel | means of public transport | Der Bus ist ein öffentliches Verkehrsmittel. | The bus is a public transport. | noun_phrase | introduced |
+| V190 | die Arbeit | die Arbeiten | work | Ich gehe heute zur Arbeit. | I'm going to work today. | noun | introduced |
+| V191 | kaputt | — | broken | Mein Handy ist kaputt. | My phone is broken. | adjective | introduced |
+| V192 | zur Arbeit | — | to work | Ich fahre mit dem Bus zur Arbeit. | I take the bus to work. | phrase | introduced |
+| V193 | die Vorlesung | die Vorlesungen | lecture | Die Vorlesung beginnt um zehn Uhr. | The lecture begins at ten o'clock. | noun | introduced |
+| V194 | der Unterricht | — | class or instruction | Der Unterricht endet um zwölf Uhr. | The lesson ends at twelve o'clock. | noun | introduced |
+| V195 | der Akku | die Akkus | rechargeable battery | Der Akku ist fast leer. | The battery is almost empty. | noun | introduced |
+| V196 | schwach | — | weak | Das Signal ist sehr schwach. | The signal is very weak. | adjective | introduced |
+| V197 | die Größe | die Größen | size | Welche Größe brauchst du? | What size do you need? | noun | introduced |
+| V198 | die Ermäßigung | die Ermäßigungen | discount | Studenten bekommen eine Ermäßigung. | Students get a discount. | noun | introduced |
+| V199 | die Spülmaschine | die Spülmaschinen | dishwasher | Die Spülmaschine ist voll. | The dishwasher is full. | noun | introduced |
+| V200 | die Meinung | die Meinungen | opinion | Was ist deine Meinung? | What is your opinion? | noun | introduced |
+| V201 | die Steckdosenleiste | die Steckdosenleisten | power strip | Ich stecke den Stecker in die Steckdosenleiste. | I'll plug it into the power strip. | noun | introduced |
+| V202 | übermorgen | — | the day after tomorrow | Übermorgen habe ich einen Termin. | The day after tomorrow I have an appointment. | adverb | introduced |
+| V203 | der Einwohner | die Einwohner | resident | Die Stadt hat viele Einwohner. | The city has many inhabitants. | noun | introduced |
+| V204 | die Kunst | die Künste | art | Ich interessiere mich für Kunst. | I am interested in art. | noun | introduced |
+| V205 | spannend | — | exciting | Der Film ist sehr spannend. | The film is very exciting. | adjective | introduced |
+| V206 | der Hafen | die Häfen | harbour | Die Schiffe liegen im Hafen. | The ships are in port. | noun | introduced |
+| V207 | das Schiff | die Schiffe | ship | Das Schiff fährt nach Hamburg. | The ship goes to Hamburg. | noun | introduced |
+| V208 | die Speicherstadt | — | warehouse district | Die Speicherstadt liegt in Hamburg. | The Speicherstadt is located in Hamburg. | proper_noun | introduced |
+| V209 | die Ware | die Waren | goods | Die Waren werden im Lager gelagert. | The goods are stored in the warehouse. | noun | introduced |
+| V210 | die Ausstellung | die Ausstellungen | exhibition | Wir besuchen eine Ausstellung. | We are visiting an exhibition. | noun | introduced |
+| V211 | die Lesung | die Lesungen | reading event | Die Lesung beginnt um acht Uhr. | The reading begins at eight o'clock. | noun | introduced |
+| V212 | die Theateraufführung | die Theateraufführungen | theatre performance | Die Theateraufführung war großartig. | The theatre performance was great. | noun | introduced |
+| V213 | das Wahrzeichen | die Wahrzeichen | landmark | Der Dom ist ein Wahrzeichen der Stadt. | The city is a landmark of the city. | noun | introduced |
+| V214 | der Blick | die Blicke | view or glance | Vom Turm hat man einen schönen Blick. | From the tower you have a beautiful view. | noun | introduced |
+| V215 | der Kirchturm | die Kirchtürme | church tower | Der Kirchturm ist sehr hoch. | The church tower is very high. | noun | introduced |
+| V216 | überall | — | everywhere | Überall sind Menschen. | There are people everywhere. | adverb | introduced |
+| V217 | irgendwann | — | sometime | Irgendwann möchte ich nach Spanien reisen. | At some point I want to travel to Spain. | adverb | introduced |
+| V218 | der Laden | die Läden | shop | Der Laden schließt um sechs Uhr. | The store closes at six o'clock. | noun | introduced |
+| V219 | das Geschäft | die Geschäfte | shop or business | Die Geschäfte sind heute geschlossen. | The shops are closed today. | noun | introduced |
+| V220 | besonders | — | especially | Das ist besonders interessant. | This is particularly interesting. | adverb | introduced |
+| V221 | ganz | ganze / ganzen / ganzes (declined adjective) | whole or quite | Ich habe den ganzen Tag gearbeitet. | I worked all day. | adjective | introduced |
+| V222 | die Welt | die Welten | world | Ich möchte die ganze Welt sehen. | I want to see the whole world. | noun | introduced |
+| V223 | die Veranstaltung | die Veranstaltungen | event | Am Wochenende gibt es viele Veranstaltungen. | There are many events at the weekend. | noun | introduced |
+| V224 | die Landschaft | die Landschaften | landscape | Die Landschaft ist wunderschön. | The landscape is beautiful. | noun | introduced |
+| V225 | das Schnucki | die Schnuckis | sweetheart | Komm her, mein Schnucki! | Come here, my dear. | noun | introduced |
+| V226 | das Lied | die Lieder | song | Das ist mein Lieblingslied. | This is my favorite song. | noun | introduced |
+| V227 | zu zweit | — | as a pair | Wir reisen zu zweit. | We are travelling for two. | expression | introduced |
+| V228 | laut | — | loud or according to | Bitte sprich nicht so laut. | Please do not speak so loudly. | adjective_adverb_preposition | introduced |
+| V229 | denn | — | because; also a conversational particle | Was machst du denn hier? | What are you doing here? | conjunction_particle | introduced |
+| V230 | genervt | — | annoyed | Ich bin heute ziemlich genervt. | I'm pretty annoyed today. | adjective | introduced |
+| V231 | der Föhn | die Föhne | hair dryer | Ich trockne meine Haare mit dem Föhn. | I dry my hair with the hairdryer. | noun | introduced |
+| V232 | der Alarmknopf | die Alarmknöpfe | alarm button | Drück im Notfall den Alarmknopf. | Press the alarm button in case of emergency. | noun | introduced |
+| V233 | die Etage | die Etagen | floor or storey | Ich wohne in der dritten Etage. | I live on the third floor. | noun | introduced |
+| V234 | wohl | — | probably | Hier fühle ich mich wohl. | I feel comfortable here. | adverb_particle | introduced |
+| V235 | das Ding | die Dinge (Dativ Plural: den Dingen) | thing | Was ist das für ein Ding? | What kind of thing is that? | noun | introduced |
+| V236 | nun | — | now | Nun beginnt der Unterricht. | Now the lessons begin. | adverb_particle | introduced |
+| V237 | die Geschäftsreise | die Geschäftsreisen | business trip | Ich bin nächste Woche auf Geschäftsreise. | I'm on a business trip next week. | noun | introduced |
+| V238 | die Sitzung | die Sitzungen | meeting or session | Die Sitzung beginnt um neun Uhr. | The meeting begins at nine o'clock. | noun | introduced |
+| V239 | wahrscheinlich | — | probably | Wahrscheinlich regnet es morgen. | It’s probably raining tomorrow. | adverb_adjective | introduced |
+| V240 | das Navi | die Navis | satnav | Mein Navi funktioniert nicht. | My navigation system is not working. | noun | introduced |
+| V241 | seltsam | — | strange | Das ist aber seltsam. | But that's strange. | adjective | introduced |
+| V242 | der Turm | die Türme | tower | Der Turm ist sehr hoch. | The tower is very high. | noun | introduced |
+| V243 | bisher | — | so far | Bisher hatte ich keine Probleme. | So far I have had no problems. | adverb | introduced |
+| V244 | gemeinsam | — | together | Wir lernen gemeinsam Deutsch. | We are learning German together. | adjective_adverb | introduced |
+| V245 | hoffentlich | — | hopefully | Hoffentlich klappt alles. | Hopefully everything will work out. | adverb | introduced |
+| V246 | herum | — | around | Die Kinder laufen im Garten herum. | The kids are walking around the garden. | adverb_particle | introduced |
+| V247 | die Überraschung | die Überraschungen | surprise | Das ist eine schöne Überraschung. | That's a nice surprise. | noun | introduced |
+| V248 | das Rätsel | die Rätsel | riddle | Kannst du das Rätsel lösen? | Can you solve the puzzle? | noun | introduced |
+| V249 | darum | — | therefore or about it | Ich bin müde, darum gehe ich schlafen. | I'm tired, so I go to sleep. | adverb_pronominal | introduced |
+| V250 | das Kärtchen | die Kärtchen | small card | Schreib das Wort auf ein Kärtchen. | Write the word on a card. | noun | introduced |
+| V251 | auswendig | — | by heart | Ich lerne die Wörter auswendig. | I'm memorizing the words. | adverb | introduced |
+| V252 | die Beschwerde | die Beschwerden | complaint | Ich möchte eine Beschwerde einreichen. | I would like to make a complaint. | noun | introduced |
+| V253 | sicher | — | safe or certain | Ich bin mir sicher. | I am sure. | adjective_adverb | introduced |
+| V254 | der Aufzug | die Aufzüge | lift | Der Aufzug ist kaputt. | The elevator is broken. | noun | introduced |
+| V255 | die Dusche | die Duschen | shower | Die Dusche funktioniert nicht. | The shower is not working. | noun | introduced |
+| V256 | der Fernseher | die Fernseher | television set | Der Fernseher steht im Wohnzimmer. | The TV is in the living room. | noun | introduced |
+| V257 | der Gast | die Gäste | guest | Der Gast wartet an der Rezeption. | The guest is waiting at the reception. | noun | introduced |
+| V258 | das Handtuch | die Handtücher | towel | Ich brauche ein sauberes Handtuch. | I need a clean towel. | noun | introduced |
+| V259 | die Heizung | die Heizungen | heating | Die Heizung ist kaputt. | The heating is broken. | noun | introduced |
+| V260 | die Klimaanlage | die Klimaanlagen | air conditioning | Die Klimaanlage ist zu laut. | The air conditioning is too loud. | noun | introduced |
+| V261 | die Verbindung | die Verbindungen | connection | Die Verbindung ist schlecht. | The connection is bad. | noun | introduced |
+| V262 | die Internetverbindung | die Internetverbindungen | internet connection | Meine Internetverbindung ist langsam. | My internet connection is slow. | noun | introduced |
+| V263 | der Bescheid | die Bescheide | official notice or decision | Gib mir bitte Bescheid. | Please let me know. | noun | introduced |
+| V264 | die Lust | — | desire or inclination | Ich habe heute keine Lust. | I don't feel like it today. | noun | introduced |
+| V265 | die Angst | die Ängste | fear | Ich habe Angst vor Hunden. | I am afraid of dogs. | noun | introduced |
+| V266 | der Kurs | die Kurse | course | Der Kurs beginnt morgen. | The course starts tomorrow. | noun | introduced |
+| V267 | der Tanzkurs | die Tanzkurse | dance course | Mein Tanzkurs ist am Dienstag. | My dance class is on Tuesday. | noun | introduced |
+| V268 | der Spanischkurs | die Spanischkurse | Spanish course | Ich besuche einen Spanischkurs. | I am attending a Spanish course. | noun | introduced |
+| V269 | das Leben | — (In the meaning of life in general) | life | Das Leben ist schön. | Life is beautiful. | noun | introduced |
+| V270 | das Radio | die Radios | radio | Ich höre morgens Radio. | I listen to the radio in the morning. | noun | introduced |
+| V271 | die Seife | die Seifen | soap | Ich wasche meine Hände mit Seife. | I wash my hands with soap. | noun | introduced |
+| V272 | der Bademantel | die Bademäntel | bathrobe | Der Bademantel hängt im Bad. | The bathrobe hangs in the bath. | noun | introduced |
+| V273 | das Telefon | die Telefone | telephone | Das Telefon klingelt. | The phone is ringing. | noun | introduced |
+| V274 | sofort | — | immediately | Ich komme sofort. | I'll come right away. | adverb | introduced |
+| V275 | pünktlich | — | on time | Der Bus kommt pünktlich. | The bus arrives on time. | adjective_adverb | introduced |
+| V276 | halb | halbe / halben / halbes | half | Der Kurs beginnt in einer halben Stunde. | The course starts in half an hour. | adjective | introduced |
+| V277 | dumm | — | stupid | Das war eine dumme Idee. | That was a stupid idea. | adjective | introduced |
+| V278 | lustig | — | funny | Der Film ist wirklich lustig. | The movie is really funny. | adjective | introduced |
+| V279 | nichts | — | nothing | Ich habe nichts gehört. | I have not heard anything. | pronoun | introduced |
+| V280 | selbst | — | oneself or even | Ich mache das selbst. | I'll do it myself. | pronoun_adverb | introduced |
+| V281 | Bescheid sagen | — | let someone know | Sag mir bitte Bescheid. | Please let me know. | expression | introduced |
+| V282 | Lust haben (auf) | — | feel like doing something | Ich habe Lust auf Pizza. | I want to have pizza. | expression | introduced |
+| V283 | Angst haben (vor) | — | be afraid of | Ich habe Angst vor der Prüfung. | I am afraid of the exam. | expression | introduced |
+| V284 | Sehr geehrte / Sehr geehrter | — | Dear (formal greeting) | Sehr geehrte Frau Müller, | Dear Ms. Müller, | formal_greeting | introduced |
+| V285 | Mit freundlichen Grüßen | — | Yours sincerely | Mit freundlichen Grüßen | With kind regards | formal_closing | introduced |
+| V286 | die Aufnahmeprüfung | die Aufnahmeprüfungen | entrance exam | Ich habe die Aufnahmeprüfung bestanden. | I passed the entrance exam. | noun | introduced |
+| V287 | die Aufnahme | die Aufnahmen | recording or admission | Ich höre mir die Aufnahme an. | I'm listening to the recording. | noun | introduced |
+| V288 | die Fremdsprache | die Fremdsprachen | foreign language | Ich lerne gern Fremdsprachen. | I like to learn foreign languages. | noun | introduced |
+| V289 | der Ausdruck | die Ausdrücke | expression or printout | Ich kenne diesen Ausdruck nicht. | I don't know that expression. | noun | introduced |
+| V290 | der Textanfang | die Textanfänge | beginning of a text | Lies bitte den Textanfang. | Please read the beginning of the text. | noun | introduced |
+| V291 | unbedingt | — | definitely | Ich muss unbedingt mit dir sprechen. | I really need to talk to you. | adverb | introduced |
+| V292 | auf keinen Fall | — | under no circumstances | Das darfst du auf keinen Fall machen! | You must not do that under any circumstances! | expression | introduced |
+| V293 | das Gedicht | die Gedichte | poem | Ich lese gern Gedichte. | I like to read poetry. | noun | introduced |
+| V294 | schwierig | — | difficult | Die Prüfung war sehr schwierig. | The test was very difficult. | adverb_or_adjective | introduced |
+| V295 | schön | schöner; am schönsten; schönste (attributive superlative) | beautiful | Das ist der schönste Tag meines Lebens. | This is the most beautiful day of my life. | adverb_or_adjective | introduced |
+| V296 | vital | — | full of vitality | Mein Großvater ist noch sehr vital. | My grandfather is still very vital. | adverb_or_adjective | introduced |
+| V297 | der Beitrag | die Beiträge | contribution | Ich zahle jeden Monat meinen Versicherungsbeitrag. | I pay my insurance contribution every month. | noun | introduced |
+| V298 | die Notiz | die Notizen | note | Ich mache mir Notizen während der Vorlesung. | I take notes during the lecture. | noun | introduced |
+| V299 | der Traumberuf | die Traumberufe | dream job | Mein Traumberuf ist Softwareentwickler. | My dream job is a software developer. | noun | introduced |
+| V300 | eigentlich | — | actually | Eigentlich wollte ich heute lernen, aber ich bin müde. | Actually, I wanted to learn today, but I am tired. | adverb_or_adjective | introduced |
+| V301 | die Klasse | die Klassen | class | Unsere Klasse macht morgen einen Ausflug. | Our class will take a trip tomorrow. | noun | introduced |
+| V302 | der Führerschein | die Führerscheine | driving licence | Ich möchte meinen Führerschein machen. | I want to get my driver's license. | noun | introduced |
+| V303 | die Sängerin | die Sängerinnen | female singer | Meine Schwester möchte Sängerin werden. | My sister wants to be a singer. | noun | introduced |
+| V304 | der Wunsch | die Wünsche | wish | Ich habe einen großen Wunsch. | I have a great wish. | noun | introduced |
+| V305 | das Jahr | die Jahre | year | Nächstes Jahr fahre ich nach Deutschland. | Next year I will go to Germany. | noun | introduced |
+| V306 | Australien | — | Australia | Er möchte durch Australien reisen. | He wants to travel through Australia. | place_name | introduced |
+| V307 | allein | — | alone | Ich möchte allein wohnen. | I want to live alone. | adverb_or_adjective | introduced |
+| V308 | der Berufswunsch | die Berufswünsche | career aspiration | Meine Eltern kennen meinen Berufswunsch. | My parents know my career aspirations. | noun | introduced |
+| V309 | die Ausbildung | die Ausbildungen | vocational training | Sie macht eine Ausbildung zur Köchin. | She is training as a cook. | noun | introduced |
+| V310 | die Kreditkarte | die Kreditkarten | credit card | Ich bezahle mit meiner Kreditkarte. | I pay with my credit card. | noun | introduced |
+| V311 | immer | — | always | Er liest immer im Zug. | He always reads on the train. | adverb_or_adjective | introduced |
+| V312 | nie | — | never | Ich trinke nie Kaffee am Abend. | I never drink coffee in the evening. | adverb_or_adjective | introduced |
+| V313 | Dänisch | — | Danish | Ich möchte Dänisch lernen. | I want to learn Danish. | language_name | introduced |
+| V314 | der Popstar | die Popstars | pop star | Sie möchte Popstar werden. | She wants to be a pop star. | noun | introduced |
+| V315 | der Politiker | die Politiker | politician | Mein Onkel ist Politiker. | My uncle is a politician. | noun | introduced |
+| V316 | das Wetter | — | weather | Das Wetter ist heute schlecht. | The weather is bad today. | noun | introduced |
+| V317 | schlecht | — | bad | Mir geht es heute schlecht. | I feel bad today. | adverb_or_adjective | introduced |
+| V318 | Französisch | — | French | Sie lernt jeden Tag Französisch. | She learns French every day. | language_name | introduced |
+| V319 | wichtig | — | important | Dieser Termin ist sehr wichtig. | This date is very important. | adverb_or_adjective | introduced |
+| V320 | vielleicht | — | perhaps | Vielleicht komme ich morgen. | Maybe I'll come tomorrow. | adverb_or_adjective | introduced |
+| V321 | bald | — | soon | Wir sehen uns bald. | We'll see you soon. | adverb_or_adjective | introduced |
+| V322 | nur | — | only | Ich habe nur zehn Euro. | I only have ten euros. | adverb_or_adjective | introduced |
+| V323 | ein paar | — | a few | Ich bleibe ein paar Tage hier. | I'll stay here for a few days. | expression | introduced |
+| V324 | nächstes Jahr | — | next year | Nächstes Jahr will ich mehr reisen. | Next year I want to travel more. | expression | introduced |
+| V325 | viel | mehr; am meisten | much or a lot | Ich habe heute viel Arbeit. | I have a lot of work today. | adverb_or_adjective | introduced |
+| V326 | mit | + Dativ | with | Ich fahre mit meinem Freund. | I'm going with my friend. | preposition | introduced |
+| V327 | weiter | — | further or onward | Wie geht es weiter? | What next? | adverb_or_adjective | introduced |
+| V328 | die Hausaufgabe | die Hausaufgaben | homework assignment | Ich mache jetzt meine Hausaufgaben. | I'm doing my homework now. | noun | introduced |
+| V329 | der April | — | April | Im April habe ich Urlaub. | In April I have a vacation. | noun | introduced |
+| V330 | die Nonne | die Nonnen | nun | Die Nonne lebt in einem Kloster. | The nun lives in a monastery. | noun | introduced |
+| V331 | das Kraut | die Kräuter | herb | Ich benutze frische Kräuter zum Kochen. | I use fresh herbs for cooking. | noun | introduced |
+| V332 | der Husten | normalerweise kein Plural | cough | Ich habe starken Husten. | I have a strong cough. | noun | introduced |
+| V333 | der Schnupfen | normalerweise kein Plural | runny nose or cold | Ich habe Schnupfen. | I have a cold. | noun | introduced |
+| V334 | die Salbe | die Salben | ointment | Ich brauche eine Salbe gegen Schmerzen. | I need an ointment for pain. | noun | introduced |
+| V335 | das Fieber | normalerweise kein Plural | fever | Das Fieber ist nicht zu hoch. | The fever is not too high. | noun | introduced |
+| V336 | der Arm | die Arme; Dativ Plural: den Armen | arm | Ich trage das Baby in meinen Armen. | I carry the baby in my arms. | noun | introduced |
+| V337 | das Bein | die Beine; Dativ Plural: den Beinen | leg | Meine Beine tun weh. | My legs hurt. | noun | introduced |
+| V338 | der Ratschlag | die Ratschläge; Dativ Plural: den Ratschlägen | piece of advice | Mein Lehrer gibt mir gute Ratschläge. | My teacher gives me good advice. | noun | introduced |
+| V339 | die Leute | Pluralwort; Dativ: den Leuten | people | Ich helfe den Leuten. | I'm helping people. | noun | introduced |
+| V340 | der Kopf | die Köpfe | head | Mein Kopf tut weh. | My head hurts. | noun | introduced |
+| V341 | der Hals | die Hälse | neck or throat | Mein Hals tut weh. | My neck hurts. | noun | introduced |
+| V342 | der Rücken | die Rücken | back | Mein Rücken tut weh. | My back hurts. | noun | introduced |
+| V343 | die Brust | die Brüste | chest | Ich habe Schmerzen in der Brust. | I have chest pain. | noun | introduced |
+| V344 | der Bauch | die Bäuche | belly | Mein Bauch tut weh. | My stomach hurts. | noun | introduced |
+| V345 | die Hand | die Hände | hand | Meine Hände sind kalt. | My hands are cold. | noun | introduced |
+| V346 | der Finger | die Finger | finger | Mein Finger tut weh. | My finger hurts. | noun | introduced |
+| V347 | der Fuß | die Füße | foot | Mein Fuß tut weh. | My foot hurts. | noun | introduced |
+| V348 | das Knie | die Knie | knee | Mein Knie tut weh. | My knee hurts. | noun | introduced |
+| V349 | das Ohr | die Ohren | ear | Mein Ohr tut weh. | My ear hurts. | noun | introduced |
+| V350 | das Auge | die Augen | eye | Meine Augen sind müde. | My eyes are tired. | noun | introduced |
+| V351 | der Zahn | die Zähne | tooth | Mein Zahn tut weh. | My tooth hurts. | noun | introduced |
+| V352 | die Nase | die Nasen | nose | Meine Nase läuft. | My nose is running. | noun | introduced |
+| V353 | der Mund | die Münder | mouth | Mach bitte den Mund auf. | Please open your mouth. | noun | introduced |
+| V354 | das Heilkraut | die Heilkräuter | medicinal herb | Meine Oma benutzt Heilkräuter für ihren Tee. | My grandmother uses medicinal herbs for her tea. | noun | introduced |
+| V355 | das Kloster | die Klöster | monastery | Die Nonne lebt in einem Kloster. | The nun lives in a monastery. | noun | introduced |
+| V356 | Biberach (an der Riß) | —; Ortsname | Biberach an der Riss | Ich fahre morgen nach Biberach. | I'm going to Biberach tomorrow. | proper_name | introduced |
+| V357 | die Krankheit | die Krankheiten | illness | Es gibt viele verschiedene Krankheiten. | There are many different diseases. | noun | introduced |
+| V358 | der Salbei | normalerweise kein Plural; botanisch: die Salbeien | sage | Ich trinke Salbeitee. | I drink sage tea. | noun | introduced |
+| V359 | die Verwendung | die Verwendungen (selten im Alltag) | use | Die Verwendung von Heilkräutern ist weit verbreitet. | The use of medicinal herbs is widespread. | noun | introduced |
+| V360 | der Betrieb | die Betriebe | business or operation | Die Maschine ist in Betrieb. | The machine is in operation. | noun | introduced |
+| V361 | das Versprechen | die Versprechen | promise | Er hat sein Versprechen gehalten. | He kept his promise. | noun | introduced |
+| V362 | die Wirklichkeit | normalerweise kein Plural | reality | In Wirklichkeit ist er sehr nett. | In fact, he's very nice. | noun | introduced |
+| V363 | da | — | there or since | Da war ich noch jung. | I was still young. | adverb_or_conjunction | introduced |
+| V364 | der Sachbearbeiter / die Sachbearbeiterin | die Sachbearbeiter / die Sachbearbeiterinnen | caseworker | Der Sachbearbeiter bearbeitet meinen Antrag. | The case handler handles my request. | noun | introduced |
+| V365 | der Erfolg | die Erfolge | success | Ich wünsche dir viel Erfolg! | I wish you every success! | noun | introduced |
+| V366 | der Apparat | die Apparate | apparatus or device | Müller am Apparat. | Müller on the apparatus. | noun | introduced |
+| V367 | der Strom | die Ströme | electric current or electricity | Wir haben keinen Strom. | We don't have electricity. | noun | introduced |
+| V368 | verschieden | — (Adjektiv; dekliniert: verschiedene, verschiedenen) | different | Wir haben verschiedene Meinungen. | We have different opinions. | adjective | introduced |
+| V369 | der Busch | die Büsche | bush | Im Garten wachsen viele Büsche. | There are many bushes growing in the garden. | noun | introduced |
+| V370 | die Hecke | die Hecken | hedge | Die Hecke ist sehr hoch. | The hedge is very high. | noun | introduced |
+| V371 | die Rasse | die Rassen | breed | Es gibt viele verschiedene Hunderassen. | There are many different dog breeds. | noun | introduced |
+| V372 | dick | — (Adjektiv: dicker; am dicksten) | thick or fat | Das Buch ist sehr dick. | The book is very thick. | adjective | introduced |
+| V373 | das Fest | die Feste | celebration | Zu meinem Geburtstag mache ich ein Fest. | For my birthday, I’m having a party. | noun | introduced |
+| V374 | der Geburtstag | die Geburtstage | birthday | Zu meinem 50. Geburtstag will ich ein Fest machen. | For my 50th birthday I want to make a party. | noun | introduced |
+| V375 | das Abitur | gewöhnlich kein Plural | German school-leaving qualification | Nach dem Abitur möchte ich studieren. | After graduation I want to study. | noun | introduced |
+| V376 | der Urlaub | die Urlaube (selten; meistens Singular) | holiday | Nach dem Abitur will ich Urlaub machen. | After graduation I want to go on vacation. | noun | introduced |
+| V377 | erst mal (erstmal) | — | first or for now | Ich will erst mal schlafen. | I want to sleep first. | expression | introduced |
+| V378 | nach | — (Präposition + Dativ; temporal oder Richtung) | after or towards | Nach der Arbeit gehe ich nach Hause. | After work, I go home. | preposition | introduced |
+| V379 | das Tier | die Tiere | animal | Ich liebe alle Tiere. | I love all animals. | noun | introduced |
+| V380 | der Tierarzt / die Tierärztin | die Tierärzte / die Tierärztinnen | veterinarian | Ich will später mal Tierärztin werden. | I want to be a veterinarian later. | noun | introduced |
+| V381 | also | — | so or therefore | Ich bin müde, also gehe ich schlafen. | I'm tired, so I go to sleep. | adverb_or_connector | introduced |
+| V382 | klar | — (Adjektiv: klarer; am klarsten) | clear or of course | Das ist doch klar! | That is quite clear! | adjective | introduced |
+| V383 | alle | — (Pronomen/Artikelwort; Formen: alle, allen, aller) | all | Alle Tiere brauchen Wasser. | All animals need water. | determiner_or_pronoun | introduced |
+| V384 | der Himmel | die Himmel (selten; im Alltag meist Singular) | sky | Heute ist der Himmel blau. | Today the sky is blue. | noun | introduced |
+| V385 | das Ziel | die Ziele | goal or destination | Mein Ziel ist, besser Deutsch zu sprechen. | My goal is to speak German better. | noun | introduced |
+| V386 | das Leitungswasser | normalerweise kein Plural | tap water | In Deutschland kann man vielerorts Leitungswasser trinken. | In Germany you can drink tap water in many places. | noun | introduced |
+| V387 | schade | — (prädikatives Adjektiv / Ausruf; oft „Schade!“ oder „Es ist schade, dass …“) | what a pity | Schade, dass du heute nicht kommen kannst! | It's a shame you can't come today! | adjective_or_exclamation | introduced |
+| V388 | lieber | — (Komparativ von gern: gern – lieber – am liebsten; auch gebeugte Form von lieb, je nach Kontext) | preferably | Ich trinke lieber Tee als Kaffee. | I would rather drink tea than coffee. | adverb_comparative | introduced |
+| V389 | der Körper | die Körper | body | Bewegung ist gut für den Körper. | Exercise is good for the body. | noun | introduced |
+| V390 | das Nahrungsmittel | die Nahrungsmittel | foodstuff | Frische Nahrungsmittel sind wichtig für eine gesunde Ernährung. | Fresh foods are important for healthy eating. | noun | introduced |
+| V391 | glatt | — (Adjektiv: glatter; am glattesten; flektiert z. B. glatte) | smooth or slippery | Die Straße ist glatt. | The road is smooth. | adjective | introduced |
+| V392 | wasserdicht | — (Adjektiv: auch wasserdichte, wasserdichter; Steigerung selten) | waterproof | Diese Jacke ist wasserdicht. | This jacket is waterproof. | adjective | introduced |
+| V393 | hübsch | — (Adjektiv: hübscher; am hübschesten) | pretty | Das Kleid ist sehr hübsch. | The dress is very pretty. | adjective | introduced |
+| V394 | komisch | — (Adjektiv: komischer; am komischsten) | strange or funny | Das klingt komisch. | That sounds weird. | adjective | introduced |
+| V395 | fröhlich | — (Adjektiv: fröhlicher; am fröhlichsten) | cheerful | Die Kinder sind heute sehr fröhlich. | The children are very happy today. | adjective | introduced |
+| V396 | traurig | — (Adjektiv: trauriger; am traurigsten) | sad | Sie ist traurig, weil ihr Freund wegzieht. | She is sad because her boyfriend is moving away. | adjective | introduced |
+| V397 | der Wahnsinn | normalerweise kein Plural (selten: Wahnsinne) | madness | Wahnsinn! Das ist ja unglaublich! | Madness! That's unbelievable! | noun_or_exclamation | introduced |
+| V398 | nämlich | — (erklärendes Adverb / Partikel; keine Steigerung) | namely or you see | Ich kann heute nicht kommen. Ich muss nämlich arbeiten. | I can't come today, because I have to work. | explanatory_adverb | introduced |
+| V399 | sympathisch | — (Adjektiv: sympathischer; am sympathischsten) | likeable | Er ist sehr sympathisch. | He is very sympathetic. | adjective | introduced |
+| V400 | unsympathisch | — (Adjektiv: unsympathischer; am unsympathischsten) | unlikeable | Ich finde ihn unsympathisch. | I find him unsympathetic. | adjective | introduced |
+| V401 | schlank | — (Adjektiv: schlanker; am schlanksten) | slim | Sie ist groß und schlank. | It's big and slim. | adjective | introduced |
+| V402 | blond | — (Adjektiv: blonde, blondes, blonder) | blond | Sie hat blonde Haare. | She has blond hair. | adjective | introduced |
+| V403 | dunkel | — (Adjektiv: dunkler; am dunkelsten) | dark | Er hat dunkle Haare. | He has dark hair. | adjective | introduced |
+| V404 | lang | — (Adjektiv: länger; am längsten) | long | Sie hat lange Haare. | She has long hair. | adjective | introduced |
+| V405 | kurz | — (Adjektiv: kürzer; am kürzesten) | short | Er hat kurze Haare. | He has short hair. | adjective | introduced |
+| V406 | das Haar | die Haare | hair | Sie hat lange Haare. | She has long hair. | noun | introduced |
+| V407 | der Bart | die Bärte | beard | Er hat einen Bart. | He has a beard. | noun | introduced |
+| V408 | die Brille | die Brillen | glasses | Sie trägt eine Brille. | She's wearing glasses. | noun | introduced |
+| V409 | nett | — (Adjektiv: netter; am nettesten) | nice | Meine Kollegin ist sehr nett. | My colleague is very kind. | adjective | introduced |
+| V410 | interessant | — (Adjektiv: interessanter; am interessantesten) | interesting | Das Buch ist interessant. | The book is interesting. | adjective | introduced |
+| V411 | früher | — (Zeitadverb; Komparativ von früh auch möglich) | formerly or earlier | Früher hatte ich lange Haare. | I used to have long hair. | time_adverb | introduced |
+| V412 | die Sekretärin | die Sekretärinnen | secretary | Früher war sie Sekretärin. | She used to be a secretary. | noun | introduced |
+| V413 | das Baby | die Babys | baby | Sie haben vor zwei Jahren ein Baby bekommen. | They had a baby two years ago. | noun | introduced |
+| V414 | erstaunt | — (Adjektiv / Partizip II zu erstaunen) | amazed | Ich bin erstaunt über die Nachricht. | I am amazed at the news. | adjective | introduced |
+| V415 | echt | — (Adjektiv/Adverb; Ausruf: Echt?) | real or really | Echt? Das wusste ich nicht! | Really? I didn't know! | adjective_or_exclamation | introduced |
+| V416 | Ach komm! | — (Ausruf) | Oh, come on! | Ach komm! Das glaube ich nicht. | Oh, come on! I don't think so. | expression | introduced |
+| V417 | Ach du liebe Zeit! | — (Ausruf) | Oh my goodness! | Ach du liebe Zeit! Es ist schon acht Uhr! | Oh, dear time! It's already eight o'clock! | expression | introduced |
+| V418 | Ach was! | — (Ausruf) | Really? or Nonsense! | Ach was! Das kann nicht sein. | Oh, what! That can't be. | expression | introduced |
+| V419 | der Single | die Singles (für Männer und Frauen; auch die Single als Person möglich) | single person | Er ist wieder Single. | He's single again. | noun | introduced |
+| V420 | das Aussehen | normalerweise kein Plural | appearance | Das Aussehen ist nicht alles. | The appearance is not everything. | noun | introduced |
+| V421 | der Charakter | die Charaktere | character | Sie hat einen freundlichen Charakter. | She has a friendly character. | noun | introduced |
+| V422 | die Person | die Personen | person | Diese Person ist sehr nett. | This person is very nice. | noun | introduced |
+| V423 | ein bisschen | — (Mengen-/Gradangabe) | a little | Er ist ein bisschen müde. | He's a little tired. | expression | introduced |
+| V424 | der Prominente / die Prominente | die Prominenten | celebrity | Sie spricht über einen Prominenten. | She talks about a celebrity. | noun | introduced |
+| V425 | der Boden | die Böden | floor or ground | Der Boden ist nass. | The soil is wet. | noun | introduced |
+| V426 | das Mädchen | die Mädchen | girl | Das Mädchen schreibt ein Tagebuch. | The girl writes a diary. | noun | introduced |
+| V427 | das Foto | die Fotos | photo | Sieh dir das Foto an! | Take a look at the picture! | noun | introduced |
+| V428 | das Tagebuch | die Tagebücher | diary | Ich schreibe jeden Abend in mein Tagebuch. | I write in my journal every night. | noun | introduced |
+| V429 | die Grammatik | — (meist Singular) | grammar | Heute lerne ich deutsche Grammatik. | Today I am learning German grammar. | noun | introduced |
+| V430 | die Kommunikation | — (meist Singular) | communication | Gute Kommunikation ist wichtig. | Good communication is important. | noun | introduced |
+| V431 | das Präteritum | — (grammatische Zeitform) | simple past tense | War und hatte stehen im Präteritum. | Was and had been standing in the preteritum. | grammar_noun | introduced |
+| V432 | das Perfekt | — (grammatische Zeitform) | present perfect tense | Ich habe gelernt steht im Perfekt. | I have learned is in perfection. | grammar_noun | introduced |
+| V433 | Vergangenes | — (substantiviertes Adjektiv) | things in the past | Wir sprechen über Vergangenes. | We are talking about the past. | nominalized_adjective | introduced |
+| V434 | nah | — (Adjektiv/Adverb: näher; am nächsten; vor Nomen oft nahe) | near | Die Schule ist ganz nah. | The school is very close. | adjective_or_adverb | introduced |
+| V435 | weit | — (Adjektiv/Adverb: weiter; am weitesten) | far | Der Bahnhof ist weit weg. | The station is far away. | adjective_or_adverb | introduced |
+| V436 | der Buchhändler / die Buchhändlerin | die Buchhändler / die Buchhändlerinnen | bookseller | Der Buchhändler empfiehlt mir ein interessantes Buch. | The bookseller recommends an interesting book. | noun | introduced |
+| V437 | ehrlich | — (Adjektiv/Adverb: ehrlicher; am ehrlichsten) | honest | Ehrlich gesagt, habe ich keine Zeit. | Frankly, I don't have time. | adjective_or_adverb | introduced |
+| V438 | verrückt | — (Adjektiv: verrückter; am verrücktesten) | crazy | Bist du verrückt? | Are you crazy? | adjective | introduced |
+| V439 | ziemlich | — (Gradadverb, nicht steigerbar) | quite or fairly | Heute ist es ziemlich kalt. | It's pretty cold today. | adverb | introduced |
+| V440 | großartig | — (Adjektiv: großartiger; am großartigsten; flektiert z. B. großartige) | great | Das ist eine großartige Idee! | That's a great idea! | adjective | introduced |
+| V441 | bestimmt | — (Adverb: sicherlich / vermutlich; Adjektiv: bestimmt = Specific / Specific; vor Nomen flektiert, z. B. bestimmte) | certainly or specific | Er kommt bestimmt morgen. | He's going to come tomorrow. | adverb_or_adjective | introduced |
+| V442 | der Komponist / die Komponistin | die Komponisten / die Komponistinnen (Komponisten auch Akk./Dat./Gen. Singular maskulin) | composer | Der Komponist schreibt Musik für einen Film. | The composer writes music for a film. | noun | introduced |
+| V443 | Einstein (Albert Einstein) | — (Eigenname; kein üblicher Plural) | Albert Einstein | Albert Einstein war ein berühmter Physiker. | Albert Einstein was a famous physicist. | proper_name | introduced |
+| V444 | schrecklich | — (Adjektiv/Adverb: schrecklicher; am schrecklichsten) | terrible | Das Wetter ist heute schrecklich. | The weather is terrible today. | adjective_or_adverb | introduced |
+| V445 | die Ansicht | die Ansichten | view or opinion | Meiner Ansicht nach ist das eine gute Idee. | I think that is a good idea. | noun | introduced |
+| V446 | der Promi / die Promi | die Promis | celebrity | Auf der Party waren viele Promis. | There were a lot of celebrities at the party. | colloquial_noun | introduced |
+| V447 | berühmt | — (Adjektiv: berühmter; am berühmtesten; flektiert z. B. berühmte) | famous | Sie ist eine berühmte Schauspielerin. | She is a famous actress. | adjective | introduced |
+| V448 | geschieden | — (Adjektiv: Familienstand; Partizip II von scheiden, in dieser Bedeutung kaum gesteigert) | divorced | Meine Eltern sind geschieden. | My parents are divorced. | adjective_participle | introduced |
+| V449 | sowie | — (Konjunktion: und/außerdem; auch: sobald in gehobener Verwendung; getrennt so wie = wie/genauso wie) | as well as | Ich spreche Deutsch sowie Englisch. | I speak German as well as English. | conjunction | introduced |
+| V450 | leider | — (Adverb; nicht steigerbar) | unfortunately | Leider kann ich heute nicht kommen. | Unfortunately, I cannot come today. | adverb | introduced |
+| V451 | unglücklicherweise | — (Satzadverb; nicht steigerbar) | unfortunately | Unglücklicherweise habe ich den Zug verpasst. | Unfortunately, I missed the train. | adverb | introduced |
+| V452 | das Geschirr | normalerweise kein Plural als Sammelbegriff; selten die Geschirre (Arten/Service; auch Tiergeschirr) | dishes or crockery | Ich spüle nach dem Essen das Geschirr. | I wash the dishes after eating. | noun_collective | introduced |
+| V453 | der Eintrag | die Einträge | entry | Ich habe einen neuen Eintrag in der Liste erstellt. | I created a new entry in the list. | noun | introduced |
+| V454 | peinlich | peinlicher; am peinlichsten | embarrassing | Das war mir sehr peinlich. | I was very embarrassed. | adjective | introduced |
+| V455 | das Gedächtnis | die Gedächtnisse (selten; meist Singular) | memory | Meine Oma hat ein gutes Gedächtnis. | My grandmother has a good memory. | noun | introduced |
+| V456 | die Tätigkeit | die Tätigkeiten (user input: Tätigkeiten) | activity | Zu meinen Tätigkeiten gehört die Softwareentwicklung. | One of my activities is software development. | noun | introduced |
+| V457 | das Bewegungsspiel | die Bewegungsspiele | physical activity game | Die Kinder spielen im Kindergarten ein Bewegungsspiel. | The children play a movement game in the kindergarten. | noun | introduced |
+| V458 | recht (rechte) | Adjektiv: rechte/rechter/rechtes; als Ortsrichtung auch rechts; andere Bedeutung: Recht haben | right or right-hand | Meine rechte Hand tut weh. | My right hand hurts. | adjective | introduced |
+| V459 | passend (passende) | Adjektiv: passende/passender/passendes; Komparativ passender; Superlativ am passendsten | suitable | Ich suche eine passende Jacke. | I am looking for a suitable jacket. | adjective | introduced |
+| V460 | die Gemeinschaft | die Gemeinschaften | community | In unserer Gemeinschaft helfen wir einander. | In our community, we help each other. | noun | introduced |
+| V461 | schmutzig | schmutziger; am schmutzigsten | dirty | Das Geschirr ist schmutzig. | The dishes are dirty. | adjective | introduced |
+| V462 | sauber | sauberer; am saubersten | clean | Das Geschirr ist jetzt sauber. | The dishes are now clean. | adjective | introduced |
+| V463 | leise | leiser; am leisesten | quiet | Bitte sprich leise. | Please speak quietly. | adjective_adverb | introduced |
+| V464 | ordentlich | ordentlicher; am ordentlichsten | tidy | Mein Zimmer ist sauber und ordentlich. | My room is clean and tidy. | adjective_adverb | introduced |
+| V465 | freiwillig | — (Adjektiv/Adverb; usually not compared in meaning without obligation) | voluntary | Ich helfe freiwillig bei der Veranstaltung. | I volunteer to help with the event. | adjective_adverb | introduced |
+| V466 | gründlich (user typo: gündlich) | gründlicher; am gründlichsten | thorough | Ich prüfe den Bericht gründlich. | I am examining the report thoroughly. | adjective_adverb | introduced |
+| V467 | der Haushalt | die Haushalte | household | Ich helfe meiner Frau im Haushalt. | I help my wife in the household. | noun | introduced |
+| V468 | wahnsinnig | wahnsinniger; am wahnsinnigsten (als Verstärker meist nicht gesteigert) | incredible or incredibly | Das Konzert war wahnsinnig schön. | The concert was insanely beautiful. | adjective_adverb | introduced |
+| V469 | ca. (circa / zirka) | Abkürzung; unveränderlich; ähnlich: ungefähr | approximately | Die Fahrt dauert ca. zwei Stunden. | The journey takes about two hours. | abbreviation_adverb | introduced |
+| V470 | folgend (user typo: flogenden → folgenden) | adjective inflection: folgende / folgender / folgendes / folgenden; e.g. die folgenden Fragen | following | Bitte beantworten Sie die folgenden Fragen. | Please answer the following questions. | adjective | introduced |
+| V471 | das Au-pair | die Au-pairs | au pair | Meine Freundin arbeitet als Au-pair bei einer Familie in München. | My girlfriend works as an au pair for a family in Munich. | noun | introduced |
+| V472 | der Ausflug | die Ausflüge | excursion | Wir machen am Sonntag einen Ausflug an den See. | On Sunday we will take a trip to the lake. | noun | introduced |
+| V473 | auf jeden Fall | fixed expression; unveränderlich | definitely | Ich komme auf jeden Fall morgen. | I will definitely come tomorrow. | expression | introduced |
+| V474 | verfügbar | Adjektiv: verfügbar / nicht verfügbar; Komparativ verfügbarer (selten) | available | Ist dieser Termin noch verfügbar? | Is this date still available? | adjective | introduced |
+| V475 | gültig | gültiger; am gültigsten (selten) | valid | Mein Ticket ist noch gültig. | My ticket is still valid. | adjective | introduced |
+| V476 | die Wiederholung | die Wiederholungen | repetition or revision | Heute mache ich eine Wiederholung der Grammatik. | Today I am doing a repetition of the grammar. | noun | introduced |
+| V477 | die Prüfungsvorbereitung | die Prüfungsvorbereitungen (selten) | exam preparation | Die Prüfungsvorbereitung beginnt nächste Woche. | The exam preparation starts next week. | noun | introduced |
+| V478 | die Überarbeitung | die Überarbeitungen | revision or reworking | Die Überarbeitung des Berichts dauert zwei Stunden. | The revision of the report takes two hours. | noun | introduced |
+| V479 | die Revision | die Revisionen | revision or audit | Die Revision der Unterlagen ist abgeschlossen. | The revision of the documents has been completed. | noun | introduced |
+| V480 | das Code-Review | die Code-Reviews | code review | Wir machen heute ein Code-Review. | We are doing a code review today. | noun | introduced |
+| V481 | zur Verfügung stehen | feste Wendung; steht zur Verfügung; hat zur Verfügung gestanden | be available | Ich stehe Ihnen bei Fragen zur Verfügung. | I will be at your disposal for any questions. | expression | introduced |
+| V482 | erforderlich | adjective; in formal contexts often „erforderlich sein“ | required | Für die Bewerbung sind Deutschkenntnisse erforderlich. | German language skills are required for the application. | adjective | introduced |
+| V483 | das Picknick | die Picknicks | picnic | Wir machen am Sonntag ein Picknick im Park. | We will have a picnic in the park on Sunday. | noun | introduced |
+| V484 | der Hund | die Hunde | dog | Der Hund spielt mit den Kindern. | The dog plays with the children. | noun | introduced |
+| V485 | die Wiese | die Wiesen | meadow | Die Kinder spielen auf der Wiese. | The children play on the meadow. | noun | introduced |
+| V486 | der Mofafahrer | die Mofafahrer; feminin: die Mofafahrerin / die Mofafahrerinnen | moped rider | Der Mofafahrer trägt einen Helm. | The rider is wearing a helmet. | noun | introduced |
+| V487 | der Gurt | die Gurte | belt or seat belt | Bitte leg den Gurt an. | Please put the belt on. | noun | introduced |
+| V488 | gefährlich | gefährlicher; am gefährlichsten | dangerous | Es ist gefährlich, beim Fahren aufs Handy zu schauen. | It is dangerous to look at your phone while driving. | adjective | introduced |
+| V489 | das Aufnahmegerät | die Aufnahmegeräte | recording device | Ich benutze ein Aufnahmegerät, um das Interview aufzunehmen. | I use a recording device to record the interview. | noun | introduced |
+| V490 | vorher | Zeitadverb; keine Flexion | beforehand | Ich habe vorher mit ihm gesprochen. | I talked to him before. | adverb | introduced |
+| V491 | sonst | Adverb; sonst noch; ansonsten (verwandt) | otherwise | Beeil dich, sonst verpassen wir den Bus. | Hurry up or we’ll miss the bus. | adverb | introduced |
+| V492 | der Bericht | die Berichte | report | Ich lese die Berichte am Morgen. | I read the reports in the morning. | noun | introduced |
+| V493 | bloß | Adverb/Modalpartikel; adjektivisch: bloße, bloßen usw. | merely or just | Ich wollte bloß helfen. | I just wanted to help. | adverb_particle_adjective | introduced |
+| V494 | die Dienststelle (user typo: Dienesstelle) | die Dienststellen | government office or department | Er arbeitet bei einer Polizeidienststelle. | He works at a police department. | noun | introduced |
+| V495 | manche | Indefinitpronomen/Artikelwort: mancher, manche, manches, manchen, manchem | some | Manche Menschen arbeiten lieber von zu Hause. | Some people prefer to work from home. | determiner_or_pronoun | introduced |
+| V496 | selbständig (auch: selbstständig) | Adjektiv/Adverb; selbständiger; am selbständigsten | independent or self-employed | Sie arbeitet selbständig als Grafikdesignerin. | She works independently as a graphic designer. | adjective_adverb | introduced |
+| V497 | der Künstlername (user typo: Künshlernamen) | die Künstlernamen; schwaches Nomen: den Künstlernamen | stage name | Der Sänger tritt unter einem Künstlernamen auf. | The singer performs under a stage name. | noun | introduced |
+| V498 | eigen (user form: eigenen) | Adjektiv, flektiert: eigene, eigenes, eigener, eigenen, eigenem | own | Ich möchte meinen eigenen Computer kaufen. | I want to buy my own computer. | adjective | introduced |
+| V499 | das Betreten | substantivierter Infinitiv; gewöhnlich kein Plural | entering | Das Betreten der Baustelle ist verboten. | Entering the construction site is prohibited. | noun_nominalized_infinitive | introduced |
+| V500 | das Plakat (user form: Plakate) | die Plakate | poster | Die Plakate hängen an der Wand. | The posters are hanging on the wall. | noun | introduced |
+| V501 | der Entertainer | die Entertainer; feminin: die Entertainerin / die Entertainerinnen | entertainer | Der Entertainer bringt das Publikum zum Lachen. | The entertainer makes the audience laugh. | noun | introduced |
+| V502 | der Durchbruch | die Durchbrüche | breakthrough | Die Forscher haben einen wichtigen Durchbruch erzielt. | Researchers have made an important breakthrough. | noun | introduced |
+| V503 | bekannt (confirmed after typo bekannen) | Adjektiv: bekannter; am bekanntesten; nominalisiert: ein Bekannter / eine Bekannte | known or well-known | Diese Sängerin ist in Deutschland sehr bekannt. | This singer is very well known in Germany. | adjective | introduced |
+| V504 | die Mütze | die Mützen | cap | Im Winter trage ich eine warme Mütze. | In winter I wear a warm hat. | noun | introduced |
+| V505 | außerdem | Konjunktionaladverb; Satzstellung: außerdem + finites Verb (V2) | in addition | Ich lerne Deutsch. Außerdem arbeite ich in München. | I'm learning German. I'm also working in Munich. | adverb | introduced |
+| V506 | der Pazifik | Eigenname: der Pazifische Ozean; normalerweise kein Plural | Pacific Ocean | Der Pazifik ist der größte Ozean der Erde. | The Pacific Ocean is the largest ocean on Earth. | proper_noun_geography | introduced |
+| V507 | das Schild (user typo: Schlid) | die Schilder | sign | Auf dem Schild steht: Betreten verboten. | The sign reads: Enter forbidden. | noun | introduced |
+| V508 | der Verkehr | meist kein Plural in der Bedeutung Straßenverkehr | traffic | Heute gibt es viel Verkehr in der Stadt. | Today there is a lot of traffic in the city. | noun | introduced |
+| V509 | die Umwelt | im ökologischen Sinn meist ohne Plural | environment | Wir müssen die Umwelt schützen. | We must protect the environment. | noun | introduced |
+| V510 | die Hürde | die Hürden | hurdle | Die Sprache ist für mich eine große Hürde. | Language is a big hurdle for me. | noun | introduced |
+| V511 | tätig | Adjektiv; häufig: als + Beruf tätig sein, bei + Arbeitgeber tätig sein, in + Dativ tätig sein | active or employed | Ich bin als Softwareentwickler tätig. | I work as a software developer. | adjective | introduced |
+| V512 | die Variante | die Varianten | variant | Welche Variante ist besser? | Which variant is better? | noun | introduced |
+| V513 | daran | Pronominaladverb: da + an; refers to things/ideas, not people | on it or about it | Ich arbeite daran. | I'm working on it. | pronominal_adverb | introduced |
+| V514 | selten | Adverb or adjective; seltener; am seltensten | rarely | Ich gehe selten ins Kino. | I rarely go to the movies. | adverb_adjective | introduced |
+| V515 | soweit | Konjunktion/Adverb: soweit ich weiß; contrast so weit in Es ist so weit | as far as | Soweit ich weiß, kommt er morgen. | As far as I know, he will come tomorrow. | conjunction_adverb | introduced |
+| V516 | die Kraft | die Kräfte | strength or force | Nach der Arbeit habe ich keine Kraft mehr. | After work, I have no strength. | noun | introduced |
+| V517 | der Schritt | die Schritte | step | Wir machen einen Schritt nach dem anderen. | We are taking one step at a time. | noun | introduced |
+| V518 | satt (user form: Satt) | Adjektiv; usual use: satt sein; not typically compared | full after eating | Ich bin satt, danke. | I am tired, thank you. | adjective | introduced |
+| V519 | tatsächlich | Adverb; auch Adjektiv: tatsächlich, tatsächliche, tatsächlicher | actually | Das ist tatsächlich passiert. | That actually happened. | adverb_adjective | introduced |
+| V520 | zumindest (user form: Zu mindest) | Adverb; written as one word; compare mindestens for minimum quantities | at least | Ich kann heute zumindest eine Stunde Deutsch lernen. | I can learn German for at least an hour today. | adverb | introduced |
+| V521 | umsichtig (user form: Umsichtig) | Adjektiv/Adverb; umsichtiger; am umsichtigsten | prudent or careful | Sie handelt in schwierigen Situationen sehr umsichtig. | She is very careful in difficult situations. | adjective_adverb | introduced |
+| V522 | trotzdem (user typo: Trotzem) | Konjunktionaladverb; danach steht das finite Verb an Position 2 | nevertheless | Es regnet, trotzdem gehe ich spazieren. | It's raining, but I'm going for a walk. | adverb | introduced |
+| V523 | tief (user form: Tief) | Adjektiv/Adverb; tiefer; am tiefsten | deep | Der See ist sehr tief. | The lake is very deep. | adjective_adverb | introduced |
+| V524 | überhaupt (user form: Überhaupt) | Adverb/Modalpartikel; häufig: überhaupt nicht, überhaupt kein, überhaupt ...? | at all or in general | Ich habe überhaupt keine Zeit. | I don't have time at all. | adverb_particle | introduced |
+| V525 | wenig | weniger; am wenigsten (opposite of viel; mehr; am meisten) | little | Am Wochenende arbeite ich am wenigsten. | I work the least on weekends. | adverb_adjective | introduced |
+| V526 | mindestens | Adverb; at least a minimum numerical quantity/amount; contrast zumindest V520 | at least | Ich brauche mindestens zwei Stunden. | I need at least two hours. | adverb | introduced |
+| V527 | die Zeitschrift (user form: zeitschrift) | die Zeitschriften | magazine | Ich lese jeden Monat eine Zeitschrift über Technik. | Every month I read a magazine about technology. | noun | introduced |
+| V528 | das Kostüm | die Kostüme | costume | Sie trägt ein Kostüm für die Karnevalsparty. | She wears a costume for the carnival party. | noun | introduced |
+| V529 | das Gewitter | die Gewitter | thunderstorm | Heute Abend gibt es ein Gewitter. | There's a thunderstorm tonight. | noun | introduced |
+| V530 | der Nebel (user form: nebel) | normalerweise kein Plural; selten: die Nebel | fog | Heute Morgen gibt es viel Nebel. | There is a lot of fog this morning. | noun | introduced |
+| V531 | davon | Pronominaladverb da(r)+von; refers to a thing/topic, not normally to a person | of it or from it | Ich habe fünf Bücher. Zwei davon sind auf Deutsch. | I have five books. Two of them are in German. | pronominal_adverb | introduced |
+| V532 | hart | Adjektiv/Adverb; härter; am härtesten | hard | Ich habe hart für die Prüfung gelernt. | I learned hard for the exam. | adjective_adverb | introduced |
+| V533 | Südtirol (user form: südtirol) | Eigenname; Region im Norden Italiens; meist ohne Artikel | South Tyrol | Südtirol liegt im Norden Italiens. | South Tyrol is located in northern Italy. | proper_name | introduced |
+| V534 | das Dach (user form: Dach) | die Dächer | roof | Das Haus hat ein rotes Dach. | The house has a red roof. | noun | introduced |
+| V535 | die Geschwindigkeit | die Geschwindigkeiten | speed | Du musst deine Geschwindigkeit reduzieren. | You have to reduce your speed. | noun | introduced |
+| V536 | derselbe / dieselbe / dasselbe (user form: selben) | Demonstrativpronomen/Artikelwort; declined e.g. denselben Lehrer, im selben Haus | the same | Wir wohnen im selben Haus. | We live in the same house. | pronoun_determiner | introduced |
+| V537 | das Pech | normalerweise kein Plural | bad luck | Ich hatte gestern Pech. | I was unlucky yesterday. | noun | introduced |
+| V538 | grau | Adjektiv; grauer; am grau(e)sten | grey | Der Himmel ist heute grau. | The sky is gray today. | adjective | introduced |
+| V539 | furchtbar (user correction of fruchbar) | Adjektiv/Adverb; furchtbarer; am furchtbarsten; colloquial intensifier | terrible | Das Wetter ist heute furchtbar. | The weather is terrible today. | adjective_adverb | introduced |
+| V540 | der Reiseführer (user form: Reiseführer) | die Reiseführer; may mean travel guidebook or tour guide (male); female tour guide: die Reiseführerin | travel guide or tour guide | Ich habe einen Reiseführer für Berlin gekauft. | I bought a travel guide for Berlin. | noun | introduced |
+| V541 | aufgeregt (user form: Aufgeregt) | Adjektiv; Partizip II of aufregen; usually describes nervousness or excitement | excited or nervous | Ich bin vor dem Vorstellungsgespräch aufgeregt. | I'm excited before the interview. | adjective_participle | introduced |
+| V542 | witzig (user form: Witzig) | Adjektiv; witziger; am witzigsten | funny | Der Film war wirklich witzig. | The movie was really funny. | adjective | introduced |
+| V543 | der Unterschied | die Unterschiede; häufig: Unterschied zwischen + Dativ und + Dativ | difference | Was ist der Unterschied zwischen diesen beiden Wörtern? | What is the difference between these two words? | noun | introduced |
+| V544 | wegen (user form: Wegen) | Präposition; standard: + Genitiv, colloquial Dativ also common | because of | Wegen des Regens bleibe ich zu Hause. | Because of the rain, I stay home. | preposition | introduced |
+| V545 | quasi (learner heard: ik-vazi) | Adverb; umgangssprachlich: sozusagen, gewissermaßen, praktisch | so to speak | Wir sind quasi fertig. | We're almost done. | adverb | introduced |
+| V546 | die Sache (user form: Sachen) | die Sachen (Plural); Sache = Order / A subject too | thing or matter | Ich muss meine Sachen packen. | I have to pack my things. | noun | introduced |
+| V547 | der Lebensunterhalt | normally singular; seinen Lebensunterhalt sichern / finanzieren | livelihood | Ich muss arbeiten, um meinen Lebensunterhalt zu sichern. | I have to work to secure my livelihood. | noun | introduced |
+| V548 | der Zettel (user form: Zettel) | die Zettel; compounds: der Einkaufszettel, der Notizzettel | slip of paper | Schreib das bitte auf einen Zettel. | Please write this on a note. | noun | introduced |
+| V549 | die Inventur | die Inventuren; Inventur machen = Inventory inventory | stocktaking | Wir machen heute Inventur. | We are taking stock today. | noun | introduced |
+| V550 | die Hochzeit | die Hochzeiten; auf einer Hochzeit sein; Hochzeit feiern | wedding | Ich bin morgen auf einer Hochzeit. | I'm at a wedding tomorrow. | noun | introduced |
+| V551 | zuletzt | Adverb; last time / last, finally in sequence; contrast letztens and endlich | last or most recently | Wann warst du zuletzt in Ägypten? | When was the last time you were in Egypt? | adverb | introduced |
+| V552 | kühl | Adjektiv; kühler; am kühlsten; kühl = mild cool, contrast kalt | cool | Heute ist es ziemlich kühl. | It's pretty cool today. | adjective | introduced |
+| V553 | traumhaft | Adjektiv; traumhafter; am traumhaftesten; von der Traum = Dream | dreamlike or wonderful | Die Aussicht ist traumhaft. | The view is dreamlike. | adjective | introduced |
+| V554 | Weihnachten | Festname; normalerweise ohne Plural; frohe Weihnachten | Christmas | Ich feiere Weihnachten mit meiner Familie. | I celebrate Christmas with my family. | proper name / holiday | introduced |
+| V555 | Ostern | Festname; normalerweise ohne Plural; frohe Ostern | Easter | An Ostern haben wir frei. | On Easter we have free time. | proper name / holiday | introduced |
+| V556 | Silvester | der Silvesterabend; 31. Dezember; normalerweise ohne Plural | New Year's Eve | An Silvester feiern wir zusammen. | On New Year's Eve we celebrate together. | proper name / holiday | introduced |
+| V557 | Neujahr | das Neujahr; 1. Januar; normalerweise ohne Plural | New Year's Day | An Neujahr besuche ich meine Freunde. | On New Year I visit my friends. | proper name / holiday | introduced |
+| V558 | die Einweihungsparty | die Einweihungspartys | housewarming party | Ich lade dich zu meiner Einweihungsparty ein. | I invite you to my inauguration party. | noun | introduced |
+| V559 | heilig (user form: Heiligen) | Adjektiv; heilige / heiligen / heiliger by gender, case and article; der Heilige (noun) | holy | Wir besuchen die heiligen Orte. | We visit the sacred places. | adjective | introduced |
+| V560 | die Hantel (user form: Hanteln) | die Hanteln; mit Hanteln trainieren | dumbbell | Ich trainiere mit Hanteln. | I'm training with dumbbells. | noun | introduced |
+| V561 | zufrieden | Adjektiv; zufriedener; am zufriedensten; zufrieden sein mit + Dativ; Gegenteil unzufrieden | satisfied | Ich bin mit meiner Arbeit zufrieden. | I am satisfied with my work. | adjective | introduced |
+| V562 | froh (user form: frohe) | Adjektiv; froher; am frohesten; frohe Weihnachten / frohe Ostern; froh über + Akkusativ | glad | Ich bin froh, dass ich die Prüfung bestanden habe. | I'm glad I passed the exam. | adjective | introduced |
+| V563 | die Integration | meist Singular; Integration in + Akkusativ; related verb sich integrieren | integration | Die Integration in den Arbeitsmarkt ist wichtig. | Integration into the labour market is important. | noun | introduced |
+| V564 | ums | Kurzform von um das; Präposition um + Akkusativ; z. B. ums Essen | around the (contraction of um das) | Ich kümmere mich ums Essen. | I take care of the food. | contraction / expression | introduced |
+| V565 | der Zufall | die Zufälle; durch Zufall = By accident; zufällig = A coincidence | coincidence | Das war nur ein Zufall. | That was just a coincidence. | noun | introduced |
+| V566 | die Tatsache | die Tatsachen; tatsächlich = Indeed, or indeed | fact | Das ist eine Tatsache. | That is a fact. | noun | introduced |
+| V567 | die Aussicht | die Aussichten; Aussicht auf + Akkusativ; gute Aussichten haben | view or prospect | Von hier aus hat man eine tolle Aussicht auf die Berge. | From here you have a great view of the mountains. | noun | introduced |
+| V568 | Bielefeld (user form: bielefeld) | Eigenname; Stadt in Nordrhein-Westfalen; normalerweise ohne Artikel; nach Bielefeld / in Bielefeld | Bielefeld | Morgen fahre ich nach Bielefeld. | Tomorrow I will go to Bielefeld. | proper name / place | introduced |
+| V569 | der Fallschirm | die Fallschirme; mit einem Fallschirm; Fallschirmspringen = Jumping with parachutes | parachute | Ich springe mit einem Fallschirm aus dem Flugzeug. | I jump out of the plane with a parachute. | noun | introduced |
+| V570 | der Hintergrund (user form: Huntergrund) | die Hintergründe; im Hintergrund; beruflicher Hintergrund | background | Im Hintergrund sieht man die Berge. | In the background you can see the mountains. | noun | introduced |
+| V571 | zufällig | Adjektiv/Adverb; zufälliger; am zufälligsten (selten); related noun der Zufall V565 | by chance | Ich habe ihn zufällig getroffen. | I met him by chance. | adjective / adverb | introduced |
+| V572 | der Quatsch | meist Singular, gewöhnlich kein Plural; umgangssprachlich; Quatsch machen/erzählen | nonsense | Das ist doch Quatsch! | That is nonsense! | noun | introduced |
+| V573 | typisch (user form: Typische) | Adjektiv; typische/typischer/typisches according to case and gender; typisch für + Akkusativ | typical | Das ist ein typischer Fehler. | This is a typical mistake. | adjective | introduced |
+| V574 | enttäuscht (user form: Enttäuscht) | Adjektiv / Partizip II von enttäuschen; enttäuscht von + Dativ; Verb enttäuschen = He disappoints | disappointed | Ich bin von dem Ergebnis enttäuscht. | I am disappointed with the result. | adjective / participle | introduced |
+| V575 | herunter (user form: Herunter) | Richtungsadverb/Verbpartikel; kurz umgangssprachlich runter; hinunter für Bewegung vom Sprecher weg; herunterladen bereits Verb #133 | down | Komm bitte herunter! | Please come down! | adverb / verb particle | introduced |
+| V576 | fidel (user form: Fidel) | Adjektiv; umgangssprachlich, etwas veraltend; fröhlich / vergnügt | lively | Die Kinder sind heute fidel. | The kids are fidel today. | adjective | introduced |
+| V577 | quietschfidel (user form: Quietschfidel) | Adjektiv; umgangssprachlich; sehr fidel, munter, wohlauf; gewöhnlich nicht gesteigert | full of life | Meine Oma ist 80 Jahre alt, aber sie ist noch quietschfidel. | My grandmother is 80 years old, but she is still squeaky. | adjective | introduced |
+| V578 | stolz (user form: Stolz) | Adjektiv; stolz auf + Akkusativ; stolzer; am stolzesten; related noun der Stolz | proud | Ich bin stolz auf dich. | I am proud of you. | adjective | introduced |
+| V579 | beschränkt (user form: Beschränkt aus) | Adjektiv / Partizip II von beschränken; beschränkt auf + Akkusativ (not aus); can be derogatory about people | limited | Das Angebot ist auf Studierende beschränkt. | The offer is limited to students. | adjective / participle | introduced |
+| V580 | der Umstand (user form: Umständen) | die Umstände; Dativ plural: den Umständen; unter Umständen; unter diesen Umständen; unter keinen Umständen | circumstance | Unter diesen Umständen kann ich nicht arbeiten. | Under these circumstances, I cannot work. | noun | introduced |
+| V581 | erschöpft (user form: Erschöpft) | Adjektiv / Partizip II von erschöpfen; völlig / total erschöpft; compare müde and ausgeruht | exhausted | Nach der Arbeit bin ich völlig erschöpft. | After work, I am completely exhausted. | adjective / participle | introduced |
+| V582 | mutig (user form: Mutig) | Adjektiv; mutiger; am mutigsten; related der Mut = Courage; mutlos = Courageless | brave | Es war mutig von dir, die Wahrheit zu sagen. | It was brave of you to tell the truth. | adjective | introduced |
+| V583 | der Alltag | die Alltage (selten); im Alltag; alltäglich = My day / Usual | everyday life | Ich lerne Deutsch für den Alltag. | I am learning German for everyday life. | noun | introduced |
+| V584 | der Stiefel (user form: stiefel) | die Stiefel; Winterstiefel / Gummistiefel; trägt man im Winter oder bei Regen | boot | Im Winter trage ich warme Stiefel. | In winter I wear warm boots. | noun | introduced |
+| V585 | der Regisseur | die Regisseure; weiblich: die Regisseurin / die Regisseurinnen | film director | Der Regisseur hat einen neuen Film gedreht. | The director has made a new film. | noun | introduced |
+| V586 | unkompliziert | Adjektiv; unkomplizierter; am unkompliziertesten; Gegenteil kompliziert | straightforward | Die Anmeldung ist unkompliziert. | Registration is uncomplicated. | adjective | introduced |
+| V587 | übrigens (user form: Übrigens) | Adverb; übrigens = By the way,, auf eine beiläufige Zusatzinformation hinweisen; contrast außerdem | by the way | Übrigens, ich habe einen neuen Job gefunden! | By the way, I found a new job! | adverb | introduced |
+| V588 | der Vorteil | die Vorteile; Vorteil von + Dativ; Vor- und Nachteile | advantage | Ein Fernseher im Kinderzimmer hat einige Vorteile. | A TV in the nursery has some advantages. | noun | introduced |
+| V589 | der Nachteil | die Nachteile; Nachteil von + Dativ; Gegensatz: Vorteil | disadvantage | Ein Nachteil ist, dass Kinder zu viel fernsehen. | One disadvantage is that children watch too much television. | noun | introduced |
+| V590 | einerseits | Adverb; pair: einerseits ... andererseits; verb-second word order | on the one hand | Einerseits können Kinder neue Dinge lernen. | On the one hand, children can learn new things. | adverb | introduced |
+| V591 | andererseits | Adverb; pair: einerseits ... andererseits; verb-second word order | on the other hand | Andererseits können sie viel Zeit verlieren. | On the other hand, they can lose a lot of time. | adverb | introduced |
+| V592 | Uf Wiederluege mitenand! (user form: aufwiederluege mitenand) | Schweizerdeutsch; alternative spelling Uf Widerluege mitenand; Standarddeutsch: Auf Wiedersehen zusammen! | Goodbye, everyone! (Swiss German) | Uf Wiederluege mitenand! | Uf Reluctance with them! | Swiss German expression | introduced |
+| V593 | bereit | Adjektiv; bereit sein für + Akkusativ / zu + Dativ; bereit sein, etwas zu tun; nicht zwingend schon vorbereitet | ready | Ich bin bereit für die Prüfung. | I'm ready for the exam. | adjective | introduced |
+| V594 | vorbereitet | Adjektiv / Partizip II von vorbereiten (#106); auf + Akkusativ vorbereitet sein | prepared | Ich bin gut auf das Vorstellungsgespräch vorbereitet. | I am well prepared for the interview. | adjective / participle | introduced |
+| V595 | zu dieser Zeit | Zeitangabe für einen bestimmten Zeitpunkt/Zeitraum (oft in der Vergangenheit); zu + Dativ | at that time | Zu dieser Zeit habe ich viel gearbeitet. | At that time I worked a lot. | expression | introduced |
+| V596 | in dieser Zeit | in + Dativ; während dieses Zeitraums | during that time | In dieser Zeit habe ich Deutsch gelernt. | During this time I learned German. | expression | introduced |
+| V597 | im Moment | im = in dem; aktuell / gerade jetzt | at the moment | Im Moment lerne ich Deutsch. | At the moment I am learning German. | expression | introduced |
+| V598 | zurzeit | Adverb; bedeutet aktuell/gegenwärtig; Schreibweise: zurzeit | currently | Zurzeit lerne ich Deutsch. | I am currently learning German. | adverb | introduced |
+| V599 | der Grund (user form: grunde) | die Gründe; aus diesem Grund = That's why; für + Akkusativ | reason | Ich habe viele Gründe, Deutsch zu lernen. | I have many reasons to learn German. | noun | introduced |
+| V600 | im Grunde | fixed phrase; dative -e ending of Grund; im Grunde genommen = Basically | basically | Im Grunde hast du recht. | Basically, you're right. | expression | introduced |
+| V601 | die Ausrede | die Ausreden; häufig: keine Ausreden! | excuse or pretext | Du findest immer eine Ausrede. | You always find an excuse. | noun | introduced |
+| V602 | die Entschuldigung | die Entschuldigungen; related verb sich entschuldigen (#156) | apology or excuse | Ich habe keine Entschuldigung dafür. | I have no excuse for that. | noun | introduced |
+| V603 | die Herausforderung | die Herausforderungen; related verb herausfordern | challenge | Deutsch zu lernen ist eine große Herausforderung. | Learning German is a big challenge. | noun | introduced |
+| V604 | die Armut | meist ohne Plural; in Armut leben; Gegensatz: der Reichtum; related arm = Poor | poverty | Viele Menschen leben in Armut. | Many people live in poverty. | noun | introduced |
+| V605 | regelmäßig | — | regularly | Ich treibe regelmäßig Sport. | I do sports regularly. | adjective / adverb | introduced |
+| V606 | notwendig | — | necessary | Es ist notwendig, regelmäßig Deutsch zu lernen. | It is necessary to learn German regularly. | adjective | introduced |
+| V607 | nötig | — | needed | Ist das wirklich nötig? | Is that really necessary? | adjective / adverb | introduced |
+| V608 | dringend | — | urgent | Ich brauche dringend Hilfe. | I need urgent help. | adjective / adverb | introduced |
+| V609 | der Antrag | die Anträge | application or request | Ich stelle einen Antrag. | I am making a request. | noun | introduced |
+| V610 | rechtzeitig | — | in time | Ich komme rechtzeitig an. | I will arrive in time. | adverb | introduced |
+| V611 | die Schwierigkeit | die Schwierigkeiten | difficulty | Wir überwinden die Schwierigkeiten. | We are overcoming the difficulties. | noun | introduced |
+| V612 | die Verantwortung | Usually without a collection | responsibility | Ich übernehme Verantwortung. | I take responsibility. | noun | introduced |
+| V613 | die Familie | die Familien | family | Ich besuche meine Familie. | I'm visiting my family. | noun | introduced |
+| V614 | das Meeting | die Meetings | meeting | Das Meeting beginnt um neun Uhr. | The meeting begins at nine o'clock. | noun | introduced |
+| V615 | das Wort | die Wörter / die Worte | word | Ich lerne neue Wörter. | I'm learning new words. | noun | introduced |
+| V616 | die Zeit | die Zeiten | time | Ich habe heute keine Zeit. | I don't have time today. | noun | introduced |
+| V617 | erfolgreich | — | successful | Ich möchte erfolgreich sein. | I want to be successful. | adjective_adverb | introduced |
+| V618 | die Sprache | die Sprachen | language | Ich lerne eine neue Sprache. | I am learning a new language. | noun | introduced |
+| V619 | jemanden davon überzeugen | jemanden (Akk) davon überzeugen, etwas zu tun / dass ... | convince someone of something | Ich möchte meinen Bruder davon überzeugen, die Preise zu vergleichen. | I want to convince my brother to compare prices. | expression | introduced |
+| V620 | jemanden um etwas bitten | jemanden (Akk) um etwas (Akk) bitten | ask someone for something | Ich bitte dich um Hilfe. | I ask you for help. | expression | introduced |
+| V621 | eine Entscheidung treffen | — | make a decision | Wir müssen eine Entscheidung treffen. | We have to make a decision. | expression | introduced |
+| V622 | einen Antrag stellen | — | submit an application | Ich möchte einen Antrag stellen. | I would like to make a request. | expression | introduced |
+| V623 | Verantwortung übernehmen | — | take responsibility | Ich möchte Verantwortung übernehmen. | I want to take responsibility. | expression | introduced |
+| V624 | die Information | die Informationen | information | Ich überprüfe die Informationen. | I check the information. | noun | introduced |
+| V625 | die Lösung | die Lösungen | solution | Wir suchen eine passende Lösung. | We are looking for a suitable solution. | noun | introduced |
+| V626 | der Preis | die Preise | price | Wir vergleichen die Preise. | We compare the prices. | noun | introduced |
+| V627 | das Visum | die Visa / die Visen | visa | Ich möchte ein Visum beantragen. | I want to apply for a visa. | noun | introduced |
+| V628 | das Wochenende | die Wochenenden | weekend | Am Wochenende arbeite ich nicht. | I don’t work on the weekend. | noun | introduced |
+| V629 | mehr als nötig | — | more than necessary | Ich möchte nicht mehr als nötig bezahlen. | I don’t want to pay more than necessary. | expression | introduced |
+| V630 | sowohl ... als auch | paired conjunction | both ... and | Er versucht, sowohl Deutsch zu lernen als auch seine Fähigkeiten zu verbessern. | He tries to learn German as well as improve his skills. | conjunction | introduced |
+| V631 | nicht nur ... sondern auch | paired conjunction | not only ... but also | Er muss nicht nur lernen, sondern auch arbeiten. | He must not only learn, but also work. | conjunction | introduced |
+| V632 | entweder ... oder | paired conjunction | either ... or | Wir können entweder anrufen oder eine E-Mail schreiben. | We can either call or write an email. | conjunction | introduced |
+| V633 | weder ... noch | paired conjunction | neither ... nor | Er hat weder Zeit noch Geld. | He has neither time nor money. | conjunction | introduced |
+| V634 | zwar ... aber | paired conjunction | admittedly ... but | Er ist zwar müde, aber er arbeitet weiter. | He is tired, but he continues to work. | conjunction | introduced |
+| V635 | die Fähigkeit | die Fähigkeiten | ability | Ich möchte meine Fähigkeiten verbessern. | I want to improve my skills. | noun | introduced |
+| V636 | um ... zu | purpose infinitive | in order to | Ich lerne, um die Prüfung zu bestehen. | I learn to pass the exam. | grammar expression | introduced |
+| V637 | ohne ... zu | negative accompanying circumstance | without doing something | Er arbeitet, ohne sich zu beschweren. | He works without complaining. | grammar expression | introduced |
+| V638 | damit | subordinating conjunction | so that | Ich helfe dir, damit du die Aufgabe erledigen kannst. | I'll help you so you can get the job done. | conjunction | introduced |
+| V639 | bevor | subordinating conjunction | before | Prüfe den Bericht, bevor du ihn schickst. | Check the report before you send it. | conjunction | introduced |
+| V640 | ob | subordinating conjunction | whether | Ich weiß nicht, ob er kommen kann. | I don't know if he can come. | conjunction | introduced |
+| V641 | jemandem etwas versprechen | Dativ person; Akkusativ thing | promise someone something | Ich verspreche dir, pünktlich zu kommen. | I promise to come on time. | expression | introduced |
+| V642 | jemandem etwas beweisen | Dativ person; Akkusativ thing | prove something to someone | Ich möchte meiner Familie beweisen, dass ich Verantwortung übernehmen kann. | I want to prove to my family that I can take responsibility. | expression | introduced |
+| V643 | jemanden ermutigen, etwas zu tun | Akkusativ person + zu-infinitive | encourage someone to do something | Ich ermutige ihn, nicht aufzugeben. | I encourage him not to give up. | expression | introduced |
+| V644 | langfristig | — | long-term | Ich habe langfristige Ziele. | I have long-term goals. | adjective | introduced |
+| V645 | etwas aus den Augen verlieren | Akk | lose sight of something | Ich möchte mein Ziel nicht aus den Augen verlieren. | I do not want to lose sight of my goal. | expression | introduced |
+| V646 | sich entscheiden, etwas zu tun | reflexive + zu-infinitive | decide to do something | Ich habe mich entschieden, ihn anzurufen. | I decided to call him. | expression | introduced |
+| V647 | stolz darauf sein, etwas getan zu haben | Perfektinfinitiv | be proud of having done something | Ich bin stolz darauf, nicht aufgegeben zu haben. | I’m proud I didn’t give up. | expression | introduced |
+| V648 | begeistert | begeistert von + Dat | enthusiastic | Ich bin von deiner Idee begeistert. | I'm excited about your idea. | adjective | introduced |
+| V649 | die Begeisterung | meist Singular; die Begeisterungen (selten) | enthusiasm | Sie spricht mit Begeisterung über ihre Arbeit. | She speaks enthusiastically about her work. | noun | introduced |
+| V650 | sich für etwas begeistern | für + Akk | be enthusiastic about something | Ich begeistere mich für künstliche Intelligenz. | I am passionate about artificial intelligence. | expression | introduced |
+| V651 | die Anforderungen erfüllen | Akk | meet the requirements | Ich erfülle alle Anforderungen. | I meet all the requirements. | expression | introduced |
+| V652 | die Erwartungen erfüllen | Akk | meet expectations | Das Ergebnis erfüllt unsere Erwartungen. | The result meets our expectations. | expression | introduced |
+| V653 | die Voraussetzungen erfüllen | Akk | meet the prerequisites | Sie erfüllt alle Voraussetzungen. | It meets all the requirements. | expression | introduced |
+| V654 | einen Wunsch erfüllen | Akk | fulfil a wish | Ich möchte mir einen Wunsch erfüllen. | I would like to make a wish come true. | expression | introduced |
+| V655 | einen Traum erfüllen | Akk | fulfil a dream | Ich möchte mir meinen Traum erfüllen. | I want to fulfill my dream. | expression | introduced |
+| V656 | die Weltmeisterschaft | die Weltmeisterschaften | world championship | Deutschland hat die Weltmeisterschaft gewonnen. | Germany has won the World Cup. | noun | introduced |
+| V657 | der Weltmeister | die Weltmeister | world champion | Er ist Weltmeister geworden. | He has become world champion. | noun | introduced |
+| V658 | die Europameisterschaft | die Europameisterschaften | European championship | Die Europameisterschaft beginnt bald. | The European Championship will start soon. | noun | introduced |
+| V659 | die Meisterschaft | die Meisterschaften | championship | Die Mannschaft gewinnt die Meisterschaft. | The team wins the championship. | noun | introduced |
+| V660 | das Turnier | die Turniere | tournament | Wir nehmen an einem Turnier teil. | We are participating in a tournament. | noun | introduced |
+| V661 | das Finale | die Finals / die Finale | final | Wir sehen uns das Finale an. | We're going to watch the final. | noun | introduced |
+| V662 | strahlend | Partizip I / adjective; strahlender, strahlende, strahlendes | radiant | Sie hat ein strahlendes Lächeln. | She has a radiant smile. | adjective | introduced |
+| V663 | der Strahl | die Strahlen | ray or beam | Ein Strahl Licht fällt durch das Fenster. | A beam of light falls through the window. | noun | introduced |
+| V664 | die Strahlung | die Strahlungen (fachsprachlich) | radiation | Die Strahlung wird gemessen. | The radiation is measured. | noun | introduced |
+| V665 | sich auf jemanden / etwas verlassen | auf + Akk; hat sich verlassen | rely on someone or something | Du kannst dich auf mich verlassen. | You can rely on me. | expression | introduced |
+| V666 | sich bewegen | reflexive Akk; hat sich bewegt | move | Du solltest dich mehr bewegen. | You should move more. | expression | introduced |
+| V667 | die Bewegung | die Bewegungen | movement | Bewegung ist gut für den Körper. | Exercise is good for the body. | noun | introduced |
+| V668 | beweglich | Adjektiv | mobile or flexible | Das Gelenk ist beweglich. | The joint is movable. | adjective | introduced |
+| V669 | unbeweglich | Adjektiv | immobile | Er stand unbeweglich da. | He was standing there immobile. | adjective | introduced |
+| V670 | bewegend | Partizip I / adjective | moving or touching | Das war eine bewegende Geschichte. | That was a moving story. | adjective | introduced |
+| V671 | sich vermehren | reflexive Akk; hat sich vermehrt | multiply or reproduce | Bakterien vermehren sich schnell. | Bacteria multiply quickly. | expression | introduced |
+| V672 | die Vermehrung | die Vermehrungen (rare) | multiplication or increase | Die Vermehrung der Bakterien wird untersucht. | The multiplication of the bacteria is investigated. | noun | introduced |
+| V673 | vermehrt | adjective/adverb | increasingly | In letzter Zeit treten vermehrt Probleme auf. | Recently, there have been more and more problems. | adverb_or_adjective | introduced |
+| V674 | das Vertrauen | meist Singular | trust | Ich habe Vertrauen in dich. | I have faith in you. | noun | introduced |
+| V675 | das Selbstvertrauen | meist Singular | self-confidence | Sie hat viel Selbstvertrauen. | She has a lot of confidence. | noun | introduced |
+| V676 | vertrauenswürdig | Adjektiv | trustworthy | Er ist vertrauenswürdig. | He is trustworthy. | adjective | introduced |
+| V677 | vertraut | Adjektiv; mit + Dat vertraut | familiar | Ich bin mit dem System vertraut. | I am familiar with the system. | adjective | introduced |
+| V678 | sich verlaufen | reflexive Akk; hat sich verlaufen | lose one's way | Ich habe mich im Wald verlaufen. | I got lost in the forest. | expression | introduced |
+| V679 | der Verlauf | die Verläufe | course or progression | Der Verlauf des Gesprächs war positiv. | The course of the conversation was positive. | noun | introduced |
+| V680 | im Laufe der Zeit | expression | over time | Im Laufe der Zeit wird es einfacher. | Over time, it becomes easier. | expression | introduced |
+| V681 | reibungslos | Adjektiv / Adverb | smoothly | Alles ist reibungslos verlaufen. | Everything went smoothly. | adverb_or_adjective | introduced |
+| V682 | wie erwartet | expression | as expected | Alles ist wie erwartet verlaufen. | Everything went as expected. | expression | introduced |
+| V683 | plötzlich | Adverb / adjective | suddenly | Plötzlich hat es angefangen zu regnen. | Suddenly it started to rain. | adverb_or_adjective | introduced |
+| V684 | hinein | directional adverb; colloquial rein | inwards or into (away from the speaker) | Geh bitte hinein! | Please go inside! | adverb | introduced |
+| V685 | herein | directional adverb; colloquial rein | in or inside (towards the speaker) | Komm bitte herein! | Please come in! | adverb | introduced |
+| V686 | hinaus | directional adverb; colloquial raus | out (away from the speaker) | Geh bitte hinaus! | Please go out! | adverb | introduced |
+| V687 | heraus | directional adverb; colloquial raus | out (towards the speaker) | Komm bitte heraus! | Please come out! | adverb | introduced |
+| V688 | auf einmal | expression | all of a sudden | Auf einmal war alles still. | Suddenly everything was silent. | expression | introduced |
+| V689 | unerwartet | adjective/adverb | unexpected | Er kam unerwartet zurück. | He came back unexpectedly. | adverb_or_adjective | introduced |
+| V690 | die Zulassung | die Zulassungen | admission or approval | Ich warte noch auf meine Zulassung zum Studium. | I am still waiting for my admission to study. | noun | introduced |
+| V691 | die Erlaubnis | die Erlaubnisse | permission | Ich brauche deine Erlaubnis. | I need your permission. | noun | introduced |
+| V692 | beziehungsweise (bzw.) | — | respectively or more precisely | Die Kinder sind fünf bzw. acht Jahre alt. | The children are five or eight years old. | conjunction_abbreviation | introduced |
+| V693 | beispielsweise (bspw.) | — | for example | Du kannst beispielsweise mit dem Bus fahren. | For example, you can take the bus. | adverb_abbreviation | introduced |
+| V694 | zum Beispiel (z. B.) | — | for example | Ich esse gern Obst, zum Beispiel Äpfel. | I like to eat fruit, for example, apples. | expression_abbreviation | introduced |
+| V695 | und so weiter (usw.) | — | and so on | Wir brauchen Brot, Milch, Käse usw. | We need bread, milk, cheese and so on. | expression_abbreviation | introduced |
+| V696 | das heißt (d. h.) | — | that is | Ich arbeite Teilzeit, d. h. nicht den ganzen Tag. | I work part-time, not all day. | expression_abbreviation | introduced |
+| V697 | gegebenenfalls (ggf.) | — | if applicable | Bitte bringen Sie gegebenenfalls weitere Unterlagen mit. | Please bring further documentation if necessary. | adverb_abbreviation | introduced |
+| V698 | das Fernweh | kein Plural | longing to travel | Wenn ich Reisevideos sehe, bekomme ich Fernweh. | When I watch travel videos, I get wanderlust. | noun | introduced |
+| V699 | die Vermutung | die Vermutungen | assumption or supposition | Das sind nur Vermutungen. | These are only guesses. | noun | introduced |
 | V700 | die Last | die Lasten | burden / load | Die Verantwortung wurde für ihn zur Last. | The responsibility became a burden for him. | noun | introduced |
 | V701 | der Segen | usually singular | blessing | Der Regen war ein Segen für die Pflanzen. | The rain was a blessing for the plants. | noun | introduced |
 | V702 | der Fluch | die Flüche | curse | Ständige Erreichbarkeit kann ein Fluch sein. | Being reachable all the time can be a curse. | noun | introduced |
@@ -720,4 +720,4 @@
 - For nouns, articles and available plural forms are shown; **die Unterlagen** is a plural noun.
 - Actual learner attempts, examples, original introduction evidence and correction history are retained in `progress.json`, `curriculum/grammar.md` and `days/`; an introduced or practicing entry is **not** automatically mastered.
 - New vocabulary should be appended as a new numbered row in this same table, rather than as a separate entry section.
-- **Permanent rule (2026-11-10, expanded): Every vocabulary row MUST include at least one natural, grammatically correct German example sentence in Example (German), AND its faithful Egyptian Arabic translation in Example translation (Egyptian Arabic).** Keep both in the same numbered row alongside the article, plural, meaning, type and status. For fixed phrases/salutations, a conventional complete standalone formula and matching translation are acceptable. Never leave either cell empty, even for bulk imports. Teaching examples and translations are references, not learner attempts or mastery.
+- **Permanent rule (2026-11-10, expanded): Every vocabulary row MUST include at least one natural, grammatically correct German example sentence in Example (German), AND its faithful English translation in Example translation (English).** Keep both in the same numbered row alongside the article, plural, meaning, type and status. For fixed phrases/salutations, a conventional complete standalone formula and matching translation are acceptable. Never leave either cell empty, even for bulk imports. Teaching examples and translations are references, not learner attempts or mastery.

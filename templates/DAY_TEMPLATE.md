@@ -58,7 +58,7 @@ Use stable IDs; update an existing result rather than duplicate it on retry. Nev
 - Target and essential communicative/comprehension goals:
 - Familiar verb/vocabulary IDs and grammar topic/mistake IDs:
 - New vocabulary actually introduced and reused:
-- Scenario / passage / Arabic prompts:
+- Scenario / passage / English prompts:
 - Listening source content, delivery modality, and whether transcript was visible before the answer:
 - Received response modality and whether original audio was actually assessed:
 - Status: active / paused / completed.
@@ -69,7 +69,7 @@ Use stable IDs; update an existing result rather than duplicate it on retry. Nev
 | Attempt / exercise ID | Learner response | Dimension | Result | Hints / replays / model shown | Correction and observed evidence |
 | --- | --- | --- | --- | --- | --- |
 
-Dimensions: comprehension, German production, grammar, vocabulary, pronunciation, fluency, or turn-taking as relevant. Results: independent_correct / correct_with_support / needs_retry / not_assessed. A transcript cannot supply pronunciation evidence; a silent text cannot supply listening evidence. An Arabic comprehension answer and an assisted German answer have separate results.
+Dimensions: comprehension, German production, grammar, vocabulary, pronunciation, fluency, or turn-taking as relevant. Results: independent_correct / correct_with_support / needs_retry / not_assessed. A transcript cannot supply pronunciation evidence; a silent text cannot supply listening evidence. An English comprehension answer and an assisted German answer have separate results.
 
 - Fresh transfer check after correcting:
 - Mode-specific status/trend and evidence-linked reason:

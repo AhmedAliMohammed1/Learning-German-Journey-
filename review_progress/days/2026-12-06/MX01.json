@@ -8,7 +8,7 @@
   "prompts": [
     {
       "exercise_id": "2026-12-06-S01-MX01-E01",
-      "prompt_ar": "يمسح بإيده بحنان على حيوان",
+      "prompt_en": "He's been wiped with his hands on an animal.",
       "item_id": 282,
       "reference": {
         "infinitive": "streicheln",
@@ -41,7 +41,7 @@
     },
     {
       "exercise_id": "2026-12-06-S01-MX01-E02",
-      "prompt_ar": "لو كنت مكانك، كنت هكلم الزميل اللي بشتغل معاه علشان أطلب منه يساعدني في الموضوع ده.",
+      "prompt_en": "If I were in your place, I would talk to the colleague I work with to ask him to help me with this.",
       "reference": {
         "sentence": "Wenn ich an deiner Stelle wäre, würde ich mit dem Kollegen sprechen, mit dem ich zusammenarbeite, um ihn zu bitten, mir dabei zu helfen."
       },
@@ -84,7 +84,7 @@
     },
     {
       "exercise_id": "2026-12-06-S01-MX01-E03",
-      "prompt_ar": "شباك بيع التذاكر في المحطة",
+      "prompt_en": "Ticket sales nets at the station.",
       "item_id": "V126",
       "reference": {
         "german": "der Schalter",
@@ -121,7 +121,7 @@
     },
     {
       "exercise_id": "2026-12-06-S01-MX01-E04",
-      "prompt_ar": "يكبر ويتربّى في مكان خلال طفولته",
+      "prompt_en": "grow up",
       "item_id": 341,
       "reference": {
         "infinitive": "aufwachsen",
@@ -153,7 +153,7 @@
     },
     {
       "exercise_id": "2026-12-06-S01-MX01-E05",
-      "prompt_ar": "مع إن التقرير لازم يتراجع النهارده، أنا لسه مش عارف إحنا بنتكلم عن إيه في الاجتماع.",
+      "prompt_en": "Although the report needs to be reviewed today, I still do not know what we are talking about in the meeting.",
       "reference": {
         "sentence": "Obwohl der Bericht heute überprüft werden muss, weiß ich immer noch nicht, worüber wir in der Besprechung sprechen."
       },
@@ -191,7 +191,7 @@
     },
     {
       "exercise_id": "2026-12-06-S01-MX01-E06",
-      "prompt_ar": "العين، عضو النظر",
+      "prompt_en": "Eye, look-ahead.",
       "item_id": "V350",
       "reference": {
         "german": "das Auge",

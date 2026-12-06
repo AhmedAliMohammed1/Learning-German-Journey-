@@ -9,7 +9,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR20-E01",
       "item_id": 35,
-      "prompt_ar": "يُسمح له بعمل حاجة (فعل مساعد)",
+      "prompt_en": "He's allowed to do something (Auxiliary)",
       "reference": {
         "infinitive": "dürfen",
         "perfekt": "hat gedurft; with another infinitive: hat ... dürfen"
@@ -44,7 +44,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR20-E02",
       "item_id": 84,
-      "prompt_ar": "يحجز فندق أو تذكرة",
+      "prompt_en": "He bookes a hotel or a ticket.",
       "reference": {
         "infinitive": "buchen",
         "perfekt": "hat gebucht"
@@ -79,7 +79,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR20-E03",
       "item_id": 50,
-      "prompt_ar": "يكون واقف بالفعل",
+      "prompt_en": "He's already standing.",
       "reference": {
         "infinitive": "stehen",
         "perfekt": "hat gestanden"
@@ -114,7 +114,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR20-E04",
       "item_id": 96,
-      "prompt_ar": "يشارك في كورس أو اجتماع (فعل مع an)",
+      "prompt_en": "Participating in Curse or a meeting (He did an)",
       "reference": {
         "infinitive": "teilnehmen",
         "perfekt": "hat teilgenommen"
@@ -124,7 +124,7 @@
       ],
       "status": "graded",
       "kind": "first_pass",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-12-01",
       "hint_used": false,
       "results": {
@@ -149,7 +149,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR20-E05",
       "item_id": 59,
-      "prompt_ar": "ينتظر",
+      "prompt_en": "wait",
       "reference": {
         "infinitive": "warten",
         "perfekt": "hat gewartet"
@@ -184,7 +184,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR20-E06",
       "item_id": 170,
-      "prompt_ar": "يخلط حاجتين مع بعض",
+      "prompt_en": "He mixes two needs together.",
       "reference": {
         "infinitive": "mischen",
         "perfekt": "hat gemischt"
@@ -219,7 +219,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR20-E07",
       "item_id": 204,
-      "prompt_ar": "يعني / يكون معناه",
+      "prompt_en": "Meaning / It means...",
       "reference": {
         "infinitive": "bedeuten",
         "perfekt": "hat bedeutet"
@@ -254,7 +254,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR20-E08",
       "item_id": 179,
-      "prompt_ar": "يغلبه النوم / يبدأ ينام",
+      "prompt_en": "He's more sleepy / Starts sleeping.",
       "reference": {
         "infinitive": "einschlafen",
         "perfekt": "ist eingeschlafen"
@@ -289,7 +289,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR20-E09",
       "item_id": 297,
-      "prompt_ar": "يتزوج",
+      "prompt_en": "Married.",
       "reference": {
         "infinitive": "heiraten",
         "perfekt": "hat geheiratet"
@@ -324,7 +324,7 @@
     {
       "exercise_id": "2026-12-01-S01-CR20-E10",
       "item_id": 275,
-      "prompt_ar": "يكون عالق أو محشور ومش قادر يكمل (زي في الزحمة)",
+      "prompt_en": "It's stuck, it's stuck, it's stuck, it's stuck, it's stuck, it's stuck (Like in traffic)",
       "reference": {
         "infinitive": "feststecken",
         "perfekt": "hat festgesteckt"

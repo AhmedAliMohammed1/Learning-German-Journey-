@@ -9,7 +9,7 @@
   "prompts": [
     {
       "exercise_id": "GR02-extra-01",
-      "prompt_ar": "أنا أعتقد إن من المهم إني أبدأ أذاكر بانتظام وأكرر الكلمات اللي نسيتها علشان أقدر أحسّن لغتي الألمانية.",
+      "prompt_en": "I think it's important that I start to study regularly and repeat the words I've forgotten to appreciate my German language.",
       "reference_de": "Ich glaube, dass es wichtig ist, regelmäßig zu lernen und die Wörter, die ich vergessen habe, zu wiederholen, um mein Deutsch verbessern zu können.",
       "verb_ids": [
         25,
@@ -55,7 +55,7 @@
     },
     {
       "exercise_id": "GR02-extra-02",
-      "prompt_ar": "المدرس قال إننا لازم نحضّر للامتحان ونقرأ النصوص ونحاول نفهمها قبل ما نجاوب على الأسئلة.",
+      "prompt_en": "The teacher said we need to prepare for the exam, read the texts and try to understand them before we answer the questions.",
       "reference_de": "Der Lehrer hat gesagt, dass wir uns auf die Prüfung vorbereiten, die Texte lesen und versuchen müssen, sie zu verstehen, bevor wir die Fragen beantworten.",
       "verb_ids": [
         61,
@@ -97,7 +97,7 @@
     },
     {
       "exercise_id": "GR02-extra-03",
-      "prompt_ar": "أخويا وعدني إنه هيتصل بيا علشان يساعدني أملأ الاستمارة وأوقّعها وأسلّمها في المعاد.",
+      "prompt_en": "My brother promised me he'd call me to help me fill out the form, sign it and deliver it back.",
       "reference_de": "Mein Bruder hat mir versprochen, mich anzurufen, um mir zu helfen, das Formular auszufüllen, zu unterschreiben und pünktlich abzugeben.",
       "verb_ids": [
         126,
@@ -141,7 +141,7 @@
     },
     {
       "exercise_id": "GR02-extra-04",
-      "prompt_ar": "أنا قررت أصحى بدري وأستحمى وأفطر علشان أروح الشغل في المعاد وأتجنب إني أفوّت القطر.",
+      "prompt_en": "I've decided to wake up with a pry, bathe and breakfast to get back to work and avoid missing the train.",
       "reference_de": "Ich habe mich entschieden, früh aufzustehen, zu duschen und zu frühstücken, um pünktlich zur Arbeit zu gehen und zu vermeiden, den Zug zu verpassen.",
       "verb_ids": [
         107,
@@ -182,7 +182,7 @@
           {
             "target": "aufstehen",
             "answer": "aufwachen",
-            "note": "Valid for Arabic أصحى; aufstehen means get out of bed; no canonical recall claim."
+            "note": "Valid for Arabic Wake up; aufstehen means get out of bed; no canonical recall claim."
           }
         ],
         "hint_used": true,
@@ -193,7 +193,7 @@
     },
     {
       "exercise_id": "GR02-extra-05",
-      "prompt_ar": "أنا بحاول أوفّر فلوس وأتجنب إني أصرف كتير علشان أقدر أستأجر شقة وأنتقل لمدينة تانية وأعيش هناك.",
+      "prompt_en": "I'm trying to save money and avoid spending so much to appreciate renting an apartment and moving to Tanya and living there.",
       "reference_de": "Ich versuche, Geld zu sparen und zu vermeiden, zu viel auszugeben, um eine Wohnung mieten, in eine andere Stadt umziehen und dort leben zu können.",
       "verb_ids": [
         122,
@@ -239,7 +239,7 @@
     },
     {
       "exercise_id": "GR02-extra-06",
-      "prompt_ar": "لازم أطفي الموبايل وأقفل الباب وأركز علشان أقدر أخلص الواجب وأراجع الكلمات اللي اتعلمتها.",
+      "prompt_en": "I have to take the swings and lock the door and focus to appreciate the devotion of duty and review the words I learned.",
       "reference_de": "Ich muss das Handy ausschalten, die Tür schließen und mich konzentrieren, um die Hausaufgaben erledigen und die Wörter, die ich gelernt habe, wiederholen zu können.",
       "verb_ids": [
         33,
@@ -290,7 +290,7 @@
     },
     {
       "exercise_id": "GR02-extra-07",
-      "prompt_ar": "أنا خايف إن المعاد يتلغى، ولذلك قررت أتصل بالموظف وأسأله إذا كان ممكن يقدم المعاد علشان أقدر أسلّم المستندات وأقدّم الطلب.",
+      "prompt_en": "I'm afraid the return is canceled, so I decided to call the staff member and ask him if he could make the return so that I could appreciate the handover of the documents and file the request.",
       "reference_de": "Ich befürchte, dass der Termin abgesagt wird, deshalb habe ich mich entschieden, den Sachbearbeiter anzurufen und ihn zu fragen, ob er den Termin vorziehen kann, um die Unterlagen abzugeben und den Antrag zu stellen.",
       "verb_ids": [
         365,
@@ -347,7 +347,7 @@
     },
     {
       "exercise_id": "GR02-extra-08",
-      "prompt_ar": "أنا شايف إن من الضروري إننا نقارن الاقتراحات ونختار أفضل حل ونناقش القرار علشان نتجنب المشاكل ونقدر نوصل لهدفنا.",
+      "prompt_en": "I'm a chef, if it's necessary that we compare the proposals, choose the best solution, discuss the decision to avoid problems and appreciate the achievement of our goal.",
       "reference_de": "Ich finde, dass es notwendig ist, die Vorschläge zu vergleichen, die beste Lösung auszuwählen und die Entscheidung zu besprechen, um Probleme zu vermeiden und unser Ziel erreichen zu können.",
       "verb_ids": [
         27,
@@ -400,7 +400,7 @@
     },
     {
       "exercise_id": "GR02-extra-09",
-      "prompt_ar": "صاحبي شجعني إني مستسلمش وأحاول أتغلب على الصعوبات وأشارك في الدرس علشان أتعلم أتكلم ألماني وأفهم الناس بشكل أفضل.",
+      "prompt_en": "My friend encouraged me that I'm a quitter, and I'm trying to overcome the difficulties and share your lesson to learn German talk and to understand people better.",
       "reference_de": "Mein Freund hat mich ermutigt, nicht aufzugeben, zu versuchen, die Schwierigkeiten zu überwinden, und am Unterricht teilzunehmen, um Deutsch sprechen zu lernen und die Menschen besser zu verstehen.",
       "verb_ids": [
         382,
@@ -457,7 +457,7 @@
     },
     {
       "exercise_id": "GR02-extra-10",
-      "prompt_ar": "أنا أتمنى إنك متنساش تجهز المستندات وتراجع البيانات وتحفظ الملف وتبعتهولي علشان أقدر أفتحه وأراجعه قبل ما أطبعه.",
+      "prompt_en": "I hope you're a negotiator, processing documents, retracting data, keeping the file, and I followed it up so that I can open it and review it before I print it.",
       "reference_de": "Ich hoffe, dass du nicht vergisst, die Unterlagen vorzubereiten, die Daten zu prüfen, die Datei zu speichern und sie mir zu schicken, damit ich sie öffnen und bearbeiten kann, bevor ich sie drucke.",
       "verb_ids": [
         109,

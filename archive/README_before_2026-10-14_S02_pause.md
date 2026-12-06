@@ -9,7 +9,7 @@ Latest state **2026-10-14**: day open, active session **2026-10-14-S02**, new ve
 | Documented sessions | 33 |
 | Next unanswered | 2026-10-14-S02-E10 |
 
-Mixed-tense prompt: **أخويا قبل الاقتراح امبارح، وبعد كده اعتذر لزميله عن التأخير.** No German exercise model before answer.
+Mixed-tense prompt: **My brother accepted the suggestion yesterday and then apologized to his colleague for being late.** No German exercise model before answer.
 
 New V173 der Vorschlag / die Vorschläge; V174 das Problem / die Probleme. S01 paused, E06 preserved; all older pending exercises and retests retained. No oral assessment inferred.
 

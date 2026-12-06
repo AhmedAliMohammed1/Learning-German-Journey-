@@ -8,7 +8,7 @@
   "prompts": [
     {
       "exercise_id": "2026-12-01-S01-GR04-E01",
-      "prompt_ar": "دي الموظفة اللي اتكلمت معاها امبارح.",
+      "prompt_en": "This is the case officer I spoke to yesterday.",
       "reference": {
         "sentence": "Das ist die Sachbearbeiterin, mit der ich gestern gesprochen habe."
       },
@@ -43,7 +43,7 @@
     },
     {
       "exercise_id": "2026-12-01-S01-GR04-E02",
-      "prompt_ar": "ده التقرير اللي المدير طلبه مني.",
+      "prompt_en": "This is the report the boss asked me for.",
       "reference": {
         "sentence": "Das ist der Bericht, um den mich der Chef gebeten hat."
       },
@@ -78,7 +78,7 @@
     },
     {
       "exercise_id": "2026-12-01-S01-GR04-E03",
-      "prompt_ar": "أنا أعرف الطلاب اللي شاركت معاهم في الاجتماع.",
+      "prompt_en": "I know the students with whom I attended the meeting.",
       "reference": {
         "sentence": "Ich kenne die Studenten, mit denen ich an der Besprechung teilgenommen habe."
       },
@@ -113,7 +113,7 @@
     },
     {
       "exercise_id": "2026-12-01-S01-GR04-E04",
-      "prompt_ar": "أنا مستني الرد اللي اتكلمنا عنه امبارح، وبحاول أخلص الشغل قبل ما المدير يتصل بيا.",
+      "prompt_en": "I wait for the answer we talked about yesterday and try to get the job done before the boss calls me.",
       "reference": {
         "sentence": "Ich warte auf die Antwort, über die wir gestern gesprochen haben, und versuche, die Arbeit zu erledigen, bevor der Chef mich anruft."
       },
@@ -148,7 +148,7 @@
     },
     {
       "exercise_id": "2026-12-01-S01-GR04-E05",
-      "prompt_ar": "أنا قررت أساعد زميلي اللي اشتغلت معاه الأسبوع اللي فات، علشان يقدر يقدم الطلب اللي الموظفة طلبته منه، من غير ما يضطر يأجل الموعد.",
+      "prompt_en": "I have decided to help my colleague, with whom I worked last week, so that he can submit the request that the clerk asked for without having to postpone the date.",
       "reference": {
         "sentence": "Ich habe mich entschieden, meinem Kollegen zu helfen, mit dem ich letzte Woche gearbeitet habe, damit er den Antrag einreichen kann, um den ihn die Sachbearbeiterin gebeten hat, ohne den Termin verschieben zu müssen."
       },

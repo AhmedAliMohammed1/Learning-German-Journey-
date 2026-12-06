@@ -13,6 +13,6 @@ Latest E04: `Mein Bruder hat gestern die Zwiebel gebraten, danach hat er sie sei
 
 Latest E05: `Ich mische die Milch mit Kaffee, und der Kaffee schmickt meinen Bruder ` -> `Ich mische die Milch mit Kaffee, und der Kaffee schmeckt meinem Bruder gut.`. First clause correct; mass-noun mit Kaffee without article valid, dem not required. Near-model prior instruction for mixing clause remains supported. Second clause correct der Kaffee as subject and und subject-first order, but schmickt -> schmeckt and meinen Bruder -> meinem Bruder (Dativ experiencer). gut added for explicit tastes good; schmeckt meinem Bruder alone can idiomatically mean he likes its taste, so no mandatory missing-gut error. No audio/full exercise model; independent second-clause attempt, no global mastery.
 
-Exact pending 2026-10-20-S02-E06 (Perfekt): «أختي خبزت امبارح، والأكل كانت ريحته حلوة.». No model/answer.172/176 still unassessed;170/175 now practicing. All earlier pending preserved.
+Exact pending 2026-10-20-S02-E06 (Perfekt): «My sister baked yesterday, and the food was his sweet comfort.». No model/answer.172/176 still unassessed;170/175 now practicing. All earlier pending preserved.
 
-PriorS01/ohne activity paused, old2026-10-20-S01-E02 «أنا ببعت الرسالة من غير ما أضيف المرفق.» unchanged. All older12 recall retries/122 Perfekt forms, pending sentences and queues preserved. No audio/mastery changes. Earlier dashboard archived.
+PriorS01/ohne activity paused, old2026-10-20-S01-E02 «I sold the letter without adding the facility.» unchanged. All older12 recall retries/122 Perfekt forms, pending sentences and queues preserved. No audio/mastery changes. Earlier dashboard archived.

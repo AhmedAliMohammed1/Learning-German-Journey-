@@ -11,7 +11,7 @@
     {
       "exercise_id": "2026-11-07-S01-E21",
       "verb_id": 17,
-      "prompt_ar": "يساعد حد",
+      "prompt_en": "Help someone.",
       "answer": "helfen",
       "target": "helfen",
       "outcome": "independent_correct",
@@ -20,7 +20,7 @@
     {
       "exercise_id": "2026-11-07-S01-E22",
       "verb_id": 111,
-      "prompt_ar": "يقدّم طلب رسمي على حاجة، زي فيزا",
+      "prompt_en": "He's making a formal request for something, like a viza.",
       "answer": "beantragen",
       "target": "beantragen",
       "outcome": "independent_correct",
@@ -29,7 +29,7 @@
     {
       "exercise_id": "2026-11-07-S01-E23",
       "verb_id": 178,
-      "prompt_ar": "يصحى من النوم",
+      "prompt_en": "wake up",
       "answer": "aufstehen",
       "target": "aufwachen",
       "outcome": "needs_lexical_retry",
@@ -38,7 +38,7 @@
     {
       "exercise_id": "2026-11-07-S01-E24",
       "verb_id": 42,
-      "prompt_ar": "يبيع حاجة",
+      "prompt_en": "He sells something.",
       "answer": "verkaufen",
       "target": "verkaufen",
       "outcome": "independent_correct",
@@ -47,7 +47,7 @@
     {
       "exercise_id": "2026-11-07-S01-E25",
       "verb_id": 155,
-      "prompt_ar": "يشتكي من مشكلة",
+      "prompt_en": "He complains about a problem.",
       "answer": "sich beschweren",
       "target": "sich beschweren",
       "outcome": "independent_correct",
@@ -56,7 +56,7 @@
     {
       "exercise_id": "2026-11-07-S01-E26",
       "verb_id": 62,
-      "prompt_ar": "يحكي أو يروي حاجة لحد",
+      "prompt_en": "He tells or tells something.",
       "answer": "erzälen",
       "target": "erzählen",
       "outcome": "needs_spelling_retry",
@@ -65,7 +65,7 @@
     {
       "exercise_id": "2026-11-07-S01-E27",
       "verb_id": 133,
-      "prompt_ar": "ينزّل ملف من الإنترنت",
+      "prompt_en": "download",
       "answer": "herunterladen",
       "target": "herunterladen",
       "outcome": "independent_correct",
@@ -74,7 +74,7 @@
     {
       "exercise_id": "2026-11-07-S01-E28",
       "verb_id": 205,
-      "prompt_ar": "يفرح أو يتطلع لحاجة بحماس",
+      "prompt_en": "He's happy or looking forward to a need of enthusiasm.",
       "answer": "sich freuen",
       "target": "sich freuen",
       "outcome": "independent_correct",
@@ -83,7 +83,7 @@
     {
       "exercise_id": "2026-11-07-S01-E29",
       "verb_id": 252,
-      "prompt_ar": "يوزن حاجة أو يعرف وزنها",
+      "prompt_en": "Weighs something or knows how much it is.",
       "answer": "wiegen",
       "target": "wiegen",
       "outcome": "independent_correct",
@@ -92,7 +92,7 @@
     {
       "exercise_id": "2026-11-07-S01-E30",
       "verb_id": 89,
-      "prompt_ar": "يحدد موعد أو يتفق عليه",
+      "prompt_en": "To be determined or agreed upon",
       "answer": "vereinbaren",
       "target": "vereinbaren",
       "outcome": "independent_correct",

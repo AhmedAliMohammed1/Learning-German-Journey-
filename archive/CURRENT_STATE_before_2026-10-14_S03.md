@@ -4,7 +4,7 @@
 
 ## Exact continuation on selection
 **2026-10-14-S02-E10**, Perfekt, unanswered:
-> أخويا قبل الاقتراح امبارح، وبعد كده اعتذر لزميله عن التأخير.
+> My brother accepted the suggestion yesterday and then apologized to his colleague for being late.
 
 S02 E01–E09 answered and corrected, original spacing preserved in JSON. No fully correct whole sentence yet; positive verb/case/order dimensions must remain separate from complete translation accuracy. New verbs **148–157** all practicing, not mastered. Counts **157 verbs / 174 vocabulary / 33 documented sessions**.
 
@@ -12,7 +12,7 @@ S02 E01–E09 answered and corrected, original spacing preserved in JSON. No ful
 - Correct forms: bietet ... an, hat abgelehnt, stimme ... zu, hat widersprochen, hat zugestimmt, bespricht, hat besprochen, reflexive hat sich beschwert/entschuldigt, lösen kann and hat gelöst.
 - Unresolved: angenommen spelling, angeboten, schlägt ... vor/vorgeschlagen; besprechen den Vorschlag mit ihm; singular Dativ with zustimmen/widersprechen; über issue, bei person/für reason. Fresh recipient Dat successes and Hilfe repair also saved; do not report broad regression.
 - V173 der Vorschlag practicing: lexical retrieval often correct, article/case errors separate. V174 das Problem practicing. No mastery estimates.
-- Prior **2026-10-14-S01-E06** remains unanswered: «علشان أخويا يقدر يقرأ دليل التعليمات، أختي طبعت نسخة امبارح.» S01 damit practicing with three independent full successes in five attempts; supported E03 and schläft correction retained.
+- Prior **2026-10-14-S01-E06** remains unanswered: «My sister printed a copy yesterday so my brother could read the instruction manual.» S01 damit practicing with three independent full successes in five attempts; supported E03 and schläft correction retained.
 - Oct13 day still open; S02-E05 and S01-E03 and all older pending exercises preserved. No historical day closed by this pause.
 - Dated retests due 2026-10-15 and older due queue retained. Skill modes unchanged by text evidence; no audio assessed.
 

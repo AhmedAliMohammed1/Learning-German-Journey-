@@ -4,12 +4,12 @@
   "date": "2026-11-28",
   "mode": "isolated_recall",
   "status": "graded",
-  "instructions": "Arabic to German; infinitive and full Perfekt (auxiliary + participle). If unknown write مش فاكر. Score separately.",
+  "instructions": "Arabic to German; infinitive and full Perfekt (auxiliary + participle). If unknown write I don't remember. Score separately.",
   "prompts": [
     {
       "exercise_id": "2026-11-28-S01-CR03-E01",
       "item_id": 214,
-      "prompt_ar": "يفضّي مكان أو جهاز من اللي جواه (زي غسالة الأطباق)",
+      "prompt_en": "empty or unload (Like dishwasher)",
       "reference": {
         "infinitive": "ausräumen",
         "perfekt": "hat ausgeräumt"
@@ -45,7 +45,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR03-E02",
       "item_id": 34,
-      "prompt_ar": "ينبغي / من المفترض أن يعمل حاجة (فعل مساعد)",
+      "prompt_en": "It should be / Something's supposed to work (Auxiliary)",
       "reference": {
         "infinitive": "sollen",
         "perfekt": "hat gesollt; with another infinitive: hat ... sollen"
@@ -81,7 +81,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR03-E03",
       "item_id": 288,
-      "prompt_ar": "يتعرف على شخص لأول مرة",
+      "prompt_en": "get to know",
       "reference": {
         "infinitive": "kennenlernen",
         "perfekt": "hat kennengelernt"
@@ -116,7 +116,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR03-E04",
       "item_id": 350,
-      "prompt_ar": "يلمس أو يمسك حاجة بإيده",
+      "prompt_en": "He touches or holds something with his own hands.",
       "reference": {
         "infinitive": "anfassen",
         "perfekt": "hat angefasst"
@@ -127,7 +127,7 @@
       ],
       "kind": "first_pass",
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "results": {
@@ -152,7 +152,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR03-E05",
       "item_id": 363,
-      "prompt_ar": "يكون لابس حاجة بالفعل، مش فعل ارتداء اللبس نفسه",
+      "prompt_en": "It's already nothing. He didn't wear the same.",
       "reference": {
         "infinitive": "anhaben",
         "perfekt": "hat angehabt"
@@ -163,7 +163,7 @@
       ],
       "kind": "first_pass",
       "status": "graded",
-      "learner_answer_raw": "مش فاكر",
+      "learner_answer_raw": "I don't remember",
       "assessment_date": "2026-11-28",
       "hint_used": false,
       "results": {
@@ -188,7 +188,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR03-E06",
       "item_id": 3,
-      "prompt_ar": "يعمل / يفعل",
+      "prompt_en": "work / He does.",
       "reference": {
         "infinitive": "machen",
         "perfekt": "hat gemacht"
@@ -223,7 +223,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR03-E07",
       "item_id": 4,
-      "prompt_ar": "يذهب / يروح",
+      "prompt_en": "go / Spirit.",
       "reference": {
         "infinitive": "gehen",
         "perfekt": "ist gegangen"
@@ -259,7 +259,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR03-E08",
       "item_id": 180,
-      "prompt_ar": "يصحّي حد تاني من النوم",
+      "prompt_en": "Somebody wakes up a second from sleep.",
       "reference": {
         "infinitive": "aufwecken",
         "perfekt": "hat aufgeweckt"
@@ -295,7 +295,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR03-E09",
       "item_id": 54,
-      "prompt_ar": "يُجلس شخصًا / يخليه يقعد على كرسي",
+      "prompt_en": "He sits down / Let him fall in a chair.",
       "reference": {
         "infinitive": "setzen",
         "perfekt": "hat gesetzt"
@@ -331,7 +331,7 @@
     {
       "exercise_id": "2026-11-28-S01-CR03-E10",
       "item_id": 72,
-      "prompt_ar": "يستحم بالدش",
+      "prompt_en": "He showers with showers.",
       "reference": {
         "infinitive": "duschen",
         "perfekt": "hat geduscht"

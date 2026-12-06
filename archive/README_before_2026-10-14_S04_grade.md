@@ -4,7 +4,7 @@ Latest 2026-10-14: day open, active **2026-10-14-S04** isolated verb recall, exp
 
 Counts **157 verbs / 175 vocabulary / 35 documented sessions**; not mastery counts.
 
-Next **2026-10-14-S04-E01**: **يلغي موعد.** German infinitive only; do not reveal target before answer. Preserve older sentences and full-recall coverage.
+Next **2026-10-14-S04-E01**: **It cancels an appointment.** German infinitive only; do not reveal target before answer. Preserve older sentences and full-recall coverage.
 
 [START_HERE.md](START_HERE.md), [CURRENT_STATE.md](CURRENT_STATE.md), [progress.json](progress.json), [day log](days/2026-10-14.md). New review saved locally; remote sync pending.
 

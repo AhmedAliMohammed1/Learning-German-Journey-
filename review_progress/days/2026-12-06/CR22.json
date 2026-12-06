@@ -9,7 +9,7 @@
     {
       "exercise_id": "2026-12-06-S03-CR22-E01",
       "item_id": 354,
-      "prompt_ar": "to thunder, as when thunder rumbles",
+      "prompt_en": "to thunder, as when thunder rumbles",
       "reference": {
         "infinitive": "donnern",
         "perfekt": "hat gedonnert"
@@ -23,7 +23,7 @@
     {
       "exercise_id": "2026-12-06-S03-CR22-E02",
       "item_id": 178,
-      "prompt_ar": "to wake up while still in bed",
+      "prompt_en": "to wake up while still in bed",
       "reference": {
         "infinitive": "aufwachen",
         "perfekt": "ist aufgewacht"
@@ -37,7 +37,7 @@
     {
       "exercise_id": "2026-12-06-S03-CR22-E03",
       "item_id": 2,
-      "prompt_ar": "to have or own something",
+      "prompt_en": "to have or own something",
       "reference": {
         "infinitive": "haben",
         "perfekt": "hat gehabt"
@@ -51,7 +51,7 @@
     {
       "exercise_id": "2026-12-06-S03-CR22-E04",
       "item_id": 7,
-      "prompt_ar": "to stay in the same place",
+      "prompt_en": "to stay in the same place",
       "reference": {
         "infinitive": "bleiben",
         "perfekt": "ist geblieben"
@@ -65,7 +65,7 @@
     {
       "exercise_id": "2026-12-06-S03-CR22-E05",
       "item_id": 325,
-      "prompt_ar": "to ride a horse",
+      "prompt_en": "to ride a horse",
       "reference": {
         "infinitive": "reiten",
         "perfekt": "ist geritten; hat geritten also possible depending on usage"
@@ -79,7 +79,7 @@
     {
       "exercise_id": "2026-12-06-S03-CR22-E06",
       "item_id": 252,
-      "prompt_ar": "to weigh a certain amount, as when a suitcase weighs ten kilos",
+      "prompt_en": "to weigh a certain amount, as when a suitcase weighs ten kilos",
       "reference": {
         "infinitive": "wiegen",
         "perfekt": "hat gewogen"
@@ -93,7 +93,7 @@
     {
       "exercise_id": "2026-12-06-S03-CR22-E07",
       "item_id": 221,
-      "prompt_ar": "to leave something somewhere, such as your phone at home",
+      "prompt_en": "to leave something somewhere, such as your phone at home",
       "reference": {
         "infinitive": "lassen",
         "perfekt": "hat gelassen"
@@ -107,7 +107,7 @@
     {
       "exercise_id": "2026-12-06-S03-CR22-E08",
       "item_id": 291,
-      "prompt_ar": "to sail a boat",
+      "prompt_en": "to sail a boat",
       "reference": {
         "infinitive": "segeln",
         "perfekt": "ist gesegelt; hat gesegelt possible with activity focus"
@@ -121,7 +121,7 @@
     {
       "exercise_id": "2026-12-06-S03-CR22-E09",
       "item_id": 322,
-      "prompt_ar": "to hate someone or something intensely",
+      "prompt_en": "to hate someone or something intensely",
       "reference": {
         "infinitive": "hassen",
         "perfekt": "hat gehasst"
@@ -135,7 +135,7 @@
     {
       "exercise_id": "2026-12-06-S03-CR22-E10",
       "item_id": 209,
-      "prompt_ar": "to try on clothes or shoes to check the fit",
+      "prompt_en": "to try on clothes or shoes to check the fit",
       "reference": {
         "infinitive": "anprobieren",
         "perfekt": "hat anprobiert"
