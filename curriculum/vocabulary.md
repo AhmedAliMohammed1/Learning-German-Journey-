@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**711 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**712 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -717,6 +717,7 @@
 | V709 | das Brett | die Bretter | board / plank | Die Schlüssel hängen an einem Brett neben der Tür. | The keys are hanging on a board next to the door. | noun | introduced |
 | V710 | das Haustier | die Haustiere | pet | Hast du Haustiere? | Do you have any pets? | noun | introduced |
 | V711 | die Herkunft | usually singular | origin / background | Die Herkunft der Waren steht auf dem Etikett. | The label shows where the goods come from. | noun | introduced |
+| V712 | sogar | — | even (emphasizes something unexpected) | Er arbeitet sogar am Sonntag. | He even works on Sundays. | focus particle | introduced |
 
 ## Learning notes
 
