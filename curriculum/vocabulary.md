@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**710 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**711 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -716,6 +716,7 @@
 | V708 | einverstanden | mit + Dativ einverstanden sein | in agreement / willing to accept | Ich bin mit deinem Vorschlag einverstanden. | I agree with your suggestion. | adjective | introduced |
 | V709 | das Brett | die Bretter | board / plank | Die Schlüssel hängen an einem Brett neben der Tür. | The keys are hanging on a board next to the door. | noun | introduced |
 | V710 | das Haustier | die Haustiere | pet | Hast du Haustiere? | Do you have any pets? | noun | introduced |
+| V711 | die Herkunft | usually singular | origin / background | Die Herkunft der Waren steht auf dem Etikett. | The label shows where the goods come from. | noun | introduced |
 
 ## Learning notes
 
