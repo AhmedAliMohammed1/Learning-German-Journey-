@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**702 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**705 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -708,6 +708,9 @@
 | V700 | die Last | die Lasten | burden / load | Die Verantwortung wurde für ihn zur Last. | The responsibility became a burden for him. | noun | introduced |
 | V701 | der Segen | usually singular | blessing | Der Regen war ein Segen für die Pflanzen. | The rain was a blessing for the plants. | noun | introduced |
 | V702 | der Fluch | die Flüche | curse | Ständige Erreichbarkeit kann ein Fluch sein. | Being reachable all the time can be a curse. | noun | introduced |
+| V703 | Lust oder Last? | — | Pleasure or burden? | Ist Gartenarbeit für dich Lust oder Last? | Is gardening a pleasure or a burden for you? | expression | introduced |
+| V704 | Segen oder Fluch? | — | Blessing or curse? | Ist das Internet für dich ein Segen oder ein Fluch? | Is the internet a blessing or a curse for you? | expression | introduced |
+| V705 | Vorteil oder Nachteil? | — | Advantage or disadvantage? | Ist das für dich ein Vorteil oder ein Nachteil? | Is that an advantage or a disadvantage for you? | expression | introduced |
 
 ## Learning notes
 
