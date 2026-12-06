@@ -1229,9 +1229,12 @@
     {
       "topic": "Relativsätze",
       "date": "2026-12-06",
-      "status": "comprehensive_explanation_pending",
+      "status": "taught_practice_pending",
       "reference": "curriculum/grammar.md",
-      "prior_evidence_preserved": true
+      "prior_evidence_preserved": true,
+      "pdf_prepared_for_chat": "German_Relativsaetze_A-Z_Arabic.pdf",
+      "independent_attempts": 0,
+      "translation_reference_exercises": 15
     }
   ]
 }
