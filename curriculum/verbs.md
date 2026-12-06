@@ -1,4 +1,4 @@
-# Verb curriculum — 421 introduced verbs
+# Verb curriculum — 427 introduced verbs
 
 There is **no fixed final verb target**. This is one open-ended verb inventory. Every future new verb gets the next sequential ID.
 
@@ -486,3 +486,9 @@ All 137 verbs that existed as of 2026-10-09 have a Präsens reference, a Perfekt
 -165 nachfragen Perfekt/context now practicing with first actual correct attempt, not mastered;64 schicken form/Dat recipient correct. Präsens165 unassessed. Other9 new verbs unassessed. No isolated recall or oral promotion.
 | 420 | sicherstellen | يتأكد من / يضمن | ich stelle sicher; er stellt sicher | hat sichergestellt | Ich möchte sicherstellen, dass alles richtig ist. | introduced | Separable; zu: sicherzustellen; Präteritum stellte sicher. Example Arabic: أنا عايز أتأكد إن كل حاجة صح. Deferred from comprehensive review snapshot. |
 | 421 | sich vergewissern | يتأكد بنفسه من حاجة | ich vergewissere mich; er vergewissert sich | hat sich vergewissert | Ich vergewissere mich, dass die Tür geschlossen ist. | introduced | Reflexive; sich einer Sache vergewissern (Genitiv) or dass clause. Example Arabic: أنا بتأكد بنفسي إن الباب مقفول. Deferred from comprehensive review snapshot. |
+| 422 | sich beklagen | يشتكي / يتذمر | ich beklage mich; er beklagt sich | hat sich beklagt | Ich beklage mich über den Lärm. | introduced | Reflexive Akk; über + Akk; Präteritum beklagte sich. Nonreflexive beklagen + Akk: den Verlust beklagen (lament). Deferred from comprehensive review snapshot. |
+| 423 | sich ärgern | يتضايق / يتعصب | ich ärgere mich; er ärgert sich | hat sich geärgert | Ich ärgere mich über meinen Fehler. | introduced | Reflexive Akk; über + Akk; Präteritum ärgerte sich. Nonreflexive jemanden ärgern: يضايق حد. Deferred from comprehensive review snapshot. |
+| 424 | sich bewerben | يتقدم لوظيفة أو فرصة | ich bewerbe mich; er bewirbt sich | hat sich beworben | Ich bewerbe mich bei einer Firma um eine Stelle. | introduced | Reflexive Akk; bei + Dat employer; um + Akk position; Präteritum bewarb sich. Deferred from comprehensive review snapshot. |
+| 425 | planen | يخطط | ich plane; er plant | hat geplant | Ich plane, morgen zu arbeiten. | introduced | Akk or zu-infinitive; Präteritum plante. Deferred from comprehensive review snapshot. |
+| 426 | beabsichtigen | يعتزم / ينوي | ich beabsichtige; er beabsichtigt | hat beabsichtigt | Ich beabsichtige, nächstes Jahr umzuziehen. | introduced | Formal; Akk or zu-infinitive; Präteritum beabsichtigte. Deferred from comprehensive review snapshot. |
+| 427 | sich vornehmen | يعزم / يحدد هدف لنفسه | ich nehme mir vor; er nimmt sich vor | hat sich vorgenommen | Ich nehme mir vor, jeden Tag Deutsch zu lernen. | introduced | Separable; reflexive Dat; zu-infinitive; Präteritum nahm sich vor. Deferred from comprehensive review snapshot. |

@@ -1128,6 +1128,54 @@
       "added_date": "2026-12-05",
       "status": "introduced_unassessed",
       "reason": "explicit learner request; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 422,
+      "lemma": "sich beklagen",
+      "added_date": "2026-12-06",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 423,
+      "lemma": "sich ärgern",
+      "added_date": "2026-12-06",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 424,
+      "lemma": "sich bewerben",
+      "added_date": "2026-12-06",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 425,
+      "lemma": "planen",
+      "added_date": "2026-12-06",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 426,
+      "lemma": "beabsichtigen",
+      "added_date": "2026-12-06",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
+    },
+    {
+      "type": "verb",
+      "item_id": 427,
+      "lemma": "sich vornehmen",
+      "added_date": "2026-12-06",
+      "status": "introduced_unassessed",
+      "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
     }
   ],
   "extra_context": {
