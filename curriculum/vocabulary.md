@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**698 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**699 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -704,6 +704,7 @@
 | V696 | das heißt (d. h.) | — | يعني / أي | Ich arbeite Teilzeit, d. h. nicht den ganzen Tag. | أنا بشتغل بدوام جزئي، يعني مش طول اليوم. | expression_abbreviation | introduced |
 | V697 | gegebenenfalls (ggf.) | — | عند الحاجة / لو لزم الأمر | Bitte bringen Sie gegebenenfalls weitere Unterlagen mit. | من فضلك هات مستندات إضافية لو لزم الأمر. | adverb_abbreviation | introduced |
 | V698 | das Fernweh | kein Plural | الشوق للسفر وزيارة أماكن بعيدة | Wenn ich Reisevideos sehe, bekomme ich Fernweh. | لما بتفرج على فيديوهات السفر، بيجيلي شوق للسفر. | noun | introduced |
+| V699 | die Vermutung | die Vermutungen | تخمين / افتراض | Das sind nur Vermutungen. | دي مجرد تخمينات. | noun | introduced |
 
 ## Learning notes
 
