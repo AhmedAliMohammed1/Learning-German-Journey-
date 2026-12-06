@@ -45,8 +45,20 @@
         "versprechen",
         "damit"
       ],
-      "status": "pending",
-      "kind": "context"
+      "status": "graded",
+      "kind": "context",
+      "assessment_date": "2026-12-06",
+      "learner_answer_raw": "Wenn ich den Koffer vorbereite, zu reisen, erinnere ich mich, mein Nachbarn zu versprechen, den Wohnungschlüssel abzugeben, damit er die Pflanzen gießen kann, wann ich reise",
+      "result": "partial",
+      "results": {
+        "waehrend": "incorrect",
+        "dass": "not_answered",
+        "versprechen": "partial",
+        "damit": "correct"
+      },
+      "correction": "Während ich meinen Koffer für die Reise packte, erinnerte ich mich daran, dass ich meinem Nachbarn versprochen hatte, ihm den Wohnungsschlüssel zu überlassen, damit er die Pflanzen gießen kann, während ich weg bin.",
+      "note": "Correct reflexive erinnern, main-clause inversion and damit + modal. Use past for the recalled event and earlier promise, dative meinem Nachbarn, Wohnungsschlüssel and während for simultaneity. Learner separately asked about the watering vocabulary.",
+      "next_retest_date": "2026-12-07"
     },
     {
       "exercise_id": "2026-12-06-S03-GR08-E03-R1",
@@ -91,8 +103,8 @@
       "kind": "context"
     }
   ],
-  "graded_count": 1,
-  "pending_count": 4,
+  "graded_count": 2,
+  "pending_count": 3,
   "superseded_unanswered_prompts": [
     {
       "exercise_id": "2026-12-06-S03-GR08-E01",

@@ -32,10 +32,10 @@
     "perfekt": 29,
     "vocabulary_skipped": 3,
     "grammar_topics_reviewed": 4,
-    "context_sentences": 25
+    "context_sentences": 26
   },
   "status": "active",
-  "next_action": "Continue GR08 with its four remaining revised prompts starting at E02-R1, then resume CR22.",
+  "next_action": "Continue GR08 with the three remaining revised prompts starting at E03-R1, then resume CR22.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -1179,8 +1179,8 @@
     "path": "review_progress/days/2026-12-06/GR08.json",
     "session_id": "2026-12-06-S03",
     "status": "issued",
-    "graded": 1,
-    "pending": 4,
+    "graded": 2,
+    "pending": 3,
     "preserved_batch": {
       "batch_id": "CR22",
       "path": "review_progress/days/2026-12-06/CR22.json",
