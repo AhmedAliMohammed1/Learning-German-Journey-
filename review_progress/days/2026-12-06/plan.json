@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "study_day": 4,
-  "session_id": "2026-12-06-S01",
+  "session_id": "2026-12-06-S02",
   "verb_ids": [
     341,
     243,
@@ -80,7 +80,8 @@
   "sentence_count": 5,
   "issued_batches": [
     "GR07",
-    "MX01"
+    "MX01",
+    "MX02"
   ],
   "completed_batches": [
     "GR07",
@@ -118,7 +119,7 @@
     "path": "review_progress/days/2026-12-06/GR07.json",
     "next_retest_date": "2026-12-07"
   },
-  "next_action": "On continuation, issue the next short mixed review round with rotated positions, grammar and vocabulary; combine due retests with eligible first-pass items.",
+  "next_action": "Grade the six mixed-format prompts in MX02 using their original IDs. Rotate grammar topics, position and item types in subsequent rounds.",
   "new_first_pass_selection": "in_progress",
   "priority_context_retests": [
     {

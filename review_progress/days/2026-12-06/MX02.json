@@ -1,0 +1,115 @@
+{
+  "batch_id": "MX02",
+  "session_id": "2026-12-06-S02",
+  "date": "2026-12-06",
+  "mode": "mixed_review",
+  "status": "issued",
+  "instructions": "German infinitive for verbs, article and plural for the noun, base form for the adjective, and full German translation for sentences. Perfekt remains deferred. Grade by format and kind.",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-06-S02-MX02-E01",
+      "prompt_ar": "مؤلّف موسيقي أو ملحّن (بصيغة المذكر)",
+      "item_id": "V442",
+      "reference": {
+        "german": "der Komponist",
+        "plural_or_reference": "die Komponisten",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "format": "vocabulary",
+      "kind": "retest",
+      "source_exercise_id": "2026-12-01-S01-CR19-E03",
+      "status": "pending"
+    },
+    {
+      "exercise_id": "2026-12-06-S02-MX02-E02",
+      "prompt_ar": "يلمس حاجة بإيده، زي لما تقول لطفل: ما تلمسش ده.",
+      "item_id": 350,
+      "reference": {
+        "infinitive": "anfassen",
+        "perfekt": "hat angefasst"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "format": "verb",
+      "kind": "retest",
+      "source_exercise_id": "2026-12-01-S01-CR16-E10",
+      "status": "pending"
+    },
+    {
+      "exercise_id": "2026-12-06-S02-MX02-E03",
+      "prompt_ar": "كل ما أتكلم ألماني أكتر، ثقتي في نفسي بتزيد، رغم إني لسه بغلط.",
+      "reference": {
+        "sentence": "Je mehr Deutsch ich spreche, desto selbstbewusster werde ich, obwohl ich noch Fehler mache."
+      },
+      "dimensions": [
+        "je_desto",
+        "word_order",
+        "obwohl"
+      ],
+      "format": "sentence",
+      "kind": "context",
+      "status": "pending"
+    },
+    {
+      "exercise_id": "2026-12-06-S02-MX02-E04",
+      "prompt_ar": "غريب أو مش طبيعي، زي لما تقول: الكلام ده شكله غريب.",
+      "item_id": "V394",
+      "reference": {
+        "german": "komisch",
+        "type": "adjective"
+      },
+      "dimensions": [
+        "lexical_recall"
+      ],
+      "format": "vocabulary",
+      "kind": "first_pass",
+      "status": "pending"
+    },
+    {
+      "exercise_id": "2026-12-06-S02-MX02-E05",
+      "prompt_ar": "قبل ما تبعتلي المستندات، اتأكد إن التقرير جاهز وإنك عارف هتتكلم عنه مع مين.",
+      "reference": {
+        "sentence": "Bevor du mir die Unterlagen schickst, stell sicher, dass der Bericht fertig ist und dass du weißt, mit wem du darüber sprechen willst."
+      },
+      "dimensions": [
+        "bevor",
+        "recipient_Dativ",
+        "imperative",
+        "parallel_subordinate_clauses",
+        "person_pronoun",
+        "da_r_reference",
+        "embedded_word_order"
+      ],
+      "format": "sentence",
+      "kind": "context",
+      "related_exercise_ids": [
+        "2026-12-06-S01-MX01-E05",
+        "2026-12-06-S01-GR07-E03"
+      ],
+      "status": "pending"
+    },
+    {
+      "exercise_id": "2026-12-06-S02-MX02-E06",
+      "prompt_ar": "يفكّر في موضوع أو اقتراح بتأنّي علشان ياخد قرار.",
+      "item_id": 243,
+      "reference": {
+        "infinitive": "nachdenken",
+        "perfekt": "hat nachgedacht"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "format": "verb",
+      "kind": "first_pass",
+      "status": "pending"
+    }
+  ],
+  "graded_count": 0,
+  "pending_count": 6
+}
