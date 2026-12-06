@@ -985,4 +985,4 @@ Status: taught, practice pending; not mastered. Learner requested comprehensive 
 - Insert `r` if the preposition begins with a vowel: `worauf/darauf`, `woran/daran`, `worüber/darüber`. Use `womit/damit`, `wofür/dafür`, `wovon/davon` before a consonant. The verb or expression still governs the preposition.
 - For people, use the preposition with the appropriate pronoun: `Auf wen wartest du? Ich warte auf ihn.` The chosen preposition determines the case.
 - A `da(r)-` form can anticipate a clause: `Ich denke daran, den Termin zu verschieben.` / `Ich denke daran, dass der Termin morgen ist.` In `Damit wir pünktlich ankommen, fahren wir früher`, `damit` is a purpose conjunction.
-- Learner requested five Arabic-to-German practice sentences after the saved CR21 batch. Practice pending; no learner attempts recorded.
+- Learner completed five independent Arabic-to-German translations in [GR07](../review_progress/days/2026-12-06/GR07.json) on December 6. Correct target use: `worauf`, `mit wem` and `daran … zu`. Retest `darüber` and `damit` for things, and preserve the requested subject in questions. Retest due December 7.

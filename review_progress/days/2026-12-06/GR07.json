@@ -4,7 +4,7 @@
   "date": "2026-12-06",
   "mode": "context_sentences",
   "topic": "Pronominaladverbien — wo(r)- / da(r)-",
-  "status": "issued",
+  "status": "graded",
   "instructions": "Translate the full sentences from Egyptian Arabic into German. Accept natural alternatives and track use of the target forms separately.",
   "prompts": [
     {
@@ -18,8 +18,29 @@
         "governed_preposition",
         "word_order"
       ],
-      "status": "pending",
-      "kind": "grammar"
+      "status": "graded",
+      "kind": "grammar",
+      "learner_answer_raw": "worauf warten sie ?",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "wo_r_question": "correct",
+        "governed_preposition": "correct",
+        "word_order": "correct",
+        "person_register": "partial",
+        "capitalization": "incorrect"
+      },
+      "correction": "Worauf wartest du?",
+      "note": "Correct question form and preposition. Informal singular du was requested. Worauf warten Sie? is a valid formal equivalent with capitalization; lowercase sie means they here. No space before the question mark.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S01-GR07-E02",
@@ -32,8 +53,29 @@
         "governed_preposition",
         "word_order"
       ],
-      "status": "pending",
-      "kind": "grammar"
+      "status": "graded",
+      "kind": "grammar",
+      "learner_answer_raw": "Wir sprechen jeden Tag über sie?",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "da_r_reference": "incorrect",
+        "governed_preposition": "correct",
+        "word_order": "correct",
+        "referent": "incorrect",
+        "punctuation": "incorrect"
+      },
+      "correction": "Wir sprechen jeden Tag darüber.",
+      "note": "Über is correct. Sie does not refer back to the masculine Bericht in this sentence; the target compound is darüber. The prompt was a statement.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S01-GR07-E03",
@@ -46,8 +88,29 @@
         "governed_case",
         "word_order"
       ],
-      "status": "pending",
-      "kind": "grammar"
+      "status": "graded",
+      "kind": "grammar",
+      "learner_answer_raw": "Mit wem spreche ich jetzt (nun)?",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "person_pronoun": "correct",
+        "governed_case": "correct",
+        "word_order": "correct",
+        "person": "incorrect",
+        "time_adverb": "correct"
+      },
+      "correction": "Mit wem sprichst du gerade?",
+      "note": "Mit wem is correct and jetzt fits; nun is possible depending on context. Ich changes the subject from you to I, so use sprichst du.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S01-GR07-E04",
@@ -60,8 +123,27 @@
         "governed_preposition",
         "word_order"
       ],
-      "status": "pending",
-      "kind": "grammar"
+      "status": "graded",
+      "kind": "grammar",
+      "learner_answer_raw": "Ich arbeite jeden Tag mit ihm.",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "da_reference": "incorrect",
+        "governed_preposition": "correct",
+        "word_order": "correct"
+      },
+      "correction": "Ich arbeite jeden Tag damit.",
+      "note": "Mit is correct and the sentence can be grammatical in a suitable context. Damit is the requested and natural reference to the computer as a tool.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S01-GR07-E05",
@@ -74,10 +156,47 @@
         "zu_infinitive",
         "governed_preposition"
       ],
-      "status": "pending",
-      "kind": "grammar"
+      "status": "graded",
+      "kind": "grammar",
+      "learner_answer_raw": "Ich denka daran, den Termin zu verschieben",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "da_r_reference": "correct",
+        "zu_infinitive": "correct",
+        "governed_preposition": "correct",
+        "conjugation_spelling": "incorrect"
+      },
+      "correction": "Ich denke daran, den Termin zu verschieben.",
+      "note": "Daran and the zu-infinitive are correct. Write ich denke.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     }
   ],
-  "graded_count": 0,
-  "pending_count": 5
+  "graded_count": 5,
+  "pending_count": 0,
+  "completed_on": "2026-12-06",
+  "summary": {
+    "attempted": 5,
+    "fully_correct": 0,
+    "partial": 5,
+    "strengths": [
+      "worauf with warten auf",
+      "mit wem and Dativ for a person",
+      "daran with a zu-infinitive"
+    ],
+    "priority_retests": [
+      "darüber and damit referring to things",
+      "du versus ich or formal Sie in questions",
+      "ich denke"
+    ],
+    "next_retest_date": "2026-12-07"
+  }
 }

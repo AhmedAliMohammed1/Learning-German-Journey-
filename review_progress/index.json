@@ -31,11 +31,11 @@
     "vocabulary": 76,
     "perfekt": 29,
     "vocabulary_skipped": 3,
-    "grammar_topics_reviewed": 3,
-    "context_sentences": 15
+    "grammar_topics_reviewed": 4,
+    "context_sentences": 20
   },
   "status": "active",
-  "next_action": "Grade GR07 E01–E05, then return to due reviews and first-pass selection for study day 4.",
+  "next_action": "On continuation, prioritize due retests and proceed with first-pass review for study day 4. GR07 transfer retest due 2026-12-07.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -1174,16 +1174,7 @@
       "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
     }
   ],
-  "extra_context": {
-    "batch_id": "GR07",
-    "path": "review_progress/days/2026-12-06/GR07.json",
-    "status": "issued",
-    "graded": 0,
-    "pending": 5,
-    "session_id": "2026-12-06-S01",
-    "counts_toward_daily_grammar": true,
-    "does_not_change_daily_coverage": true
-  },
+  "extra_context": null,
   "next_session_warmup": {
     "status": "completed_in_chat_pending_evidence_sync",
     "count": 10,
@@ -1270,6 +1261,33 @@
         "original_session_id": "2026-12-02-S01"
       },
       "completed_on": "2026-12-03"
+    },
+    {
+      "batch_id": "GR07",
+      "path": "review_progress/days/2026-12-06/GR07.json",
+      "status": "graded",
+      "graded": 5,
+      "pending": 0,
+      "session_id": "2026-12-06-S01",
+      "counts_toward_daily_grammar": true,
+      "does_not_change_daily_coverage": true,
+      "completed_on": "2026-12-06",
+      "summary": {
+        "attempted": 5,
+        "fully_correct": 0,
+        "partial": 5,
+        "strengths": [
+          "worauf with warten auf",
+          "mit wem and Dativ for a person",
+          "daran with a zu-infinitive"
+        ],
+        "priority_retests": [
+          "darüber and damit referring to things",
+          "du versus ich or formal Sie in questions",
+          "ich denke"
+        ],
+        "next_retest_date": "2026-12-07"
+      }
     }
   ],
   "pending_grammar_lessons": [

@@ -9,10 +9,12 @@
   "issued_batches": [
     "GR07"
   ],
-  "completed_batches": [],
+  "completed_batches": [
+    "GR07"
+  ],
   "status": "open",
-  "grammar_status": "practice_issued",
-  "sentences_completed": 0,
+  "grammar_status": "reviewed_needs_retest",
+  "sentences_completed": 5,
   "perfekt_status": "deferred_by_learner",
   "carryover": {
     "batch_id": "CR21",
@@ -26,7 +28,7 @@
   },
   "grammar_practice": {
     "topic": "Pronominaladverbien — wo(r)- / da(r)-",
-    "status": "issued",
+    "status": "graded",
     "sentence_count": 5,
     "reference": "curriculum/grammar.md",
     "after_batch": "CR21",
@@ -37,12 +39,13 @@
       "preposition plus pronoun for people",
       "da(r)- with dass and zu-infinitives"
     ],
-    "independent_attempts": 0,
+    "independent_attempts": 5,
     "batch_id": "GR07",
-    "path": "review_progress/days/2026-12-06/GR07.json"
+    "path": "review_progress/days/2026-12-06/GR07.json",
+    "next_retest_date": "2026-12-07"
   },
-  "next_action": "Grade GR07 E01–E05, then return to due reviews and first-pass selection for study day 4.",
-  "new_first_pass_selection": "pending_grammar",
+  "next_action": "On continuation, prioritize due retests and proceed with first-pass review for study day 4. GR07 transfer retest due 2026-12-07.",
+  "new_first_pass_selection": "pending",
   "priority_context_retests": [
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E01",
@@ -63,6 +66,26 @@
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E05",
       "due_on": "2026-12-04"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-GR07-E01",
+      "due_on": "2026-12-07"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-GR07-E02",
+      "due_on": "2026-12-07"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-GR07-E03",
+      "due_on": "2026-12-07"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-GR07-E04",
+      "due_on": "2026-12-07"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-GR07-E05",
+      "due_on": "2026-12-07"
     }
   ]
 }
