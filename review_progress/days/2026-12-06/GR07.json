@@ -1,0 +1,83 @@
+{
+  "batch_id": "GR07",
+  "session_id": "2026-12-06-S01",
+  "date": "2026-12-06",
+  "mode": "context_sentences",
+  "topic": "Pronominaladverbien — wo(r)- / da(r)-",
+  "status": "issued",
+  "instructions": "Translate the full sentences from Egyptian Arabic into German. Accept natural alternatives and track use of the target forms separately.",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-06-S01-GR07-E01",
+      "prompt_ar": "إنت مستني إيه؟ (السؤال عن حاجة)",
+      "reference": {
+        "sentence": "Worauf wartest du?"
+      },
+      "dimensions": [
+        "wo_r_question",
+        "governed_preposition",
+        "word_order"
+      ],
+      "status": "pending",
+      "kind": "grammar"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-GR07-E02",
+      "prompt_ar": "إحنا بنتكلم عنه كل يوم. (المقصود التقرير)",
+      "reference": {
+        "sentence": "Wir sprechen jeden Tag darüber."
+      },
+      "dimensions": [
+        "da_r_reference",
+        "governed_preposition",
+        "word_order"
+      ],
+      "status": "pending",
+      "kind": "grammar"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-GR07-E03",
+      "prompt_ar": "إنت بتتكلم مع مين دلوقتي؟",
+      "reference": {
+        "sentence": "Mit wem sprichst du gerade?"
+      },
+      "dimensions": [
+        "person_pronoun",
+        "governed_case",
+        "word_order"
+      ],
+      "status": "pending",
+      "kind": "grammar"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-GR07-E04",
+      "prompt_ar": "أنا بشتغل بيه كل يوم. (المقصود الكمبيوتر)",
+      "reference": {
+        "sentence": "Ich arbeite jeden Tag damit."
+      },
+      "dimensions": [
+        "da_reference",
+        "governed_preposition",
+        "word_order"
+      ],
+      "status": "pending",
+      "kind": "grammar"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-GR07-E05",
+      "prompt_ar": "أنا بفكّر إني أأجّل المعاد. (استخدم فعل denken)",
+      "reference": {
+        "sentence": "Ich denke daran, den Termin zu verschieben."
+      },
+      "dimensions": [
+        "da_r_reference",
+        "zu_infinitive",
+        "governed_preposition"
+      ],
+      "status": "pending",
+      "kind": "grammar"
+    }
+  ],
+  "graded_count": 0,
+  "pending_count": 5
+}

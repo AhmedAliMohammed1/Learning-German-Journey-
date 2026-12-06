@@ -24,14 +24,10 @@
   "current_day": 4,
   "current_date": "2026-12-06",
   "session_id": "2026-12-06-S01",
-  "active_batch": {
-    "batch_id": "CR21",
-    "path": "review_progress/days/2026-12-01/CR21.json",
-    "status": "issued"
-  },
+  "active_batch": null,
   "day_plan": "review_progress/days/2026-12-06/plan.json",
   "coverage": {
-    "verbs": 70,
+    "verbs": 80,
     "vocabulary": 76,
     "perfekt": 29,
     "vocabulary_skipped": 3,
@@ -39,7 +35,7 @@
     "context_sentences": 15
   },
   "status": "active",
-  "next_action": "Answer original CR21 E01–E10 in the infinitive, then issue the scheduled grammar practice. Select new first-pass items only after CR21 is resolved.",
+  "next_action": "Grade GR07 E01–E05, then return to due reviews and first-pass selection for study day 4.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -1178,7 +1174,16 @@
       "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
     }
   ],
-  "extra_context": null,
+  "extra_context": {
+    "batch_id": "GR07",
+    "path": "review_progress/days/2026-12-06/GR07.json",
+    "status": "issued",
+    "graded": 0,
+    "pending": 5,
+    "session_id": "2026-12-06-S01",
+    "counts_toward_daily_grammar": true,
+    "does_not_change_daily_coverage": true
+  },
   "next_session_warmup": {
     "status": "completed_in_chat_pending_evidence_sync",
     "count": 10,

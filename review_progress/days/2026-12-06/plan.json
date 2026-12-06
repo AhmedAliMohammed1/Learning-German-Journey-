@@ -6,10 +6,12 @@
   "vocabulary_ids": [],
   "grammar": "Pronominaladverbien — wo(r)- / da(r)-",
   "sentence_count": 5,
-  "issued_batches": [],
+  "issued_batches": [
+    "GR07"
+  ],
   "completed_batches": [],
   "status": "open",
-  "grammar_status": "practice_planned",
+  "grammar_status": "practice_issued",
   "sentences_completed": 0,
   "perfekt_status": "deferred_by_learner",
   "carryover": {
@@ -18,11 +20,13 @@
     "original_plan": "review_progress/days/2026-12-01/plan.json",
     "original_session_id": "2026-12-01-S01",
     "from_study_day": 3,
-    "from_date": "2026-12-01"
+    "from_date": "2026-12-01",
+    "status": "completed",
+    "completed_on": "2026-12-06"
   },
   "grammar_practice": {
     "topic": "Pronominaladverbien — wo(r)- / da(r)-",
-    "status": "planned",
+    "status": "issued",
     "sentence_count": 5,
     "reference": "curriculum/grammar.md",
     "after_batch": "CR21",
@@ -33,10 +37,12 @@
       "preposition plus pronoun for people",
       "da(r)- with dass and zu-infinitives"
     ],
-    "independent_attempts": 0
+    "independent_attempts": 0,
+    "batch_id": "GR07",
+    "path": "review_progress/days/2026-12-06/GR07.json"
   },
-  "next_action": "Answer original CR21 E01–E10 in the infinitive, then issue the scheduled grammar practice. Select new first-pass items only after CR21 is resolved.",
-  "new_first_pass_selection": "pending_carryover",
+  "next_action": "Grade GR07 E01–E05, then return to due reviews and first-pass selection for study day 4.",
+  "new_first_pass_selection": "pending_grammar",
   "priority_context_retests": [
     {
       "exercise_id": "2026-12-02-S01-GR06-extra-E01",

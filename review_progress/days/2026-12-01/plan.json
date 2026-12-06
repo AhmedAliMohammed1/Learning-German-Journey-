@@ -93,7 +93,8 @@
     "CR18",
     "CR19",
     "GR04",
-    "CR20"
+    "CR20",
+    "CR21"
   ],
   "status": "open",
   "grammar_status": "reviewed_needs_retest",
@@ -276,5 +277,10 @@
     "V502",
     "V016"
   ],
-  "weak_priority_review_status": "completed"
+  "weak_priority_review_status": "completed",
+  "carryover_completed": {
+    "batch_id": "CR21",
+    "completed_on": "2026-12-06",
+    "continuation_session_id": "2026-12-06-S01"
+  }
 }
