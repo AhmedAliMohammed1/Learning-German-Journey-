@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**699 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**702 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -705,6 +705,9 @@
 | V697 | gegebenenfalls (ggf.) | — | عند الحاجة / لو لزم الأمر | Bitte bringen Sie gegebenenfalls weitere Unterlagen mit. | من فضلك هات مستندات إضافية لو لزم الأمر. | adverb_abbreviation | introduced |
 | V698 | das Fernweh | kein Plural | الشوق للسفر وزيارة أماكن بعيدة | Wenn ich Reisevideos sehe, bekomme ich Fernweh. | لما بتفرج على فيديوهات السفر، بيجيلي شوق للسفر. | noun | introduced |
 | V699 | die Vermutung | die Vermutungen | تخمين / افتراض | Das sind nur Vermutungen. | دي مجرد تخمينات. | noun | introduced |
+| V700 | die Last | die Lasten | burden / load | Die Verantwortung wurde für ihn zur Last. | The responsibility became a burden for him. | noun | introduced |
+| V701 | der Segen | usually singular | blessing | Der Regen war ein Segen für die Pflanzen. | The rain was a blessing for the plants. | noun | introduced |
+| V702 | der Fluch | die Flüche | curse | Ständige Erreichbarkeit kann ein Fluch sein. | Being reachable all the time can be a curse. | noun | introduced |
 
 ## Learning notes
 
