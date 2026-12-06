@@ -8,6 +8,81 @@
   "instructions": "Translate the full sentences from Arabic into German. Accept natural equivalent constructions and score each target dimension independently.",
   "prompts": [
     {
+      "exercise_id": "2026-12-06-S03-GR08-E01-R1",
+      "prompt_ar": "أختي طلبت مني أعدّي عليها بعد الشغل، ونروح سوا نختار هدية لأبويا قبل ما المحلات تقفل.",
+      "reference": {
+        "sentence": "Meine Schwester hat mich gebeten, sie nach der Arbeit abzuholen und mit ihr ein Geschenk für unseren Vater auszusuchen, bevor die Geschäfte schließen."
+      },
+      "dimensions": [
+        "bitten",
+        "parallel_infinitives",
+        "bevor"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-GR08-E02-R1",
+      "prompt_ar": "وأنا بحضّر الشنطة للسفر، افتكرت إني وعدت جاري إني أسيب له مفتاح الشقة علشان يقدر يسقي الزرع وأنا مسافر.",
+      "reference": {
+        "sentence": "Während ich meinen Koffer packte, fiel mir ein, dass ich meinem Nachbarn versprochen hatte, ihm den Wohnungsschlüssel zu geben, damit er während meiner Reise die Pflanzen gießen kann."
+      },
+      "dimensions": [
+        "waehrend",
+        "dass",
+        "versprechen",
+        "damit"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-GR08-E03-R1",
+      "prompt_ar": "أنا محتار أشتري العجلة المستعملة اللي صاحبي نصحني بيها، ولا أستنى لحد ما ألاقي واحدة أرخص أقدر أروح بيها الجامعة.",
+      "reference": {
+        "sentence": "Ich überlege, ob ich das gebrauchte Fahrrad kaufen soll, das mir mein Freund empfohlen hat, oder ob ich warten soll, bis ich ein günstigeres finde, mit dem ich zur Uni fahren kann."
+      },
+      "dimensions": [
+        "ob",
+        "relative_clause",
+        "bis"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-GR08-E04-R1",
+      "prompt_ar": "بدل ما أطلب أكل كل يوم، قررت أتعلم أطبخ الأكلات اللي بحبها علشان أوفّر فلوس من غير ما أضطر أستغنى عنها.",
+      "reference": {
+        "sentence": "Statt jeden Tag Essen zu bestellen, habe ich beschlossen, meine Lieblingsgerichte kochen zu lernen, um Geld zu sparen, ohne auf sie verzichten zu müssen."
+      },
+      "dimensions": [
+        "statt_zu",
+        "um_zu",
+        "ohne_zu"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-GR08-E05-R1",
+      "prompt_ar": "كل ما أتكلم أكتر مع الناس اللي ساكنين معايا، بيبقى أسهل عليّا أشارك في الكلام، حتى لو مش فاهم كل كلمة بيقولوها.",
+      "reference": {
+        "sentence": "Je mehr ich mit meinen Mitbewohnern spreche, desto leichter fällt es mir, mich am Gespräch zu beteiligen, auch wenn ich nicht jedes Wort verstehe, das sie sagen."
+      },
+      "dimensions": [
+        "je_desto",
+        "auch_wenn",
+        "relative_clause"
+      ],
+      "status": "pending",
+      "kind": "context"
+    }
+  ],
+  "graded_count": 0,
+  "pending_count": 5,
+  "superseded_unanswered_prompts": [
+    {
       "exercise_id": "2026-12-06-S03-GR08-E01",
       "prompt_ar": "لو كنت مكانك، كنت هطلب من الزميل اللي بثق فيه إنه يساعدني في الشغل.",
       "reference": {
@@ -85,7 +160,5 @@
       "status": "pending",
       "kind": "context"
     }
-  ],
-  "graded_count": 0,
-  "pending_count": 5
+  ]
 }
