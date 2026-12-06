@@ -1216,5 +1216,22 @@
         "no_first_pass_coverage_change": true
       }
     }
+  ],
+  "pending_grammar_lessons": [
+    {
+      "topic": "Passiv",
+      "date": "2026-12-06",
+      "status": "taught_practice_pending",
+      "reference": "curriculum/grammar.md",
+      "pdf_delivered_in_chat": "German_Passiv_A-Z_Arabic.pdf",
+      "independent_attempts": 0
+    },
+    {
+      "topic": "Relativsätze",
+      "date": "2026-12-06",
+      "status": "comprehensive_explanation_pending",
+      "reference": "curriculum/grammar.md",
+      "prior_evidence_preserved": true
+    }
   ]
 }

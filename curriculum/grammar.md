@@ -947,3 +947,21 @@ Introduced simple conditional/hypothetical and polite wish expression using conj
 ## GR02 — sentence links, modal verbs and infinitive review (2026-11-29)
 
 See [rule sheet and targeted retest plan](../review_progress/GR02_RULES_AND_RETEST.md) for the structured lesson, documented errors and next-session warm-up. Ten partial answers assessed; no mastery inferred.
+
+## Passiv — comprehensive A–Z lesson (2026-12-06)
+
+Status: taught, practice pending; not mastered. Learner explicitly requested registration and future training. A 16-page Arabic/German reference PDF (German_Passiv_A-Z_Arabic.pdf) was delivered in chat; PDF binary is not stored here. No learner quiz answers or independent passive exercises assessed in this lesson.
+
+- Vorgangspassiv: werden + Partizip II; Präsens wird repariert, Präteritum wurde repariert, Perfekt ist repariert worden, Plusquamperfekt war repariert worden, Futur I wird repariert werden, Futur II wird repariert worden sein. Distinguish worden (passive auxiliary) from geworden (become).
+- Akkusativ object becomes Nominativ; Dativ, governed Genitiv and prepositional complements retain their case. Agent optional von + Dat; cause/intermediary durch + Akk; instrument mit + Dat. Unpersönliches Passiv: Es wird gearbeitet / Heute wird gearbeitet / Den Kindern wird geholfen (singular auxiliary); distinguish placeholder es from true grammatical subject.
+- Zustandspassiv: sein + Partizip II, state rather than action. Die Tür ist geschlossen vs wird geschlossen vs ist geschlossen worden. Six tenses explained, including rare compound state forms; distinguish active Perfekt with sein (ist angekommen).
+- Modalverben: muss repariert werden, musste repariert werden, hat repariert werden müssen, hatte repariert werden müssen, wird repariert werden müssen. Ersatzinfinitiv and exceptional subordinate ordering: weil das Auto hat repariert werden müssen; prefer simple Präteritum in everyday speech. State modal: muss geschlossen sein.
+- Word order: V2 main clause, finite auxiliary at end in ordinary subordinate/relative clauses; questions, negation, je ... desto/umso, coordinating and adverbial links. Passive infinitives: repariert werden, repariert zu werden, repariert worden zu sein, repariert werden zu können; um/ohne/statt ... zu and damit with subject distinction.
+- Limitations: possession/state verbs and weather predicates generally resist passive in their ordinary meanings; many activity verbs allow impersonal passive; reflexive passive is restricted, with exceptional impersonal constructions.
+- Konjunktiv II: würde repariert werden, wäre repariert worden, hätte repariert werden können. Konjunktiv I reported speech: werde repariert, sei repariert worden, müsse repariert werden. Bekommen-Passiv: Der Schüler bekommt die Regel erklärt (recipient becomes subject, Akkusativ object remains).
+- Alternatives: man + Aktiv; sich lassen + Infinitiv; sein + zu + Infinitiv; suitable -bar/-lich adjectives; gehören + Partizip II; Gerundiv (die zu überprüfenden Dokumente). Teach nuance and restrictions rather than automatic equivalence.
+- Future exercise sequence: 1) Präsens conversion and cases; 2) six tenses; 3) modals and subordinate order; 4) action vs state, impersonal and alternatives; 5) complex Arabic-to-German sentences integrating relative clauses, links and conditional. No scores until real answers. Preserve CR21 and prior review coverage.
+
+## Relativsätze — follow-up requested (2026-12-06)
+
+Earlier Nominativ lesson (2026-10-17) and later mixed Akkusativ/Dativ/preposition practice remain valid historical evidence. Learner noted that a complete standalone explanation was missing. Queue comprehensive A–Z explanation and practice: all four cases, gender/number vs internal case, relative pronouns and prepositions, dessen/deren, wer/was/wo and wo(r)-compounds where appropriate, demonstrative antecedents, punctuation, clause order with modal/Perfekt/Passiv, and contrast with dass. Status: comprehensive lesson pending; no claim it has been taught or mastered yet.
