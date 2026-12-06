@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**705 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**707 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -711,6 +711,8 @@
 | V703 | Lust oder Last? | — | Pleasure or burden? | Ist Gartenarbeit für dich Lust oder Last? | Is gardening a pleasure or a burden for you? | expression | introduced |
 | V704 | Segen oder Fluch? | — | Blessing or curse? | Ist das Internet für dich ein Segen oder ein Fluch? | Is the internet a blessing or a curse for you? | expression | introduced |
 | V705 | Vorteil oder Nachteil? | — | Advantage or disadvantage? | Ist das für dich ein Vorteil oder ein Nachteil? | Is that an advantage or a disadvantage for you? | expression | introduced |
+| V706 | bequem | — | comfortable / convenient | Dieser Stuhl ist bequem. | This chair is comfortable. | adjective | introduced |
+| V707 | anspruchsvoll | — | demanding / challenging | Die Prüfung war anspruchsvoll. | The exam was challenging. | adjective | introduced |
 
 ## Learning notes
 
