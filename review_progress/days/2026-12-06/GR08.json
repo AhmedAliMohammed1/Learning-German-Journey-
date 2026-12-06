@@ -18,8 +18,20 @@
         "parallel_infinitives",
         "bevor"
       ],
-      "status": "pending",
-      "kind": "context"
+      "status": "graded",
+      "kind": "context",
+      "assessment_date": "2026-12-06",
+      "learner_answer_raw": "Meiner Schwester hat von mir gebittet, nach der Arbeit zu kommen, und zusammenzugehen, das Geschink des Vatter auszuwählen, bevor die Geschäfte schließt",
+      "result": "partial",
+      "results": {
+        "bitten": "incorrect",
+        "parallel_infinitives": "partial",
+        "bevor": "partial"
+      },
+      "correction": "Meine Schwester hat mich gebeten, nach der Arbeit bei ihr vorbeizukommen und mit ihr ein Geschenk für unseren Vater auszusuchen, bevor die Geschäfte schließen.",
+      "note": "Correct nach der Arbeit, separable auszuwählen and verb-final bevor. Fix subject, bitten + accusative, participle, recipient and plural agreement.",
+      "next_retest_date": "2026-12-07",
+      "hint_used": false
     },
     {
       "exercise_id": "2026-12-06-S03-GR08-E02-R1",
@@ -79,8 +91,8 @@
       "kind": "context"
     }
   ],
-  "graded_count": 0,
-  "pending_count": 5,
+  "graded_count": 1,
+  "pending_count": 4,
   "superseded_unanswered_prompts": [
     {
       "exercise_id": "2026-12-06-S03-GR08-E01",

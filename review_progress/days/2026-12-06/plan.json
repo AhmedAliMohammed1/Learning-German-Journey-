@@ -92,7 +92,7 @@
   ],
   "status": "open",
   "grammar_status": "reviewed_needs_retest",
-  "sentences_completed": 9,
+  "sentences_completed": 10,
   "perfekt_status": "deferred_by_learner",
   "carryover": {
     "batch_id": "CR21",
@@ -122,7 +122,7 @@
     "path": "review_progress/days/2026-12-06/GR07.json",
     "next_retest_date": "2026-12-07"
   },
-  "next_action": "Grade GR08 E01–E05, then resume the ten original unanswered CR22 infinitives before selecting any new verb prompts.",
+  "next_action": "Continue GR08 with its four remaining revised prompts starting at E02-R1, then resume CR22.",
   "new_first_pass_selection": "in_progress",
   "priority_context_retests": [
     {
