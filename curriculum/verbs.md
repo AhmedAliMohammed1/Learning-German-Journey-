@@ -1,4 +1,4 @@
-# Verb curriculum — 429 introduced verbs
+# Verb curriculum — 430 introduced verbs
 
 There is **no fixed final verb target**. This is one open-ended verb inventory. Every future new verb gets the next sequential ID.
 
@@ -437,6 +437,7 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 427 | sich vornehmen | resolve to do something | ich nehme mir vor; er nimmt sich vor | hat sich vorgenommen | Ich nehme mir vor, jeden Tag Deutsch zu lernen. | introduced | Separable; reflexive Dat; zu-infinitive; Präteritum nahm sich vor. Deferred from comprehensive review snapshot. |
 | 428 | gießen | water plants or pour | ich gieße; er gießt | hat gegossen | Ich gieße die Pflanzen. | introduced | Akkusativ; Präteritum: goss. Deferred from comprehensive review snapshot. |
 | 429 | vermuten | to suppose / suspect | ich vermute; er vermutet | hat vermutet | Ich vermute, dass der Zug Verspätung hat. | introduced | Often followed by a dass-clause. |
+| 430 | hängen | to hang / be hanging | ich hänge; er hängt | hat gehängt (action); hat gehangen (state) | Ich hänge das Bild an die Wand. Jetzt hängt es an der Wand. | introduced | Action: hängte; location/state: hing. |
 
 ## How to read the table
 
