@@ -3,7 +3,7 @@
   "session_id": "2026-12-06-S01",
   "date": "2026-12-06",
   "mode": "mixed_review",
-  "status": "issued",
+  "status": "graded",
   "instructions": "German infinitive for verbs; article and plural for nouns; full Arabic-to-German translation for sentences. Perfekt remains deferred for this round. Grade each format and kind separately.",
   "prompts": [
     {
@@ -20,7 +20,24 @@
       "format": "verb",
       "kind": "retest",
       "source_exercise_id": "2026-12-01-S01-CR16-E01",
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "streicheln",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "correct",
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "streicheln",
+      "note": "Correct unprompted delayed infinitive recall after earlier spelling error; Perfekt deferred.",
+      "next_retest_date": "2026-12-09",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S01-MX01-E02",
@@ -41,7 +58,29 @@
       "related_exercise_ids": [
         "2026-12-02-S01-GR06-extra-E04"
       ],
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "Wenn ich an deiner Stelle wäre, würde ich den Kollege sprechen, den ich mit ihm arbeite, um mir in dieser stelle zu bitten.",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "Konjunktiv_II": "correct",
+        "relative_preposition": "incorrect",
+        "purpose_infinitive": "partial",
+        "bitten_Akkusativ": "incorrect",
+        "helfen_Dativ": "not_answered",
+        "da_reference": "incorrect"
+      },
+      "correction": "Wenn ich an deiner Stelle wäre, würde ich mit dem Kollegen sprechen, mit dem ich zusammenarbeite, um ihn zu bitten, mir dabei zu helfen.",
+      "note": "Correct conditional, V2, and use of um … zu as a purpose frame. Use mit dem Kollegen sprechen; the relative clause starts mit dem and does not repeat ihm. The person requested is ihn, and mir belongs to helfen. Dabei refers to the matter.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S01-MX01-E03",
@@ -59,7 +98,26 @@
       ],
       "format": "vocabulary",
       "kind": "first_pass",
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "die Schalter",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "correct"
+      },
+      "correction": "der Schalter — die Schalter",
+      "note": "Correct plural and noun; the singular article der was omitted.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S01-MX01-E04",
@@ -74,7 +132,24 @@
       ],
       "format": "verb",
       "kind": "first_pass",
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "aufwachsen",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "correct",
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "aufwachsen",
+      "note": "Correct unprompted infinitive; Perfekt deferred.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S01-MX01-E05",
@@ -91,7 +166,28 @@
       ],
       "format": "sentence",
       "kind": "context",
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "Obwohl der Bericht heute überprüfen muss, ich weiß noch nicht, Worüber sprechen wir in der Besprechung .",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "obwohl": "correct",
+        "modal_passive": "incorrect",
+        "main_clause_V2": "incorrect",
+        "wo_r_question": "correct",
+        "embedded_word_order": "incorrect"
+      },
+      "correction": "Obwohl der Bericht heute überprüft werden muss, weiß ich immer noch nicht, worüber wir in der Besprechung sprechen.",
+      "note": "Correct obwohl and choice of worüber. Passive with müssen uses überprüft werden muss; the main clause after obwohl begins weiß ich, and the embedded question ends wir … sprechen.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S01-MX01-E06",
@@ -110,9 +206,46 @@
       "format": "vocabulary",
       "kind": "retest",
       "source_exercise_id": "2026-12-01-S01-CR19-E02",
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "die Augen",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "lexical_recall": "correct",
+        "article_recall": "not_answered",
+        "plural_recall": "correct"
+      },
+      "correction": "das Auge — die Augen",
+      "note": "Correct plural and noun; singular form and article were omitted.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     }
   ],
-  "graded_count": 0,
-  "pending_count": 6
+  "graded_count": 6,
+  "pending_count": 0,
+  "completed_on": "2026-12-06",
+  "summary": {
+    "attempted": 6,
+    "fully_correct": 2,
+    "partial": 4,
+    "verbs_exact": 2,
+    "noun_plurals_correct": 2,
+    "noun_singular_articles_omitted": 2,
+    "context_sentences_attempted": 2,
+    "new_verb_coverage": 1,
+    "new_vocab_coverage": 1,
+    "priority_retests": [
+      "mit dem relative clause; jemanden bitten; jemandem dabei helfen",
+      "modal passive, main-clause V2, and embedded word order",
+      "singular noun and article paired with the plural"
+    ],
+    "next_priority_retest_date": "2026-12-07"
+  }
 }

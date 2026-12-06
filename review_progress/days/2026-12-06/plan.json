@@ -83,11 +83,12 @@
     "MX01"
   ],
   "completed_batches": [
-    "GR07"
+    "GR07",
+    "MX01"
   ],
   "status": "open",
   "grammar_status": "reviewed_needs_retest",
-  "sentences_completed": 5,
+  "sentences_completed": 7,
   "perfekt_status": "deferred_by_learner",
   "carryover": {
     "batch_id": "CR21",
@@ -117,7 +118,7 @@
     "path": "review_progress/days/2026-12-06/GR07.json",
     "next_retest_date": "2026-12-07"
   },
-  "next_action": "Grade MX01 by prompt format and kind, then rotate verbs, contextual grammar and vocabulary in the next review round.",
+  "next_action": "On continuation, issue the next short mixed review round with rotated positions, grammar and vocabulary; combine due retests with eligible first-pass items.",
   "new_first_pass_selection": "in_progress",
   "priority_context_retests": [
     {
@@ -158,6 +159,14 @@
     },
     {
       "exercise_id": "2026-12-06-S01-GR07-E05",
+      "due_on": "2026-12-07"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-MX01-E02",
+      "due_on": "2026-12-07"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-MX01-E05",
       "due_on": "2026-12-07"
     }
   ],

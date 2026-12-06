@@ -27,15 +27,15 @@
   "active_batch": null,
   "day_plan": "review_progress/days/2026-12-06/plan.json",
   "coverage": {
-    "verbs": 80,
-    "vocabulary": 76,
+    "verbs": 81,
+    "vocabulary": 77,
     "perfekt": 29,
     "vocabulary_skipped": 3,
     "grammar_topics_reviewed": 4,
-    "context_sentences": 20
+    "context_sentences": 22
   },
   "status": "active",
-  "next_action": "Grade MX01 by prompt format and kind, then rotate verbs, contextual grammar and vocabulary in the next review round.",
+  "next_action": "On continuation, issue the next short mixed review round with rotated positions, grammar and vocabulary; combine due retests with eligible first-pass items.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -1174,16 +1174,7 @@
       "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
     }
   ],
-  "extra_context": {
-    "batch_id": "MX01",
-    "path": "review_progress/days/2026-12-06/MX01.json",
-    "status": "issued",
-    "graded": 0,
-    "pending": 6,
-    "session_id": "2026-12-06-S01",
-    "mode": "mixed_review",
-    "has_first_pass_items": true
-  },
+  "extra_context": null,
   "next_session_warmup": {
     "status": "completed_in_chat_pending_evidence_sync",
     "count": 10,
@@ -1296,6 +1287,34 @@
           "ich denke"
         ],
         "next_retest_date": "2026-12-07"
+      }
+    },
+    {
+      "batch_id": "MX01",
+      "path": "review_progress/days/2026-12-06/MX01.json",
+      "status": "graded",
+      "graded": 6,
+      "pending": 0,
+      "session_id": "2026-12-06-S01",
+      "mode": "mixed_review",
+      "has_first_pass_items": true,
+      "completed_on": "2026-12-06",
+      "summary": {
+        "attempted": 6,
+        "fully_correct": 2,
+        "partial": 4,
+        "verbs_exact": 2,
+        "noun_plurals_correct": 2,
+        "noun_singular_articles_omitted": 2,
+        "context_sentences_attempted": 2,
+        "new_verb_coverage": 1,
+        "new_vocab_coverage": 1,
+        "priority_retests": [
+          "mit dem relative clause; jemanden bitten; jemandem dabei helfen",
+          "modal passive, main-clause V2, and embedded word order",
+          "singular noun and article paired with the plural"
+        ],
+        "next_priority_retest_date": "2026-12-07"
       }
     }
   ],
