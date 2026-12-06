@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**707 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**708 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -713,6 +713,7 @@
 | V705 | Vorteil oder Nachteil? | — | Advantage or disadvantage? | Ist das für dich ein Vorteil oder ein Nachteil? | Is that an advantage or a disadvantage for you? | expression | introduced |
 | V706 | bequem | — | comfortable / convenient | Dieser Stuhl ist bequem. | This chair is comfortable. | adjective | introduced |
 | V707 | anspruchsvoll | — | demanding / challenging | Die Prüfung war anspruchsvoll. | The exam was challenging. | adjective | introduced |
+| V708 | einverstanden | mit + Dativ einverstanden sein | in agreement / willing to accept | Ich bin mit deinem Vorschlag einverstanden. | I agree with your suggestion. | adjective | introduced |
 
 ## Learning notes
 
