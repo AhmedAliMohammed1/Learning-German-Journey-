@@ -14,9 +14,19 @@ assert index["session_id"] == plan["session_id"]
 assert set(plan["verb_ids"]) <= set(order["verb_ids"])
 assert set(plan["vocabulary_ids"]) <= set(order["vocabulary_ids"])
 if index["active_batch"]:
-    batch = read(index["active_batch"])
-    assert batch["session_id"] == index["session_id"]
-    assert batch["batch_id"] in plan["issued_batches"]
+    active = index["active_batch"]
+    batch = read(active["path"] if isinstance(active, dict) else active)
+    batch_plan = plan
+    if batch["session_id"] != index["session_id"]:
+        carryover = plan["carryover"]
+        assert carryover["batch_id"] == batch["batch_id"]
+        assert carryover["path"] == (active["path"] if isinstance(active, dict) else active)
+        assert carryover["original_session_id"] == batch["session_id"]
+        batch_plan = read(carryover["original_plan"])
+    assert batch_plan["session_id"] == batch["session_id"]
+    if isinstance(active, dict):
+        assert active["batch_id"] == batch["batch_id"]
+    assert batch["batch_id"] in batch_plan["issued_batches"]
     assert len({p["exercise_id"] for p in batch["prompts"]}) == len(batch["prompts"])
-    assert all(p["item_id"] in plan["verb_ids"] + plan["vocabulary_ids"] for p in batch["prompts"])
+    assert all(p["item_id"] in batch_plan["verb_ids"] + batch_plan["vocabulary_ids"] for p in batch["prompts"])
 print("PASS: review v2 inventory and active checkpoint")

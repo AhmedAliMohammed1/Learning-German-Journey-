@@ -978,3 +978,11 @@ Status: taught, practice pending; not mastered. Learner requested comprehensive 
 - Six tenses, modal verbs, Ersatzinfinitiv exception (der hier hat arbeiten müssen), Konjunktiv II (dem ich hätte helfen können), Passiv event and state (der überprüft wird, die überprüft worden sind, dem geholfen wird), Passiv modal (der hätte überprüft werden müssen).
 - Alternatives welcher/welche/welches with Nom/Akk/Dat forms; Gen normally dessen/deren. Partizipialattribute: die dort arbeitende Frau, der gestern geschriebene Bericht, die angekommenen Gäste; adjective inflection. Restrictive and supplementary relatives both use commas in German.
 - Future practice: one Arabic-to-German sentence at a time; basic four cases, prepositions, possession, free relatives and integrated complex sentences with Passiv, subordinate connectors and modal/conditional structures. Track actual errors and independent attempts; do not count PDF examples or solutions as attempts. Preserve pending CR21 and prior review coverage.
+
+## Pronominaladverbien: wo(r)- and da(r)- (2026-12-06)
+
+- Use `wo(r)-` + preposition to ask about a thing or idea: `Womit fährst du?`, `Worauf wartest du?` The corresponding `da(r)-` form refers back to a thing or idea: `Damit fahre ich zur Arbeit.`, `Darauf warte ich.`
+- Insert `r` if the preposition begins with a vowel: `worauf/darauf`, `woran/daran`, `worüber/darüber`. Use `womit/damit`, `wofür/dafür`, `wovon/davon` before a consonant. The verb or expression still governs the preposition.
+- For people, use the preposition with the appropriate pronoun: `Auf wen wartest du? Ich warte auf ihn.` The chosen preposition determines the case.
+- A `da(r)-` form can anticipate a clause: `Ich denke daran, den Termin zu verschieben.` / `Ich denke daran, dass der Termin morgen ist.` In `Damit wir pünktlich ankommen, fahren wir früher`, `damit` is a purpose conjunction.
+- Learner requested five Arabic-to-German practice sentences after the saved CR21 batch. Practice pending; no learner attempts recorded.
