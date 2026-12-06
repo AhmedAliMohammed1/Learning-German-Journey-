@@ -1,0 +1,152 @@
+{
+  "batch_id": "CR22",
+  "session_id": "2026-12-06-S03",
+  "date": "2026-12-06",
+  "mode": "isolated_recall",
+  "status": "issued",
+  "instructions": "Arabic to German infinitive only; Perfekt deferred. One format per batch.",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-06-S03-CR22-E01",
+      "item_id": 354,
+      "prompt_ar": "يرعد، يعني صوت الرعد يدوي",
+      "reference": {
+        "infinitive": "donnern",
+        "perfekt": "hat gedonnert"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-CR22-E02",
+      "item_id": 178,
+      "prompt_ar": "يصحى من النوم، وهو لسه في السرير",
+      "reference": {
+        "infinitive": "aufwachen",
+        "perfekt": "ist aufgewacht"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-CR22-E03",
+      "item_id": 2,
+      "prompt_ar": "عنده حاجة أو يمتلكها",
+      "reference": {
+        "infinitive": "haben",
+        "perfekt": "hat gehabt"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-CR22-E04",
+      "item_id": 7,
+      "prompt_ar": "يفضل أو يبقى في نفس المكان",
+      "reference": {
+        "infinitive": "bleiben",
+        "perfekt": "ist geblieben"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-CR22-E05",
+      "item_id": 325,
+      "prompt_ar": "يركب حصان، يعني يمارس ركوب الخيل",
+      "reference": {
+        "infinitive": "reiten",
+        "perfekt": "ist geritten; hat geritten also possible depending on usage"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-CR22-E06",
+      "item_id": 252,
+      "prompt_ar": "يكون وزنه كذا بالكيلو، زي الشنطة وزنها عشرة كيلو",
+      "reference": {
+        "infinitive": "wiegen",
+        "perfekt": "hat gewogen"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-CR22-E07",
+      "item_id": 221,
+      "prompt_ar": "يسيب حاجة في مكان، زي يسيب موبايله في البيت",
+      "reference": {
+        "infinitive": "lassen",
+        "perfekt": "hat gelassen"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-CR22-E08",
+      "item_id": 291,
+      "prompt_ar": "يبحر بمركب شراعي",
+      "reference": {
+        "infinitive": "segeln",
+        "perfekt": "ist gesegelt; hat gesegelt possible with activity focus"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-CR22-E09",
+      "item_id": 322,
+      "prompt_ar": "يكره حاجة أو حد بشدة",
+      "reference": {
+        "infinitive": "hassen",
+        "perfekt": "hat gehasst"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-CR22-E10",
+      "item_id": 209,
+      "prompt_ar": "يجرّب لبس أو جزمة عشان يشوف المقاس",
+      "reference": {
+        "infinitive": "anprobieren",
+        "perfekt": "hat anprobiert"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "status": "pending",
+      "kind": "first_pass"
+    }
+  ],
+  "graded_count": 0,
+  "pending_count": 10
+}

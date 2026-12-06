@@ -3,7 +3,7 @@
   "session_id": "2026-12-06-S02",
   "date": "2026-12-06",
   "mode": "mixed_review",
-  "status": "issued",
+  "status": "graded",
   "instructions": "German infinitive for verbs, article and plural for the noun, base form for the adjective, and full German translation for sentences. Perfekt remains deferred. Grade by format and kind.",
   "prompts": [
     {
@@ -23,7 +23,26 @@
       "format": "vocabulary",
       "kind": "retest",
       "source_exercise_id": "2026-12-01-S01-CR19-E03",
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "Komponstler",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "lexical_recall": "partial",
+        "article_recall": "not_answered",
+        "plural_recall": "not_answered"
+      },
+      "correction": "der Komponist — die Komponisten",
+      "note": "Identifiable stem; requested spelling, article and plural need review.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S02-MX02-E02",
@@ -39,7 +58,24 @@
       "format": "verb",
       "kind": "retest",
       "source_exercise_id": "2026-12-01-S01-CR16-E10",
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "anfassen",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "correct",
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "anfassen",
+      "note": "Correct delayed independent recall after earlier spelling error.",
+      "next_retest_date": "2026-12-09",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S02-MX02-E03",
@@ -54,7 +90,28 @@
       ],
       "format": "sentence",
       "kind": "context",
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "Je mehr ich Deutsch spreche, desto besser vertraue ich, obwohl ich noch fehler mache",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "je_desto": "correct",
+        "word_order": "correct",
+        "obwohl": "correct",
+        "lexical_expression": "incorrect",
+        "noun_capitalization": "incorrect"
+      },
+      "correction": "Je mehr ich Deutsch spreche, desto selbstbewusster werde ich, obwohl ich noch Fehler mache.",
+      "note": "Je mehr ich Deutsch spreche is valid; coordinated comparative and obwohl word order are correct. Besser vertraue ich does not express becoming more confident here. Write Fehler with a capital F.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S02-MX02-E04",
@@ -69,7 +126,24 @@
       ],
       "format": "vocabulary",
       "kind": "first_pass",
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "seltsam, komisch",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "correct",
+      "results": {
+        "lexical_recall": "correct"
+      },
+      "correction": "komisch; seltsam is also valid",
+      "note": "Both adjectives fit; exact target independently included.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S02-MX02-E05",
@@ -92,7 +166,31 @@
         "2026-12-06-S01-MX01-E05",
         "2026-12-06-S01-GR07-E03"
       ],
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "Bevor du mir die Unterlage schickst, sicherstellst du, dass der Berich ist, zu vorbereiten, und du weißt, Worüber den mit wem sprichst",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "partial",
+      "results": {
+        "bevor": "correct",
+        "recipient_Dativ": "correct",
+        "noun_plural": "incorrect",
+        "imperative": "incorrect",
+        "parallel_subordinate_clauses": "partial",
+        "person_pronoun": "correct",
+        "da_r_reference": "incorrect",
+        "embedded_word_order": "incorrect"
+      },
+      "correction": "Bevor du mir die Unterlagen schickst, stell sicher, dass der Bericht fertig ist und dass du weißt, mit wem du darüber sprechen willst.",
+      "note": "Correct bevor word order and mir; mit wem correctly asks about a person. Match plural Unterlagen, use imperative stell sicher, put ist last in dass der Bericht fertig ist, and use darüber for the report inside the embedded question.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     },
     {
       "exercise_id": "2026-12-06-S02-MX02-E06",
@@ -107,9 +205,43 @@
       ],
       "format": "verb",
       "kind": "first_pass",
-      "status": "pending"
+      "status": "graded",
+      "learner_answer_raw": "nachdenken",
+      "assessment_date": "2026-12-06",
+      "hint_used": false,
+      "result": "correct",
+      "results": {
+        "infinitive_recall": "correct"
+      },
+      "correction": "nachdenken",
+      "note": "Correct independent infinitive; Perfekt not assessed.",
+      "next_retest_date": "2026-12-07",
+      "retest_intervals_days": [
+        1,
+        3,
+        7,
+        14,
+        30
+      ]
     }
   ],
-  "graded_count": 0,
-  "pending_count": 6
+  "graded_count": 6,
+  "pending_count": 0,
+  "completed_on": "2026-12-06",
+  "summary": {
+    "attempted": 6,
+    "fully_correct": 3,
+    "partial": 3,
+    "verbs_exact": 2,
+    "vocabulary_exact": 1,
+    "context_sentences_attempted": 2,
+    "new_verb_coverage": 1,
+    "new_vocab_coverage": 1,
+    "priority_retests": [
+      "Komponist article, spelling and plural",
+      "selbstbewusster werden; noun capitalization",
+      "stell sicher, dass; embedded mit wem and darüber"
+    ],
+    "next_priority_retest_date": "2026-12-07"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "study_day": 4,
-  "session_id": "2026-12-06-S02",
+  "session_id": "2026-12-06-S03",
   "verb_ids": [
     341,
     243,
@@ -81,15 +81,17 @@
   "issued_batches": [
     "GR07",
     "MX01",
-    "MX02"
+    "MX02",
+    "CR22"
   ],
   "completed_batches": [
     "GR07",
-    "MX01"
+    "MX01",
+    "MX02"
   ],
   "status": "open",
   "grammar_status": "reviewed_needs_retest",
-  "sentences_completed": 7,
+  "sentences_completed": 9,
   "perfekt_status": "deferred_by_learner",
   "carryover": {
     "batch_id": "CR21",
@@ -119,7 +121,7 @@
     "path": "review_progress/days/2026-12-06/GR07.json",
     "next_retest_date": "2026-12-07"
   },
-  "next_action": "Grade the six mixed-format prompts in MX02 using their original IDs. Rotate grammar topics, position and item types in subsequent rounds.",
+  "next_action": "Grade the original ten CR22 infinitives. Continue with single-format batches; keep verb, vocabulary, and sentence prompts in separate rounds.",
   "new_first_pass_selection": "in_progress",
   "priority_context_retests": [
     {
@@ -169,7 +171,15 @@
     {
       "exercise_id": "2026-12-06-S01-MX01-E05",
       "due_on": "2026-12-07"
+    },
+    {
+      "exercise_id": "2026-12-06-S02-MX02-E03",
+      "due_on": "2026-12-07"
+    },
+    {
+      "exercise_id": "2026-12-06-S02-MX02-E05",
+      "due_on": "2026-12-07"
     }
   ],
-  "review_format": "mixed_review"
+  "review_format": "separate_rounds"
 }

@@ -23,19 +23,23 @@
   "order_path": "review_progress/order.json",
   "current_day": 4,
   "current_date": "2026-12-06",
-  "session_id": "2026-12-06-S02",
-  "active_batch": null,
+  "session_id": "2026-12-06-S03",
+  "active_batch": {
+    "batch_id": "CR22",
+    "path": "review_progress/days/2026-12-06/CR22.json",
+    "status": "issued"
+  },
   "day_plan": "review_progress/days/2026-12-06/plan.json",
   "coverage": {
-    "verbs": 81,
-    "vocabulary": 77,
+    "verbs": 82,
+    "vocabulary": 78,
     "perfekt": 29,
     "vocabulary_skipped": 3,
     "grammar_topics_reviewed": 4,
-    "context_sentences": 22
+    "context_sentences": 24
   },
   "status": "active",
-  "next_action": "Grade the six mixed-format prompts in MX02 using their original IDs. Rotate grammar topics, position and item types in subsequent rounds.",
+  "next_action": "Grade the original ten CR22 infinitives. Continue with single-format batches; keep verb, vocabulary, and sentence prompts in separate rounds.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -1174,16 +1178,7 @@
       "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
     }
   ],
-  "extra_context": {
-    "batch_id": "MX02",
-    "path": "review_progress/days/2026-12-06/MX02.json",
-    "status": "issued",
-    "graded": 0,
-    "pending": 6,
-    "session_id": "2026-12-06-S02",
-    "mode": "mixed_review",
-    "has_first_pass_items": true
-  },
+  "extra_context": null,
   "next_session_warmup": {
     "status": "completed_in_chat_pending_evidence_sync",
     "count": 10,
@@ -1322,6 +1317,33 @@
           "mit dem relative clause; jemanden bitten; jemandem dabei helfen",
           "modal passive, main-clause V2, and embedded word order",
           "singular noun and article paired with the plural"
+        ],
+        "next_priority_retest_date": "2026-12-07"
+      }
+    },
+    {
+      "batch_id": "MX02",
+      "path": "review_progress/days/2026-12-06/MX02.json",
+      "status": "graded",
+      "graded": 6,
+      "pending": 0,
+      "session_id": "2026-12-06-S02",
+      "mode": "mixed_review",
+      "has_first_pass_items": true,
+      "completed_on": "2026-12-06",
+      "summary": {
+        "attempted": 6,
+        "fully_correct": 3,
+        "partial": 3,
+        "verbs_exact": 2,
+        "vocabulary_exact": 1,
+        "context_sentences_attempted": 2,
+        "new_verb_coverage": 1,
+        "new_vocab_coverage": 1,
+        "priority_retests": [
+          "Komponist article, spelling and plural",
+          "selbstbewusster werden; noun capitalization",
+          "stell sicher, dass; embedded mit wem and darüber"
         ],
         "next_priority_retest_date": "2026-12-07"
       }
