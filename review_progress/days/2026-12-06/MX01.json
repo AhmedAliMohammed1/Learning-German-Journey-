@@ -1,0 +1,118 @@
+{
+  "batch_id": "MX01",
+  "session_id": "2026-12-06-S01",
+  "date": "2026-12-06",
+  "mode": "mixed_review",
+  "status": "issued",
+  "instructions": "German infinitive for verbs; article and plural for nouns; full Arabic-to-German translation for sentences. Perfekt remains deferred for this round. Grade each format and kind separately.",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-06-S01-MX01-E01",
+      "prompt_ar": "يمسح بإيده بحنان على حيوان",
+      "item_id": 282,
+      "reference": {
+        "infinitive": "streicheln",
+        "perfekt": "hat gestreichelt"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "format": "verb",
+      "kind": "retest",
+      "source_exercise_id": "2026-12-01-S01-CR16-E01",
+      "status": "pending"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-MX01-E02",
+      "prompt_ar": "لو كنت مكانك، كنت هكلم الزميل اللي بشتغل معاه علشان أطلب منه يساعدني في الموضوع ده.",
+      "reference": {
+        "sentence": "Wenn ich an deiner Stelle wäre, würde ich mit dem Kollegen sprechen, mit dem ich zusammenarbeite, um ihn zu bitten, mir dabei zu helfen."
+      },
+      "dimensions": [
+        "Konjunktiv_II",
+        "relative_preposition",
+        "purpose_infinitive",
+        "bitten_Akkusativ",
+        "helfen_Dativ",
+        "da_reference"
+      ],
+      "format": "sentence",
+      "kind": "context",
+      "related_exercise_ids": [
+        "2026-12-02-S01-GR06-extra-E04"
+      ],
+      "status": "pending"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-MX01-E03",
+      "prompt_ar": "شباك بيع التذاكر في المحطة",
+      "item_id": "V126",
+      "reference": {
+        "german": "der Schalter",
+        "plural_or_reference": "die Schalter",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "format": "vocabulary",
+      "kind": "first_pass",
+      "status": "pending"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-MX01-E04",
+      "prompt_ar": "يكبر ويتربّى في مكان خلال طفولته",
+      "item_id": 341,
+      "reference": {
+        "infinitive": "aufwachsen",
+        "perfekt": "ist aufgewachsen"
+      },
+      "dimensions": [
+        "infinitive_recall"
+      ],
+      "format": "verb",
+      "kind": "first_pass",
+      "status": "pending"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-MX01-E05",
+      "prompt_ar": "مع إن التقرير لازم يتراجع النهارده، أنا لسه مش عارف إحنا بنتكلم عن إيه في الاجتماع.",
+      "reference": {
+        "sentence": "Obwohl der Bericht heute überprüft werden muss, weiß ich immer noch nicht, worüber wir in der Besprechung sprechen."
+      },
+      "dimensions": [
+        "obwohl",
+        "modal_passive",
+        "main_clause_V2",
+        "wo_r_question",
+        "embedded_word_order"
+      ],
+      "format": "sentence",
+      "kind": "context",
+      "status": "pending"
+    },
+    {
+      "exercise_id": "2026-12-06-S01-MX01-E06",
+      "prompt_ar": "العين، عضو النظر",
+      "item_id": "V350",
+      "reference": {
+        "german": "das Auge",
+        "plural_or_reference": "die Augen",
+        "type": "noun"
+      },
+      "dimensions": [
+        "lexical_recall",
+        "article_recall",
+        "plural_recall"
+      ],
+      "format": "vocabulary",
+      "kind": "retest",
+      "source_exercise_id": "2026-12-01-S01-CR19-E02",
+      "status": "pending"
+    }
+  ],
+  "graded_count": 0,
+  "pending_count": 6
+}

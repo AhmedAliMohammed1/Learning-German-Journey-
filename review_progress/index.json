@@ -35,7 +35,7 @@
     "context_sentences": 20
   },
   "status": "active",
-  "next_action": "On continuation, prioritize due retests and proceed with first-pass review for study day 4. GR07 transfer retest due 2026-12-07.",
+  "next_action": "Grade MX01 by prompt format and kind, then rotate verbs, contextual grammar and vocabulary in the next review round.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -1174,7 +1174,16 @@
       "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
     }
   ],
-  "extra_context": null,
+  "extra_context": {
+    "batch_id": "MX01",
+    "path": "review_progress/days/2026-12-06/MX01.json",
+    "status": "issued",
+    "graded": 0,
+    "pending": 6,
+    "session_id": "2026-12-06-S01",
+    "mode": "mixed_review",
+    "has_first_pass_items": true
+  },
   "next_session_warmup": {
     "status": "completed_in_chat_pending_evidence_sync",
     "count": 10,
