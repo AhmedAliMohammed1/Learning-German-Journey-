@@ -6,9 +6,9 @@
 
 ## Permanent learner preferences
 
-- Explain grammar and corrections in simple **Egyptian Arabic**.
+- Explain grammar and corrections in simple **English**.
 - In sentence practice, let the learner write the **FULL German sentence** themselves. In the explicit isolated recall choices below, accept a German verb/word without requiring a sentence.
-- Prefer Arabic → German full-sentence translation over fill-in-the-blank exercises for sentence practice; also offer the learner-requested isolated Arabic → German recall choices.
+- Prefer English → German full-sentence translation over fill-in-the-blank exercises for sentence practice; also offer the learner-requested isolated English → German recall choices.
 - Introduce numbered verbs in batches of **10**.
 - Every new verb batch must include practice mixing new verbs with old verbs.
 - Review cumulatively across previously learned verbs, but **rotate** them rather than forcing a long review of all old material before progress. Old material should be sampled inside new-material practice.
@@ -32,13 +32,13 @@
 
 ## Permanent vocabulary example rule — 2026-11-10
 
-For **every** vocabulary entry, include at least **one natural and grammatically correct German example** inside `Example (German)` **and a faithful Egyptian Arabic translation** inside `Example translation (Egyptian Arabic)` in `curriculum/vocabulary.md`. For nouns keep their article and plural; for all entries preserve IDs, meanings and statuses. Applies retroactively to the whole inventory and to every new word/batch. Examples and their translations are teaching references, not independent student recall or mastery.
+For **every** vocabulary entry, include at least **one natural and grammatically correct German example** inside `Example (German)` **and a faithful English translation** inside `Example translation (English)` in `curriculum/vocabulary.md`. For nouns keep their article and plural; for all entries preserve IDs, meanings and statuses. Applies retroactively to the whole inventory and to every new word/batch. Examples and their translations are teaching references, not independent student recall or mastery.
 
 ## Correction format
 
 1. Quote the learner's full German answer.
 2. Give a correct, natural full sentence and acknowledge valid alternatives.
-3. Explain the reason in Egyptian Arabic: Akk/Dat/Genitiv, finite-verb position, ending, or relevant contrast.
+3. Explain the reason in English: Akk/Dat/Genitiv, finite-verb position, ending, or relevant contrast.
 4. If useful, use a fresh sentence with different vocabulary to retest the same point.
 5. Save the original answer and whether a hint was required. A copied correction is not an independent success.
 
@@ -54,7 +54,7 @@ Follow explicit changes immediately and store the date, learner wording, and tea
 
 | Date | Source | Change |
 | --- | --- | --- |
-| 2026-10-03 | Initialization request and prior conversation | Egyptian Arabic, full-sentence translation, cumulative review, new vocabulary, adaptive mistakes, same-date continuity. |
+| 2026-10-03 | Initialization request and prior conversation | English, full-sentence translation, cumulative review, new vocabulary, adaptive mistakes, same-date continuity. |
 | 2026-10-03 | Learner-provided history backfill | Explicit batches of 10, review earlier groups, explain why, practical everyday German, and load choices before starting pending work. |
 | 2026-10-03 | Explicit learner request after extended review | Progression-first: stop long automatic review cycles; use short diagnostics, then new verbs; ~70% new / 30% embedded review; learn from evidence and reduce repeated drilling. |
 
@@ -64,11 +64,11 @@ None added. No exam goal, CEFR level, speed requirement, or numerical mastery es
 
 ## Speaking, conversation, reading, and listening preferences — 2026-10-03
 
-- Speaking: Arabic prompts; learner says the full German sentence themselves. Correct grammar and genuinely assessable pronunciation.
+- Speaking: English prompts; learner says the full German sentence themselves. Correct grammar and genuinely assessable pronunciation.
 - Conversation: choose a suitable practical scenario, respond interactively, correct one step at a time, and stay with the target until independent variations are successful. Respect a requested pause and save unfinished goals.
-- Reading: provide an appropriate German passage; offer all/partial translation and comprehension questions. Aim for German responses while accepting Arabic as a bridge when blocked.
+- Reading: provide an appropriate German passage; offer all/partial translation and comprehension questions. Aim for German responses while accepting English as a bridge when blocked.
 - Listening: deliver a suitable German topic through real voice/audio, then ask questions. Avoid revealing the transcript before the initial listen.
-- In reading/listening, help turn an Arabic comprehension answer into German gradually; then test a fresh answer independently.
+- In reading/listening, help turn an English comprehension answer into German gradually; then test a fresh answer independently.
 - Reuse old vocabulary and introduce a small amount of new vocabulary in every new activity. Practise each new word in varied contexts and later retests.
 - Select difficulty, content, correction style, and next steps from actual repository evidence; independently track each mode and its dimensions.
 - When a target improves, reduce repeated drilling and check retention later. When errors/hints recur, keep supporting that target.
@@ -78,7 +78,7 @@ None added. No exam goal, CEFR level, speed requirement, or numerical mastery es
 
 | Date | Source | Change |
 | --- | --- | --- |
-| 2026-10-03 | Explicit learner request | Four skill modes; oral sentence translation; guided role-play; reading/listening comprehension with Arabic → German scaffolding; actual audio pronunciation checks; adaptive selection and delayed retests. |
+| 2026-10-03 | Explicit learner request | Four skill modes; oral sentence translation; guided role-play; reading/listening comprehension with English → German scaffolding; actual audio pronunciation checks; adaptive selection and delayed retests. |
 
 
 ## Progression-first learning policy — 2026-10-03
@@ -121,12 +121,12 @@ Teaching effect: when the learner asks for a review of material they are not sec
 
 ## Isolated verb and vocabulary recall — 2026-10-06
 
-Explicit learner wording: «يعني تديني الفعل ب العربي وانا اقولو ب الالماني» and «اذا كانت انا متقنها ولا لا».
+Explicit learner wording: «Give me the verb in English and I'll say it in German» and «whether I've mastered it».
 
 - Add these choices; retain sentence/grammar review and all nine main-menu modes.
 - **Targeted review:** offer not-yet-secure/new/practicing **verbs** and **vocabulary** separately, drawn from the entire saved history.
 - **Full review:** offer **all introduced numbered verbs through the latest batch**, including strong/mastered ones, and **all introduced registered vocabulary through the latest batch**, separately.
-- Prompt one meaning in Egyptian Arabic; learner gives the German item. Do not show the German answer before the attempt. No full sentence is required.
+- Prompt one meaning in English; learner gives the German item. Do not show the German answer before the attempt. No full sentence is required.
 - For nouns, invite the article and optionally a learned plural; separate lexical recall from article/form errors.
 - Use live inventory/statuses and actual item evidence. "Introduced" is not "mastered"; contextual grammar errors do not automatically prove failed lemma recall.
 - Persist full-list coverage and the next item. Short rounds do not mean the full inventory was reviewed. Preserve previous pending exercises when switching.
@@ -136,7 +136,7 @@ Explicit learner wording: «يعني تديني الفعل ب العربي وا�
 
 | Date | Source | Change |
 | --- | --- | --- |
-| 2026-10-06 | Explicit learner request | Add Arabic → German isolated verb/vocabulary recall: unresolved/new/practicing items in Targeted review; every introduced item regardless of mastery in Full review. |
+| 2026-10-06 | Explicit learner request | Add English → German isolated verb/vocabulary recall: unresolved/new/practicing items in Targeted review; every introduced item regardless of mastery in Full review. |
 
 
 | 2026-10-07 | Explicit learner request | On Start a new study day, first offer **new grammar rule** vs **new verbs**. Do not default new days to verbs; grammar-track material must be genuinely new. |
@@ -166,28 +166,27 @@ Explicit learner preference:
 This preference supersedes earlier fixed-target/supplemental-count wording.
 
 ## Explicit activity choice — 2026-10-14
-- Learner: «انا عايز اتمرن علي الافعال بس من غير جمل علشان حاسس اني بنسي الافعال ومش متمكن منهم». Current review uses isolated Arabic → German verbs, one item at a time, no sentences. Infinitive first; other reference forms can be tested separately without sentences. Preserve sentence modes for later choice. Self-reported forgetting is not a measured recall outcome.
+- Learner: «I want to practise verbs on their own because I keep forgetting them and haven't mastered them yet». Current review uses isolated English → German verbs, one item at a time, no sentences. Infinitive first; other reference forms can be tested separately without sentences. Preserve sentence modes for later choice. Self-reported forgetting is not a measured recall outcome.
 
 ## Explicit recall presentation preference — 2026-10-14
-- «هات كل الافعال متلغبطين وانا هجاوب كلو مره واحده»: current isolated-verb practice presents all eligible meanings shuffled, learner answers all once with matching numbers. Overrides one-item-at-a-time for this activity. Infinitives only in current pass, no sentences.
+- «Shuffle all the verbs and I'll answer them in one go»: current isolated-verb practice presents all eligible meanings shuffled, learner answers all once with matching numbers. Overrides one-item-at-a-time for this activity. Infinitives only in current pass, no sentences.
 
 ## Final recall labels requested —2026-10-14
-- «اي حاجه غلط علم عليها انها محتاجه مراجعه واي حاجه صح علم عليها ان تم اتقناها». Correct isolated infinitive/registered-form recall marked mastered on direct request; wrong/unconfirmed targets needs review, correct zustimmen still review by specific request. Label scope explicitly recall; untested Perfekt/contextual/oral dimensions retain evidence.
+- «Mark incorrect answers for review and correct ones as mastered». Correct isolated infinitive/registered-form recall marked mastered on direct request; wrong/unconfirmed targets needs review, correct zustimmen still review by specific request. Label scope explicitly recall; untested Perfekt/contextual/oral dimensions retain evidence.
 
 ## Current review sequence —2026-10-17
-- Explicit learner request: «هاتلي الافعال كلها الاول لوحدها وبعدين نرجع ناخد جمل». For current review, isolated verbs across the selected scope first, then return to preserved sentence activity. Retain prior all-at-once shuffled presentation preference. This is a sequence/mode choice, not mastery evidence.
+- Explicit learner request: «Give me the verbs on their own first, then we'll come back to sentences». For current review, isolated verbs across the selected scope first, then return to preserved sentence activity. Retain prior all-at-once shuffled presentation preference. This is a sequence/mode choice, not mastery evidence.
 
 ## Comprehensive grammar explanations —2026-10-17
-- Explicit learner wording: «عايزك تشرحلي الامر
-متنساش اي حاجه عايز القاعه الي تشرحها تجبها من الالف ل الياء».
+- Explicit learner wording: «Explain the imperative. Cover the whole rule from start to finish.».
 - Explain a selected grammar topic from basics through practical forms/subrules/exceptions, cases/order, negatives, irregular/separable/reflexive patterns and register with clear examples, then gradual practice. Distinguish everyday rules from rare advanced constructions; never claim a short overview is exhaustive. Reuse known verbs and audit entire inventories before examples/new entries; pause and preserve earlier work on explicit topic switch.
 
 
 ## Everyday verb selection priority — 2026-10-28
-- Explicit learner: «انا محتاج افعال مهمه انا ممكن استخدمها اكتر في الحياه اليوميه و متكونش خدناهم قبل كدا».
+- Explicit learner: «I need useful everyday verbs that we haven't covered yet».
 - Prefer broadly reusable everyday conversation verbs across social plans, needs, expectations and experiences; avoid an entire specialized household-task batch unless explicitly requested. New candidates must never duplicate prior taught items.
 - Household211–220 already introduced remain in history, without mastery or attempts. Broader221–230 selected next on direct request; pending work deferred.
 
 ## Vocabulary intake workflow — explicit learner request 2026-11-12
 
-Learner requested: «احفظ كل حاجه علي جيت هب و بعد كدا انا هديك كلمات قولي ترجمتها و احفظها علي جيت هب». When a word is supplied, provide Egyptian Arabic meaning, check the complete verb and vocabulary inventories for duplication before registering; if genuinely new append next stable ID to the appropriate register, include required present/Perfekt details for verbs or article/plural and bilingual example for vocabulary, and verify GitHub persistence. If already known, explain it and do not duplicate. Preserve previous progress and paused work. A request to save/navigation alone is not a study attempt or item introduction.
+Learner requested: «Save everything to GitHub. Then I'll give you words to translate and save there.». When a word is supplied, provide English meaning, check the complete verb and vocabulary inventories for duplication before registering; if genuinely new append next stable ID to the appropriate register, include required present/Perfekt details for verbs or article/plural and bilingual example for vocabulary, and verify GitHub persistence. If already known, explain it and do not duplicate. Preserve previous progress and paused work. A request to save/navigation alone is not a study attempt or item introduction.

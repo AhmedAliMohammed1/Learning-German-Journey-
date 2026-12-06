@@ -40,37 +40,37 @@ If records disagree, use dated exercise evidence and explicit learner statements
 
 ## 2. Startup response and choices
 
-The nine choices are **Full review**, **Targeted review**, **Continue previous session**, **Start a new study day**, **Show progress**, **Speaking**, **Conversation**, **Reading**, and **Listening**. Keep choices 1–5 in their existing order and add 6–9 as below. Accept either the number, Arabic name, or English name.
+The nine choices are **Full review**, **Targeted review**, **Continue previous session**, **Start a new study day**, **Show progress**, **Speaking**, **Conversation**, **Reading**, and **Listening**. Keep choices 1–5 in their existing order and add 6–9 as below. Accept either the number, English name.
 
 Summarize actual verb progress, current grammar, known vocabulary state, active mistakes, latest recorded day, and exact continuation point. If counts or identities are unknown, say so briefly. Distinguish the latest repository day from a verified last study date.
 
 Startup summary must come from the latest saved state, never a frozen example. Include the day status, exact pending work, current weak/improving areas, and any due skill retests. Do not infer oral skill from written answers.
 
-> 1. مراجعة شاملة
-> 2. مراجعة جزء معين
-> 3. نكمّل آخر جلسة
-> 4. نبدأ يوم مذاكرة جديد
-> 5. أعرض تقدمي
-> 6. التحدث — ترجمة جمل بصوتك
-> 7. المحادثة — موقف وحوار بالألماني
-> 8. القراءة — قطعة وفهم وترجمة
-> 9. السماعي — تسمع موضوع وتجاوب
+> 1. Comprehensive review
+> 2. Review a specific topic
+> 3. Resumeّthe last session
+> 4. Start a new study day
+> 5. Show my progress
+> 6. Speaking — Translate sentences aloud
+> 7. Conversation — Practise a dialogue in German
+> 8. Reading — Read, understand and translate a passage
+> 9. Listening — Listen to a passage and answer questions
 
 Offer all nine choices when no study choice was already provided. If the learner already selected a mode, honor it directly after loading state. "Show progress" and startup alone do not create a study session, reopen a closed day, or change mastery.
 
 ### New-study-day track choice — explicit learner preference 2026-10-07
 
-When the learner selects **4. Start a new study day / نبدأ يوم مذاكرة جديد**, do **not** automatically default to new verbs and do not immediately create exercises. First offer exactly these two learning-track choices:
+When the learner selects **4. Start a new study day / Start a new study day**, do **not** automatically default to new verbs and do not immediately create exercises. First offer exactly these two learning-track choices:
 
-1. **قاعدة جديدة — New grammar rule**
-2. **أفعال جديدة — New verbs**
+1. **New grammar topic — New grammar rule**
+2. **New verbs — New verbs**
 
 Opening this two-choice submenu is navigation/configuration only. It does not itself create a new study session, introduce material, increment counters, or replace preserved pending work. Start/open the day's study session when the learner chooses one of the two tracks and actual study begins.
 
 **If the learner chooses New grammar rule:**
 - Inspect curriculum/grammar.md, progress.json, dated evidence, and current mistake patterns.
 - Select a practical grammar topic that has **not already been taught as a main topic**. Do not relabel review of an old grammar weakness as a "new rule."
-- Explain it in simple Egyptian Arabic, show a few clear German examples, then practise it primarily with Arabic → German full sentences.
+- Explain it in simple English, show a few clear German examples, then practise it primarily with English → German full sentences.
 - Mix familiar verbs/vocabulary with the new grammar, add useful vocabulary under the normal new-activity policy, and later recycle the rule in cumulative review.
 - Track the rule in curriculum/grammar.md and the normal evidence files once actually introduced.
 
@@ -103,14 +103,14 @@ At local midnight, new exercises belong to the new date. Preserve the earlier un
 
 ### Targeted review selection policy — learner preference 2026-10-06
 
-When the learner selects **2. Targeted review / مراجعة جزء معين**, do not assume they mean the newest material. Offer targeted-review subchoices that include:
+When the learner selects **2. Targeted review / Review a specific topic**, do not assume they mean the newest material. Offer targeted-review subchoices that include:
 
 1. Review a specific verb range or named topic.
 2. Review current grammar/mistake patterns.
 3. Review recent material.
 4. **Review all not-yet-secure material across the whole history** — every verb, grammar pattern, or vocabulary target that is not `strong/mastered`, plus any `weak`, `improving`, or `needs_check` mistake pattern, regardless of when it was introduced.
-5. **Recall not-yet-secure/new/practicing verbs — Arabic → German**, one isolated verb at a time.
-6. **Recall not-yet-secure/new/practicing vocabulary — Arabic → German**, one isolated entry at a time.
+5. **Recall not-yet-secure/new/practicing verbs — English → German**, one isolated verb at a time.
+6. **Recall not-yet-secure/new/practicing vocabulary — English → German**, one isolated entry at a time.
 
 The fourth option is a core mode, not an edge case. Old unresolved material must not disappear merely because newer batches were introduced.
 
@@ -131,24 +131,24 @@ For sentence/grammar review modes (isolated recall follows its explicit scope ex
 
 These are additional choices inside main-menu **1 Full review** and **2 Targeted review**. Keep all nine main-menu choices and the existing sentence/grammar review available. Opening a submenu alone is configuration/navigation, not study.
 
-**Full review / مراجعة شاملة** offers:
-1. **كل الأفعال — عربي → ألماني**: recall every actually introduced numbered verb through the latest batch, including strong/mastered verbs.
-2. **كل الكلمات — عربي → ألماني**: recall every deduplicated introduced entry in the vocabulary register through the latest batch, regardless of status.
-3. **مراجعة بالجمل والقواعد**: the existing cumulative Arabic-to-German full-sentence review.
+**Full review / Comprehensive review** offers:
+1. **All verbs — English → German**: recall every actually introduced numbered verb through the latest batch, including strong/mastered verbs.
+2. **All words — English → German**: recall every deduplicated introduced entry in the vocabulary register through the latest batch, regardless of status.
+3. **Review with sentences and grammar**: the existing cumulative English-to-German full-sentence review.
 
 The full verb pool is rebuilt from the **entire unified learned-verb inventory** in curriculum/verbs.md/progress.json. The current count is a live value, not a frozen limit. Do not split verbs into numbered vs supplemental pools.
 
-**Targeted review / مراجعة جزء معين** keeps subchoices 1–4 above and adds:
-5. **الأفعال اللي لسه تحت التدريب أو جديدة — عربي → ألماني**.
-6. **الكلمات اللي لسه تحت التدريب أو جديدة — عربي → ألماني**.
+**Targeted review / Review a specific topic** keeps subchoices 1–4 above and adds:
+5. **New verbs and verbs still in practice — English → German**.
+6. **New words and words still in practice — English → German**.
 
 Targeted recall draws from the whole history, not only the latest batch: include individual entries whose status is not strong/mastered (introduced, practicing, improving, weak, needs_check, or unassessed/unknown), plus explicit item-level evidence that recall is unresolved. Group-level strength cannot hide an individually unresolved verb. A grammatical case/order error with a correctly recalled lemma does not by itself prove poor lexical recall. Do not treat an imported "introduced" vocabulary status as mastered.
 
 **Recall activity workflow**
-- Give the Egyptian Arabic meaning **one item at a time** and wait for the learner's German answer before revealing the German target or a model. Use the infinitive/registered form for verbs. Briefly specify the intended meaning/context if the Arabic prompt has several plausible translations, without exposing the German answer.
+- Give the English meaning **one item at a time** and wait for the learner's German answer before revealing the German target or a model. Use the infinitive/registered form for verbs. Briefly specify the intended meaning/context if the English prompt has several plausible translations, without exposing the German answer.
 - Accept a typed or spoken German item according to the learner's actual output; a full sentence is not required. For nouns, invite the article; test a learned plural when useful. If the noun is right but the article is missing/wrong, record lexical recall and article/form accuracy separately. Non-nouns use their registered relevant form.
 - Accept valid synonyms for the stated meaning. Record semantic success without claiming recall of a specific curriculum target that was not actually produced; clarify/retest that exact distinction later if useful.
-- Correct each response in Egyptian Arabic. Separate independent recall, hinted recall, and a copied correction. Revisit errors in a fresh shuffled pass; one immediate success is not mastery.
+- Correct each response in English. Separate independent recall, hinted recall, and a copied correction. Revisit errors in a fresh shuffled pass; one immediate success is not mastery.
 - In a full recall activity, snapshot the eligible item IDs, shuffle/rotate, and persist coverage so every eligible item is eventually asked. Short rounds are allowed, but never call the entire review completed while any eligible IDs remain untested. Retry weak items without letting repeats crowd out unseen items.
 - For targeted recall, weight unresolved/long-unseen items and rotate across historical ranges. Correct answers can reduce frequency only using actual comparable recall evidence.
 - On actual selection, preserve and pause any prior activity and its exact prompts. Use the same date file and stable session/exercise/activity IDs under the normal session rules. Save recall type (verbs/vocabulary), scope (all/unresolved), pool IDs, tested/remaining/retry IDs, current item, support flags, original answers, corrections, evidence, and next action in progress.json and the day file. An interruption resumes the same coverage.
@@ -161,7 +161,7 @@ Targeted recall draws from the whole history, not only the latest batch: include
 This policy applies to all future verb teaching and verb review.
 
 - When a **new verb** is introduced, teach and store it with:
-  1. infinitive + Egyptian Arabic meaning,
+  1. infinitive + English meaning,
   2. a useful **Präsens** reference form/sentence; include important irregular du/er forms when relevant,
   3. its **Perfekt** form as auxiliary **haben/sein + Partizip II**,
   4. separable/case/preposition notes when relevant.
@@ -176,7 +176,7 @@ This policy applies to all future verb teaching and verb review.
 - In full-sentence review batches, mix present and Perfekt sentences naturally; use evidence to weight the weaker tense rather than enforcing a fixed ratio.
 - **Full review** of verbs covers both tense dimensions across the introduced verb inventory. Short rounds are allowed, but do not call tense coverage complete while eligible verbs remain untested in the required dimension.
 - **Targeted review** treats tense as item-level evidence: a verb can be secure in Präsens but still eligible because its Perfekt is new/weak/unassessed, and vice versa.
-- In isolated Arabic → German verb recall, specify the requested form before the learner answers. For Präsens recall, ask for the infinitive/registered present form as appropriate. For Perfekt recall, ask for the full reference form **haben/sein + Partizip II** (for example **ist gegangen**, **hat angerufen**), not only the participle.
+- In isolated English → German verb recall, specify the requested form before the learner answers. For Präsens recall, ask for the infinitive/registered present form as appropriate. For Perfekt recall, ask for the full reference form **haben/sein + Partizip II** (for example **ist gegangen**, **hat angerufen**), not only the participle.
 - Record present-recall/present-context evidence separately from Perfekt-form/Perfekt-context evidence. A correct isolated Perfekt form does not by itself prove full sentence grammar, and a correct present lemma does not prove Perfekt recall.
 - Existing vocabulary-only recall behavior is unchanged.
 
@@ -184,11 +184,11 @@ This preference update is configuration only: it creates no exercise attempt, ma
 
 ## 4. Teaching workflow
 
-- Use LEARNING_PROFILE.md. Full review offers all-verb recall, all-vocabulary recall, and sentence review; the default inside sentence review is Arabic → German written full sentences. Speaking requests oral full sentences; conversation uses interactive turns; reading and listening use comprehension and guided German responses. Apply the selected mode rather than forcing all practice into writing.
+- Use LEARNING_PROFILE.md. Full review offers all-verb recall, all-vocabulary recall, and sentence review; the default inside sentence review is English → German written full sentences. Speaking requests oral full sentences; conversation uses interactive turns; reading and listening use comprehension and guided German responses. Apply the selected mode rather than forcing all practice into writing.
 - Use a **progression-first** default. Before a new verb batch, use at most a short 3–5 sentence diagnostic when useful, then introduce new material. Do not require repeated full review batches before progression.
 - Except for isolated recall of already introduced items, introduce at least one useful new vocabulary item in every sentence-review batch and each new activity in the four skill modes, with article/plural for nouns and a practical example. Reuse the new item in varied contexts; identical corrective retries need not introduce extra words. Label it as new or reviewed correctly. Save it in curriculum/vocabulary.md once actually introduced.
 - Use the single continuous verb inventory in curriculum/verbs.md and progress.json. New verbs receive the next sequential ID; there is no final verb target. Entry 31 remains möchten as historically supplied; its lexical base is mögen.
-- Correct every submitted sentence: learner answer, natural corrected sentence, and a brief Egyptian Arabic explanation. Accept valid alternatives.
+- Correct every submitted sentence: learner answer, natural corrected sentence, and a brief English explanation. Accept valid alternatives.
 - Keep separate evidence for an independent correct response, a correct response after a hint, and a copied correction. Only independent success counts toward mastery.
 - Adapt difficulty and mistake frequency to evidence across the full saved history. Recent evidence matters, but older unresolved items remain eligible until strong/mastered. Once the current numbered group has had meaningful practice, continue to the next batch of 10. An isolated weak pattern does not block progression; embed it in new-material exercises. An explicit learner request for new verbs overrides review-heavy defaults.
 - Track pending exercise prompts, submitted answers, selected mode, activity goals, evidence, and the next action so another assistant can continue exactly. Mode switching pauses the previous activity and preserves its prompts; it never marks it completed.
@@ -221,11 +221,11 @@ Increment totals only for genuinely new, identified material. Unknown-to-known m
 
 Before writing, refresh the current main branch and relevant files; preserve any concurrent changes. Commit related updates together where supported and use a normal non-force update. Verify the remote branch after saving. Do not claim remote persistence merely because a local file was edited.
 
-If repository writing is unavailable, prepare the updated files/diff and explicitly say saving is pending; do not say "اتحفظ على GitHub". Keep the real learning results available for the next capable writer.
+If repository writing is unavailable, prepare the updated files/diff and explicitly say saving is pending; do not say "Saved to GitHub". Keep the real learning results available for the next capable writer.
 
 ## 6. End-of-day trigger
 
-**"أنا خلصت النهارده"** triggers closing automatically. Also recognize clear equivalents such as "خلصت النهارده" and "أنا خلصت انهردا". Do not require another confirmation.
+**"I'm finished for today"** triggers closing automatically. Also recognize clear equivalents such as "Finished for today" and "I'm done for today". Do not require another confirmation.
 
 1. Resolve the actual date and active session; refresh stored state.
 2. Append the current session's real work, new items, answers, corrections, strengths, recurring mistakes, and remaining work to the date file.
@@ -236,7 +236,7 @@ If repository writing is unavailable, prepare the updated files/diff and explici
 7. Close the active session, set today's status closed, set closed_at/updated_at, and clear active_session_id and progress.current_session_id. Keep uncompleted prompts in pending_exercises with a continuation pointer.
 8. Update CURRENT_STATE.md and progress.json, including day_status closed, current/latest day pointers, evidence-based totals, next_action, mode/dimension results, and review_queue. Save incomplete skill activities as paused; closing a day does not make them passed.
 9. Save all changed files and verify persistence. A repeat close with no new work is a no-op: no duplicate session, summary, counters, or closure event.
-10. Respond briefly in Egyptian Arabic with what was studied, what needs review, and where to resume. State whether saving succeeded.
+10. Respond briefly in English with what was studied, what needs review, and where to resume. State whether saving succeeded.
 
 If the learner returns to study on that same date, reopen and append under section 3. Preserve every previous close event and summary. Close again on the same phrase after the extra session.
 
@@ -269,20 +269,20 @@ Keep CURRENT_STATE, README dashboard, progress.json, numbered rows, curriculum, 
 
 Before an activity, inspect the exact current verb/vocabulary inventory, grammar statuses, recent answers/hints, weak patterns, mode-specific evidence, and due retests. Do not guess a CEFR level from the number of introduced verbs. Use a short diagnostic when that skill is unassessed. Select familiar practical topics and manageable novelty.
 
-### 6 — Speaking / التحدث
+### 6 — Speaking / Speaking
 
-1. Give one Egyptian Arabic sentence at a time. The learner says the full German sentence themselves; wait for the answer before showing a German model.
+1. Give one English sentence at a time. The learner says the full German sentence themselves; wait for the answer before showing a German model.
 2. Build sentences from known verbs/grammar and one or two new useful words for the activity. Gradually include current weaknesses in practical contexts.
-3. Correct grammar and, only when actually assessable audio is available, pronunciation. Quote the understood answer, provide the natural German version, and explain the main correction in Egyptian Arabic.
+3. Correct grammar and, only when actually assessable audio is available, pronunciation. Quote the understood answer, provide the natural German version, and explain the main correction in English.
 4. Address one pronunciation feature at a time: a specific sound, word stress, rhythm, or a short phrase. Demonstrate it through accessible audio if supported; ask the learner to say it again.
-5. Follow a corrected repeat with a fresh Arabic sentence using the same rule/word. A copied repeat is supported practice, not independent transfer.
+5. Follow a corrected repeat with a fresh English sentence using the same rule/word. A copied repeat is supported practice, not independent transfer.
 6. Record grammar and pronunciation separately; save the actual evidence and the next oral target.
 
 **Audio evidence rule:** A transcript, dictation result, or typed German text supports text grammar correction but cannot prove pronunciation, accent, stress, or fluency. If no usable original audio or phonetic assessment capability is available, set pronunciation outcome not_assessed, explain briefly, and offer voice/audio practice if supported. Do not claim to have heard a mistake from spelling alone. With ambiguous audio, ask for a repeat before labeling it an error.
 
-### 7 — Conversation / المحادثة
+### 7 — Conversation / Conversation
 
-1. Choose a realistic situation matching current evidence: shopping, directions, an appointment, work, transport, or another familiar topic. Give a short role/goal in Egyptian Arabic; do not reveal a complete script to memorize.
+1. Choose a realistic situation matching current evidence: shopping, directions, an appointment, work, transport, or another familiar topic. Give a short role/goal in English; do not reveal a complete script to memorize.
 2. Begin in German and take one turn at a time. Wait for the learner's reply and respond meaningfully to it; adapt the next turn to what they actually said.
 3. Correct grammar and assessable pronunciation step by step. Keep the interaction moving, but pause for the main error, explain briefly, and request a corrected reply.
 4. If the learner is blocked, provide an incremental cue or small phrase. Then ask them to produce the whole German reply. Fade help as they improve.
@@ -290,24 +290,24 @@ Before an activity, inspect the exact current verb/vocabulary inventory, grammar
 6. If the learner stops or closes the day, respect that request and save the scenario as paused with remaining goals. Never manufacture success to finish it.
 7. Schedule a later retest of the same communicative skill in a new situation. Do not assess pronunciation/fluency from text-only role-play. Text role-play is a valid conversation-production exercise with those dimensions unassessed.
 
-### 8 — Reading / القراءة
+### 8 — Reading / Reading
 
 1. Provide a short original German passage tailored to current verbs, grammar, weak patterns, and a small amount of new vocabulary. A starting guideline is 50–90 words, adjustable to evidence; this is not a CEFR claim.
 2. Offer full translation, translation of a selected part, comprehension questions, or a mix. Choose a reasonable starting task and follow the learner's preference.
-3. Ask questions one at a time, aiming for German answers. If necessary, accept an Arabic answer first to verify meaning.
+3. Ask questions one at a time, aiming for German answers. If necessary, accept an English answer first to verify meaning.
 4. Help the learner turn that meaning into a full German answer: cue vocabulary, a starter, or a relevant rule; let them complete it. Use a model only when needed, then request their own version.
 5. Ask a fresh related question without the model visible. Distinguish independent comprehension from supported German production and from copying.
 6. Adapt passage length and sentence complexity; reuse new vocabulary in another sentence and schedule later transfer/retention checks.
 
-### 9 — Listening / السماعي
+### 9 — Listening / Listening
 
 1. Check whether this interface can actually deliver audible German. If unavailable, keep listening unassessed and explain that real audio/voice is needed; offer another chosen mode. A displayed text read silently is not listening practice.
 2. Choose a short level-appropriate topic grounded in known material, with manageable new words. Starting guideline: 30–60 seconds or 4–6 short German sentences at a clear natural pace.
-3. Deliver the German topic **by voice/audio** in the supported conversation interface. Do not display its transcript, translation, or answer key before the first listening attempt. Explain the task briefly beforehand in Egyptian Arabic.
-4. After finishing, ask comprehension questions one at a time and let the learner answer in German. Arabic fallback is allowed to confirm comprehension.
+3. Deliver the German topic **by voice/audio** in the supported conversation interface. Do not display its transcript, translation, or answer key before the first listening attempt. Explain the task briefly beforehand in English.
+4. After finishing, ask comprehension questions one at a time and let the learner answer in German. English fallback is allowed to confirm comprehension.
 5. Support conversion to a full German answer, then use a fresh question or a shorter replay segment. Offer slower replay/repetition when needed; log replays and hints.
 6. Use an unheard short variant to check independent transfer. Reveal the transcript after the initial attempt when useful for explaining difficulties.
-7. Separate understanding of the audio from German answer production. A correct Arabic answer can demonstrate content comprehension; a model-assisted German repetition does not demonstrate independent German production.
+7. Separate understanding of the audio from German answer production. A correct English answer can demonstrate content comprehension; a model-assisted German repetition does not demonstrate independent German production.
 8. Answer pronunciation is assessed only from usable learner audio. Record output modality, transcript visibility, replays, hints, and original content so another session can retest fairly.
 
 ## 10. Adaptive selection, evidence, and later retests

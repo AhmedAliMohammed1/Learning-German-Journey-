@@ -5,11 +5,11 @@
   "mode": "context_sentences",
   "topic": "Mixed sentence review before verb recall",
   "status": "issued",
-  "instructions": "Translate the full sentences from Arabic into German. Accept natural equivalent constructions and score each target dimension independently.",
+  "instructions": "Translate the full sentences from English into German. Accept natural equivalent constructions and score each target dimension independently.",
   "prompts": [
     {
       "exercise_id": "2026-12-06-S03-GR08-E01-R1",
-      "prompt_ar": "أختي طلبت مني أعدّي عليها بعد الشغل، ونروح سوا نختار هدية لأبويا قبل ما المحلات تقفل.",
+      "prompt_ar": "My sister asked me to stop by after work so we could go together and pick out a present for our dad before the shops close.",
       "reference": {
         "sentence": "Meine Schwester hat mich gebeten, sie nach der Arbeit abzuholen und mit ihr ein Geschenk für unseren Vater auszusuchen, bevor die Geschäfte schließen."
       },
@@ -35,7 +35,7 @@
     },
     {
       "exercise_id": "2026-12-06-S03-GR08-E02-R1",
-      "prompt_ar": "وأنا بحضّر الشنطة للسفر، افتكرت إني وعدت جاري إني أسيب له مفتاح الشقة علشان يقدر يسقي الزرع وأنا مسافر.",
+      "prompt_ar": "While I was packing for my trip, I remembered that I had promised my neighbour I would leave him my apartment key so he could water the plants while I was away.",
       "reference": {
         "sentence": "Während ich meinen Koffer packte, fiel mir ein, dass ich meinem Nachbarn versprochen hatte, ihm den Wohnungsschlüssel zu geben, damit er während meiner Reise die Pflanzen gießen kann."
       },
@@ -62,7 +62,7 @@
     },
     {
       "exercise_id": "2026-12-06-S03-GR08-E03-R1",
-      "prompt_ar": "أنا محتار أشتري العجلة المستعملة اللي صاحبي نصحني بيها، ولا أستنى لحد ما ألاقي واحدة أرخص أقدر أروح بيها الجامعة.",
+      "prompt_ar": "I can't decide whether to buy the used bike my friend recommended or wait until I find a cheaper one I can ride to university.",
       "reference": {
         "sentence": "Ich überlege, ob ich das gebrauchte Fahrrad kaufen soll, das mir mein Freund empfohlen hat, oder ob ich warten soll, bis ich ein günstigeres finde, mit dem ich zur Uni fahren kann."
       },
@@ -76,7 +76,7 @@
     },
     {
       "exercise_id": "2026-12-06-S03-GR08-E04-R1",
-      "prompt_ar": "بدل ما أطلب أكل كل يوم، قررت أتعلم أطبخ الأكلات اللي بحبها علشان أوفّر فلوس من غير ما أضطر أستغنى عنها.",
+      "prompt_ar": "Instead of ordering food every day, I decided to learn to cook my favourite dishes so I can save money without having to give them up.",
       "reference": {
         "sentence": "Statt jeden Tag Essen zu bestellen, habe ich beschlossen, meine Lieblingsgerichte kochen zu lernen, um Geld zu sparen, ohne auf sie verzichten zu müssen."
       },
@@ -90,7 +90,7 @@
     },
     {
       "exercise_id": "2026-12-06-S03-GR08-E05-R1",
-      "prompt_ar": "كل ما أتكلم أكتر مع الناس اللي ساكنين معايا، بيبقى أسهل عليّا أشارك في الكلام، حتى لو مش فاهم كل كلمة بيقولوها.",
+      "prompt_ar": "The more I talk to the people I live with, the easier it gets to join in the conversation, even when I don't understand every word they say.",
       "reference": {
         "sentence": "Je mehr ich mit meinen Mitbewohnern spreche, desto leichter fällt es mir, mich am Gespräch zu beteiligen, auch wenn ich nicht jedes Wort verstehe, das sie sagen."
       },
@@ -108,7 +108,7 @@
   "superseded_unanswered_prompts": [
     {
       "exercise_id": "2026-12-06-S03-GR08-E01",
-      "prompt_ar": "لو كنت مكانك، كنت هطلب من الزميل اللي بثق فيه إنه يساعدني في الشغل.",
+      "prompt_ar": "If I were you, I'd ask the colleague I trust to help me with the work.",
       "reference": {
         "sentence": "Wenn ich an deiner Stelle wäre, würde ich den Kollegen, dem ich vertraue, bitten, mir bei der Arbeit zu helfen."
       },
@@ -124,7 +124,7 @@
     },
     {
       "exercise_id": "2026-12-06-S03-GR08-E02",
-      "prompt_ar": "مع إن التقرير لازم يتراجع النهارده، أنا لسه مش عارف مين هيتكلم عنه في الاجتماع.",
+      "prompt_ar": "Although the report needs to be reviewed today, I still don't know who will talk about it at the meeting.",
       "reference": {
         "sentence": "Obwohl der Bericht heute überprüft werden muss, weiß ich immer noch nicht, wer in der Besprechung darüber sprechen wird."
       },
@@ -140,7 +140,7 @@
     },
     {
       "exercise_id": "2026-12-06-S03-GR08-E03",
-      "prompt_ar": "كل ما أتحمّل مسؤولية أكتر، بتعلّم أسرع إزاي أحلّ المشاكل بنفسي.",
+      "prompt_ar": "The more responsibility I take on, the faster I learn to solve problems on my own.",
       "reference": {
         "sentence": "Je mehr Verantwortung ich übernehme, desto schneller lerne ich, wie ich die Probleme selbst lösen kann."
       },
@@ -154,7 +154,7 @@
     },
     {
       "exercise_id": "2026-12-06-S03-GR08-E04",
-      "prompt_ar": "لما توصل، قولي إنت مستني إيه علشان أقدر أساعدك.",
+      "prompt_ar": "When you arrive, tell me what you're waiting for so I can help you.",
       "reference": {
         "sentence": "Wenn du ankommst, sag mir, worauf du wartest, damit ich dir helfen kann."
       },
@@ -170,7 +170,7 @@
     },
     {
       "exercise_id": "2026-12-06-S03-GR08-E05",
-      "prompt_ar": "قبل ما تبعت التقرير، افتكر إنك لازم تراجعه من غير ما تغيّر الأرقام.",
+      "prompt_ar": "Before you send the report, remember to review it without changing the figures.",
       "reference": {
         "sentence": "Bevor du den Bericht schickst, denk daran, dass du ihn überprüfen musst, ohne die Zahlen zu ändern."
       },
