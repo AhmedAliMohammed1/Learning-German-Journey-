@@ -1,0 +1,91 @@
+{
+  "batch_id": "GR08",
+  "date": "2026-12-06",
+  "session_id": "2026-12-06-S03",
+  "mode": "context_sentences",
+  "topic": "Mixed sentence review before verb recall",
+  "status": "issued",
+  "instructions": "Translate the full sentences from Arabic into German. Accept natural equivalent constructions and score each target dimension independently.",
+  "prompts": [
+    {
+      "exercise_id": "2026-12-06-S03-GR08-E01",
+      "prompt_ar": "لو كنت مكانك، كنت هطلب من الزميل اللي بثق فيه إنه يساعدني في الشغل.",
+      "reference": {
+        "sentence": "Wenn ich an deiner Stelle wäre, würde ich den Kollegen, dem ich vertraue, bitten, mir bei der Arbeit zu helfen."
+      },
+      "dimensions": [
+        "Konjunktiv_II",
+        "bitten_Akkusativ",
+        "relative_Dativ",
+        "helfen_Dativ",
+        "zu_infinitive"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-GR08-E02",
+      "prompt_ar": "مع إن التقرير لازم يتراجع النهارده، أنا لسه مش عارف مين هيتكلم عنه في الاجتماع.",
+      "reference": {
+        "sentence": "Obwohl der Bericht heute überprüft werden muss, weiß ich immer noch nicht, wer in der Besprechung darüber sprechen wird."
+      },
+      "dimensions": [
+        "modal_passive",
+        "obwohl",
+        "main_clause_V2",
+        "embedded_question",
+        "da_r_reference"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-GR08-E03",
+      "prompt_ar": "كل ما أتحمّل مسؤولية أكتر، بتعلّم أسرع إزاي أحلّ المشاكل بنفسي.",
+      "reference": {
+        "sentence": "Je mehr Verantwortung ich übernehme, desto schneller lerne ich, wie ich die Probleme selbst lösen kann."
+      },
+      "dimensions": [
+        "je_desto",
+        "embedded_question",
+        "modal_word_order"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-GR08-E04",
+      "prompt_ar": "لما توصل، قولي إنت مستني إيه علشان أقدر أساعدك.",
+      "reference": {
+        "sentence": "Wenn du ankommst, sag mir, worauf du wartest, damit ich dir helfen kann."
+      },
+      "dimensions": [
+        "wenn",
+        "imperative",
+        "wo_r_question",
+        "damit",
+        "helfen_Dativ"
+      ],
+      "status": "pending",
+      "kind": "context"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-GR08-E05",
+      "prompt_ar": "قبل ما تبعت التقرير، افتكر إنك لازم تراجعه من غير ما تغيّر الأرقام.",
+      "reference": {
+        "sentence": "Bevor du den Bericht schickst, denk daran, dass du ihn überprüfen musst, ohne die Zahlen zu ändern."
+      },
+      "dimensions": [
+        "bevor",
+        "da_r_reference",
+        "dass",
+        "modal_word_order",
+        "ohne_zu"
+      ],
+      "status": "pending",
+      "kind": "context"
+    }
+  ],
+  "graded_count": 0,
+  "pending_count": 5
+}

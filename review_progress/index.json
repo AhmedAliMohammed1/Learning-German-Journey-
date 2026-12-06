@@ -24,11 +24,7 @@
   "current_day": 4,
   "current_date": "2026-12-06",
   "session_id": "2026-12-06-S03",
-  "active_batch": {
-    "batch_id": "CR22",
-    "path": "review_progress/days/2026-12-06/CR22.json",
-    "status": "issued"
-  },
+  "active_batch": null,
   "day_plan": "review_progress/days/2026-12-06/plan.json",
   "coverage": {
     "verbs": 82,
@@ -39,7 +35,7 @@
     "context_sentences": 24
   },
   "status": "active",
-  "next_action": "Grade the original ten CR22 infinitives. Continue with single-format batches; keep verb, vocabulary, and sentence prompts in separate rounds.",
+  "next_action": "Grade GR08 E01–E05, then resume the ten original unanswered CR22 infinitives before selecting any new verb prompts.",
   "deferred_new_items": [
     {
       "type": "verb",
@@ -1178,7 +1174,21 @@
       "reason": "learner requested registration of recent verbs; outside immutable comprehensive review snapshot"
     }
   ],
-  "extra_context": null,
+  "extra_context": {
+    "batch_id": "GR08",
+    "path": "review_progress/days/2026-12-06/GR08.json",
+    "session_id": "2026-12-06-S03",
+    "status": "issued",
+    "graded": 0,
+    "pending": 5,
+    "preserved_batch": {
+      "batch_id": "CR22",
+      "path": "review_progress/days/2026-12-06/CR22.json",
+      "status": "paused",
+      "remaining": 10,
+      "resume_after": "GR08"
+    }
+  },
   "next_session_warmup": {
     "status": "completed_in_chat_pending_evidence_sync",
     "count": 10,

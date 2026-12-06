@@ -82,7 +82,8 @@
     "GR07",
     "MX01",
     "MX02",
-    "CR22"
+    "CR22",
+    "GR08"
   ],
   "completed_batches": [
     "GR07",
@@ -121,7 +122,7 @@
     "path": "review_progress/days/2026-12-06/GR07.json",
     "next_retest_date": "2026-12-07"
   },
-  "next_action": "Grade the original ten CR22 infinitives. Continue with single-format batches; keep verb, vocabulary, and sentence prompts in separate rounds.",
+  "next_action": "Grade GR08 E01–E05, then resume the ten original unanswered CR22 infinitives before selecting any new verb prompts.",
   "new_first_pass_selection": "in_progress",
   "priority_context_retests": [
     {
@@ -181,5 +182,17 @@
       "due_on": "2026-12-07"
     }
   ],
-  "review_format": "separate_rounds"
+  "review_format": "separate_rounds",
+  "review_sequence": [
+    "sentences",
+    "verbs",
+    "vocabulary"
+  ],
+  "paused_verb_batch": {
+    "batch_id": "CR22",
+    "path": "review_progress/days/2026-12-06/CR22.json",
+    "status": "paused",
+    "remaining": 10,
+    "resume_after": "GR08"
+  }
 }
