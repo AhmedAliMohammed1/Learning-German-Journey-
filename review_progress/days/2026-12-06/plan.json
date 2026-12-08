@@ -92,7 +92,7 @@
   ],
   "status": "open",
   "grammar_status": "reviewed_needs_retest",
-  "sentences_completed": 11,
+  "sentences_completed": 12,
   "perfekt_status": "deferred_by_learner",
   "carryover": {
     "batch_id": "CR21",
@@ -122,7 +122,7 @@
     "path": "review_progress/days/2026-12-06/GR07.json",
     "next_retest_date": "2026-12-07"
   },
-  "next_action": "Continue GR08 with the three remaining revised prompts starting at E03-R1, then resume CR22.",
+  "next_action": "Continue GR08 with the two remaining revised prompts starting at E04-R1, then resume CR22.",
   "new_first_pass_selection": "in_progress",
   "priority_context_retests": [
     {
@@ -180,6 +180,10 @@
     {
       "exercise_id": "2026-12-06-S02-MX02-E05",
       "due_on": "2026-12-07"
+    },
+    {
+      "exercise_id": "2026-12-06-S03-GR08-E03-R1",
+      "due_on": "2026-12-09"
     }
   ],
   "review_format": "separate_rounds",
@@ -194,5 +198,7 @@
     "status": "paused",
     "remaining": 10,
     "resume_after": "GR08"
-  }
+  },
+  "continued_on": "2026-12-08",
+  "continuation_session_id": "2026-12-08-S01"
 }

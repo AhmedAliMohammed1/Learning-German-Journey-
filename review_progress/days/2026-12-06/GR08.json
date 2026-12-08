@@ -71,8 +71,21 @@
         "relative_clause",
         "bis"
       ],
-      "status": "pending",
-      "kind": "context"
+      "status": "graded",
+      "kind": "context",
+      "assessment_date": "2026-12-08",
+      "assessment_session_id": "2026-12-08-S01",
+      "learner_answer_raw": "Ich kann nicht entscheiden, ob ich den Fahrad meines Freund kaufe, oder ich warte auf billiger Fahrad, zu finden, zur Uni zu fahren",
+      "correction": "Ich kann mich nicht entscheiden, ob ich das gebrauchte Fahrrad, das mein Freund mir empfohlen hat, kaufen oder warten soll, bis ich ein günstigeres finde, mit dem ich zur Uni fahren kann.",
+      "result": "partial",
+      "results": {
+        "ob": "partial",
+        "relative_clause": "not_answered",
+        "bis": "not_answered"
+      },
+      "note": "Correct ob and subordinate kaufe in first alternative, and zur Uni zu fahren as a recognizable phrase. Repair reflexive sich entscheiden for personal choice, neuter das Fahrrad and spelling, missing gebraucht and recommendation relative clause, parallel ob alternatives and modal word order, warten bis + finite verb, ein günstigeres (Fahrrad), relative mit dem + Dativ. Genitive possession changes requested meaning. Feedback score 4/10, illustrative rather than mastery evidence.",
+      "next_retest_date": "2026-12-09",
+      "hint_used": false
     },
     {
       "exercise_id": "2026-12-06-S03-GR08-E04-R1",
@@ -103,8 +116,8 @@
       "kind": "context"
     }
   ],
-  "graded_count": 2,
-  "pending_count": 3,
+  "graded_count": 3,
+  "pending_count": 2,
   "superseded_unanswered_prompts": [
     {
       "exercise_id": "2026-12-06-S03-GR08-E01",
