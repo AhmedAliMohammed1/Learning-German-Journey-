@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**716 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**717 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -722,6 +722,7 @@
 | V714 | Freude an etwas haben | an + Dativ | to enjoy something / take pleasure in something | Ich habe viel Freude am Deutschlernen. | I really enjoy learning German. | expression | introduced |
 | V715 | höchstens | — | at most / no more than | Ich kann höchstens zehn Minuten warten. | I can wait at most ten minutes. | adverb | introduced |
 | V716 | bitter | — | bitter in taste / painful or disappointing | Der Kaffee schmeckt bitter. | The coffee tastes bitter. | adjective | introduced |
+| V717 | damals | — | back then / at that time | Damals habe ich noch in Ägypten gewohnt. | Back then, I was still living in Egypt. | adverb | introduced |
 
 ## Learning notes
 
