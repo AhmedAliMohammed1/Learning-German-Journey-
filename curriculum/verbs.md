@@ -1,4 +1,4 @@
-# Verb curriculum — 432 introduced verbs
+# Verb curriculum — 433 introduced verbs
 
 There is **no fixed final verb target**. This is one open-ended verb inventory. Every future new verb gets the next sequential ID.
 
@@ -440,6 +440,7 @@ There is **no fixed final verb target**. This is one open-ended verb inventory. 
 | 430 | hängen | to hang / be hanging | ich hänge; er hängt | hat gehängt (action); hat gehangen (state) | Ich hänge das Bild an die Wand. Jetzt hängt es an der Wand. | introduced | Action: hängte; location/state: hing. |
 | 431 | entkommen | to escape / get away | ich entkomme, er entkommt | ist entkommen | Der Dieb ist der Polizei entkommen. | introduced | Dative: jemandem oder etwas entkommen. Präteritum: entkam. Inseparable. |
 | 432 | betreffen | to concern / affect | ich betreffe, du betriffst, er betrifft | hat betroffen | Diese Änderung betrifft alle Studierenden. | introduced | Accusative. Präteritum: betraf. Inseparable. |
+| 433 | schwerfallen | to be difficult for someone | es fällt mir schwer | ist mir schwergefallen | Es fällt mir manchmal schwer, früh aufzustehen. | introduced | Separable. Dative for the person. Präteritum: fiel mir schwer. |
 
 ## How to read the table
 
