@@ -1,6 +1,6 @@
 # Vocabulary register
 
-**717 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
+**718 distinct registered entries** (nouns, expressions, proper names and previously encountered supplemental verbs). This is the register count, **not** the number mastered. Original teaching evidence and exercises remain in the dated day files and `progress.json`.
 
 ## Unified vocabulary inventory
 
@@ -723,6 +723,7 @@
 | V715 | höchstens | — | at most / no more than | Ich kann höchstens zehn Minuten warten. | I can wait at most ten minutes. | adverb | introduced |
 | V716 | bitter | — | bitter in taste / painful or disappointing | Der Kaffee schmeckt bitter. | The coffee tastes bitter. | adjective | introduced |
 | V717 | damals | — | back then / at that time | Damals habe ich noch in Ägypten gewohnt. | Back then, I was still living in Egypt. | adverb | introduced |
+| V718 | halt | colloquial, usually unstressed | just / simply (accepting a situation) | Das ist halt so. | That's just how it is. | modal particle | introduced |
 
 ## Learning notes
 
